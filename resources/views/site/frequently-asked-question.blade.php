@@ -1,7 +1,7 @@
 @extends('site.common')
 
-@section('title', 'FAQs')
-
+@section('title', 'Frequently Asked Questions - RFS Logo Design')
+@section('meta_desc', 'Find answers to common questions about Logo Design. Learn about logo making process, turnaround time, and how we can help you create the perfect logo for your brand.')
 @section('content')
 
     <!-- Bootstrap CSS -->
@@ -21,16 +21,16 @@
 
 
     <!-- ------------------Start FAQs --------------- -->
-    <div class="container-fluid position-relative" style="background-color:#080a2d; padding-bottom: 100px;">
+    <div class="container-fluid position-relative overflow-hidden" style="background-color:#6868D1; padding-bottom: 100px;">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 banner-left order-lg-1">
-                <h2 style="color:#fff; font-weight:700;">Frequently <span class="logo-design-color">Asked</span><br>Questions
-                </h2>
+                <h1 style="color:#fff; font-weight:700;">Frequently <span class="logo-design-color">Asked</span><br>Questions
+                </h1>
                     <p style="color:#fff;">All your queries answered here.</p>
                 </div>
                 <div class="col-lg-6 text-center banner-image-sec order-lg-2">
-                    <img src="{{ asset('images/faqs(1).png') }}" alt="Example" class="img-fluid">
+                    <img src="{{ asset('images/faqs(1).png') }}" alt="Frequently Asked Questions" title="Frequently Asked Questions" class="img-fluid">
                 </div>
             </div>
         </div>
@@ -84,7 +84,7 @@
 
                 <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
                     <div class="card-body">
-                        Ownership: Logos created using templates are owned by the RFS Logo Design. Exclusive rights can
+                        Logos created using templates are owned by the RFS Logo Design. Exclusive rights can
                         be purchased separately.
                     </div>
                 </div>
@@ -104,7 +104,7 @@
 
                 <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordion">
                     <div class="card-body">
-                        Logo Maker: Uses pre-made templates for customization. You can adjust fonts, colors, and effects
+                        Uses pre-made templates for customization. You can adjust fonts, colors, and effects
                         without needing design skills. The design is not exclusive to you.
                         Custom Design: Involves working with a dedicated designer who creates a unique logo based on
                         your specific requirements. This design is exclusive to your brand.
@@ -150,7 +150,7 @@
 
                 <div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordion">
                     <div class="card-body">
-                        File Availability: Once customized, download high-resolution files suitable for printing
+                        Once customized, download high-resolution files suitable for printing
                         business cards, stationery, banners, and digital platforms.
                     </div>
                 </div>
@@ -192,7 +192,7 @@
                         We have a dedicated customer support team ready to assist with any inquiries regarding our logo
                         design maker.
                         For custom logo design services by dedicated graphic designers, please contact us at
-                        551-666-2555, email us at support@rfslogodesign.com, or fill out a hiring a logo designer form
+                        551-666-5255, email us at support@rfslogodesign.com, or fill out a hiring a logo designer form
                         here.
 
                     </div>

@@ -7,6 +7,7 @@ use App\Models\User;
 use App\Mail\ContactUs;
 use App\Mail\CustomLogo;
 use App\Models\Category;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 
@@ -19,12 +20,10 @@ class GeneralController extends \App\Http\Controllers\Controller
         return view('site/aboutus');
     }
 
-
     public function graphicDesigning()
     {
         return view('site/graphic-designing');
     }
-
 
     public function stationeryDesigning()
     {
@@ -35,8 +34,6 @@ class GeneralController extends \App\Http\Controllers\Controller
     {
         return view('site/how-it-works');
     }
-
-
 
     // -------------- General Pages //
     public function logodesigncalifornia()
@@ -103,24 +100,38 @@ class GeneralController extends \App\Http\Controllers\Controller
     {
         return view('site/privacy-policy');
     }
+    public function thanks()
+    {
+        return view('site/thanks');
+    }
     public function customlogo()
     {
-        return view('site/custom-logo');
+        $categories = Category::where('is_top', 1)
+            ->where(function (Builder $query) {
+                $query->where('image', '<>', '')
+                    ->orWhereHas('products');
+            })
+            ->orderBy('id', 'DESC')
+            ->get()
+            ->map(fn(Category $category) => $category->image ? $category : $category->append('latest_product'));
+        return view('site/custom-logo', compact('categories'));
     }
+
     public function printing()
     {
-    return view('site/printing');
+        return view('site/printing');
     }
+
     public function contactUsSubmit(Request $request)
     {
         $data = $request->all();
-        $users = User::role('admin')->get();
+        $users = User::role('admin')->pluck('email');
+        $users = [...$users, 'adnankhan125@gmail.com', 'ridaali.rfs@gmail.com'];
         try {
-            foreach ($users as $user) {
-                Mail::to($user->email)->send(new ContactUs($data));
-            }
+            Mail::to($users)->send(new ContactUs($data));
         } catch (\Throwable $th) {
             Log::error($th->getMessage());
+            Log::error($th->getTraceAsString());
             return back()->with([
                 'success' => false,
                 'message' => $th->getMessage()
@@ -134,13 +145,13 @@ class GeneralController extends \App\Http\Controllers\Controller
     public function customLogoSubmit(Request $request)
     {
         $data = $request->all();
-        $users = User::role('admin')->get();
+        $users = User::role('admin')->pluck('email');
+        $users = [...$users, 'adnankhan125@gmail.com', 'ridaali.rfs@gmail.com'];
         try {
-            foreach ($users as $user) {
-                Mail::to($user->email)->send(new CustomLogo($data));
-            }
+            Mail::to($users)->send(new CustomLogo($data));
         } catch (\Throwable $th) {
             Log::error($th->getMessage());
+            Log::error($th->getTraceAsString());
             return back()->with([
                 'success' => false,
                 'message' => $th->getMessage()
@@ -150,10 +161,31 @@ class GeneralController extends \App\Http\Controllers\Controller
             'success' => true,
         ]);
     }
-    // general pages
 
-    function siteMap() {
+    // general pages
+    function siteMap()
+    {
         $categories = Category::where('is_top', true)->get();
         return view('site.site-map', compact('categories'));
+    }
+
+    public function websiteDesignDevelopment() {
+        return view('site.website-design-development');
+    }
+
+    public function customWebsiteDesignDevelopment() {
+        return view('site.custom-website-design-development');
+    }
+
+    public function wordpressWebsiteDevelopment() {
+        return view('site.wordpress-website-development');
+    }
+
+    public function shopifyWebsiteDevelopment() {
+        return view('site.shopify-website-development');
+    }
+
+    public function eCommerceWebsiteDevelopment() {
+        return view('site.e-commerce-website-development');
     }
 }

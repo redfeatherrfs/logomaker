@@ -32,22 +32,26 @@ class CategoryController extends Controller
      */
     public function store(Request $request)
     {
-        $request->validate([
+        $data = $request->validate([
             'name' => 'required|max:255',
+            'image' => 'nullable|image|mimes:png,jpg,jpeg,svg',
             'meta_title' => 'required|max:255',
             'meta_desc' => 'required|max:255',
             'content' => 'required',
             'heading' => 'required',
 
-            'faq' => 'required|array',
-            'faq.*' => 'required|array',
-            'faq.*.title' => 'required|string',
-            'faq.*.content' => 'required|string',
+            'faq' => 'array',
+            'faq.*' => 'array',
+            'faq.*.title' => 'nullable|string',
+            'faq.*.content' => 'nullable|string',
 
             'section' => 'required|array',
             'section.*' => 'required|array',
             'section.*.title' => 'required|string',
             'section.*.content' => 'required|string',
+
+            'headingg' => 'required|array',
+            'headingg.*' => 'required|string',
         ]);
 
         $baseSlug = Str::slug($request->name);
@@ -59,7 +63,7 @@ class CategoryController extends Controller
             $counter++;
         }
 
-        $category = Category::create([
+        $storeData = [
             'name' => $request->name,
             'slug' => $uniqueSlug,
             'meta_title' => $request->meta_title,
@@ -67,13 +71,22 @@ class CategoryController extends Controller
             'content' => $request->content,
             'heading' => $request->heading,
             'is_top' => $request->is_top,
+        ];
 
-        ]);
+        if (Arr::exists($data, 'image')) {
+            $imageName = sprintf("%s.%s", $data['name'], $data['image']->getClientOriginalExtension());
+            $data['image']->move(public_path('category'), $imageName);
+            $imagePath = "category/$imageName";
+            $storeData['image'] = $imagePath;
+        }
+
+        $category = Category::create($storeData);
 
         $sectionsData = $request->input('section');
         $faqsData = $request->input('faq');
+        $headingsData = $request->input('headingg');
 
-        DB::transaction(function () use ($sectionsData, $faqsData, $category) {
+        DB::transaction(function () use ($sectionsData, $faqsData, $category, $headingsData) {
             foreach ($sectionsData as $i => $value) {
                 foreach ($value as $key => $v) {
                     $category->contents()->create([
@@ -91,6 +104,13 @@ class CategoryController extends Controller
                     ]);
                 }
             }
+
+            foreach ($headingsData as $i => $value) {
+                $category->contents()->create([
+                    'key' => sprintf("heading-%d", $i + 1),
+                    'value' => $value,
+                ]);
+            }
         });
 
         return redirect()->route('admin.category.index')->with('success', 'Category created successfully.');
@@ -101,7 +121,8 @@ class CategoryController extends Controller
         $data = Category::where('id', decrypt($category))->with('contents')->first();
         $cmsData = $data->cmsData();
         $faqData = $data->faqData();
-        return view('admin.category.edit', compact('data', 'cmsData', 'faqData'));
+        $headingsData = $data->headings();
+        return view('admin.category.edit', compact('data', 'cmsData', 'faqData', 'headingsData'));
     }
 
     /**
@@ -109,19 +130,9 @@ class CategoryController extends Controller
      */
     public function update(Request $request, Category $category)
     {
-        // dd($request->all());
-        // return back()->withInput();
-
-        // $request->validate([
-        //     'name' => 'required|max:255',
-        //     'meta_title' => 'required|max:255',
-        //     'meta_desc' => 'required|max:255',
-        //     'content' => 'required',
-        //     'heading' => 'required',
-        // ]);
-
-        $request->validate([
+        $data = $request->validate([
             'name' => 'required|max:255',
+            'image' => 'nullable|image|mimes:png,jpg,jpeg,svg',
             'meta_title' => 'required|max:255',
             'meta_desc' => 'required|max:255',
             'content' => 'required',
@@ -136,6 +147,9 @@ class CategoryController extends Controller
             'section.*' => 'required|array',
             'section.*.title' => 'required|string',
             'section.*.content' => 'required|string',
+
+            'headingg' => 'required|array',
+            'headingg.*' => 'required|string',
         ]);
 
         $baseSlug = Str::slug($request->name);
@@ -147,7 +161,7 @@ class CategoryController extends Controller
             $counter++;
         }
 
-        $category->update([
+        $updateData = [
             'name' => $request->name,
             'slug' => $uniqueSlug,
             'meta_title' => $request->meta_title,
@@ -155,14 +169,27 @@ class CategoryController extends Controller
             'content' => $request->content,
             'heading' => $request->heading,
             'is_top' => $request->is_top,
-        ]);
+        ];
+
+        if (Arr::exists($data, 'image')) {
+            if ($category->image && file_exists($oldImage = public_path($category->image)))
+                unlink($oldImage);
+
+            $imageName = sprintf("%s.%s", $data['name'], $data['image']->getClientOriginalExtension());
+            $data['image']->move(public_path('category'), $imageName);
+            $imagePath = "category/$imageName";
+            $updateData['image'] = $imagePath;
+        }
+
+        $category->update($updateData);
 
         $category->contents()->delete();
 
         $sectionsData = $request->input('section');
         $faqsData = $request->input('faq');
+        $headingsData = $request->input('headingg');
 
-        DB::transaction(function () use ($sectionsData, $faqsData, $category) {
+        DB::transaction(function () use ($sectionsData, $faqsData, $category, $headingsData) {
             foreach ($sectionsData as $i => $value) {
                 foreach ($value as $key => $v) {
                     $category->contents()->create([
@@ -180,18 +207,14 @@ class CategoryController extends Controller
                     ]);
                 }
             }
+            foreach ($headingsData as $i => $value) {
+                $category->contents()->create([
+                    'key' => sprintf("heading-%d", $i + 1),
+                    'value' => $value,
+                ]);
+            }
         });
 
-
-        // Category::where('id', $request->id)->update([
-        //     'name' => $request->name,
-        //     'slug' => $uniqueSlug,
-        //     'meta_title' => $request->meta_title,
-        //     'meta_desc' => $request->meta_desc,
-        //     'content' => $request->content,
-        //     'heading' => $request->heading,
-        //     'is_top' => $request->is_top,
-        // ]);
         return redirect()->route('admin.category.index')->with('info', 'Category updated successfully.');
     }
 
