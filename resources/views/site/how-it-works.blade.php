@@ -1,8 +1,8 @@
 <!-- resources/views/site/main.blade.php -->
 @extends('site.common')
 
-@section('title', 'How it works')
-
+@section('title', 'How Our Logo Maker Works for Logo Design - RFS Logo Design')
+@section('meta_desc', 'Discover how our logo maker simplifies logo creation. Learn how easy it is to design, customize, and download your perfect logo with RFS Logo Design in just a few steps.')
 @section('content')
 
     <!-- Bootstrap CSS -->
@@ -14,7 +14,7 @@
         }
 
         .how-it-works {
-            background-color: #080a2d;
+            background-color: #6868D1;
             /* Changed background color to white */
             padding-bottom: 50px;
             padding-top: 50px;
@@ -39,7 +39,7 @@
         .img-fluid {
             max-width: 100%;
             height: auto;
-            padding: 10px;
+            /* padding: 10px; */
             /* Adjusted padding top, bottom, left, right */
         }
 
@@ -95,12 +95,12 @@
                     <p style="color:#fff;">Design and download your perfect logo!</p>
                     <form>
                         <div class="input-group mb-3">
-                            <a href="{{ url('/') }}" class="custom-button-online" type="submit">Get Started</a>
+                            <a href="{{ url('/logo-maker') }}" class="custom-button-online" type="submit">Get Started</a>
                         </div>
                     </form>
                 </div>
                 <div class="col-lg-6 text-center banner-image-sec order-lg-2">
-                    <img src="images/how-work-it.png" alt="Example" class="img-fluid">
+                    <img src="images/how-work-it.png" alt="How RFS Logo Design Works" title="How RFS Logo Design Works" class="img-fluid">
                 </div>
             </div>
         </div>
@@ -109,9 +109,9 @@
     <!-------------------------start section online logo------------------------------------>
 
     <div class="container my-5">
-        <h1 class="maim-heading-online">Quick and Easy Logo Creation</h1>
+        <h2 class="maim-heading-online">Quick and Easy Logo Creation</h2>
         <p class="main-description-online">
-            For a speedy logo design solution, our logo maker is perfect for you. Effortless as 1-2-3,
+            For a speedy logo design solution, our <a href="{{ url('/logo-maker') }}" >logo maker</a> is perfect for you. Effortless as 1-2-3,
             you can craft your personalized logo in just minutes. Simply follow these steps.
         </p>
     </div>
@@ -120,7 +120,7 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6 text-center">
-                    <img src="images/step-select-logo.png" alt="Step Image" class="img-fluid img-shadow">
+                    <img src="images/step-select-logo.png" alt="Select a Logo Design" class="img-fluid img-shadow">
                 </div>
                 <div class="col-md-6">
                     <h2 class="step-title"><span class="step">Step:</span> 1 Select a Logo Design</h2>
@@ -141,7 +141,7 @@
                         icons. Our easy-to-use editor allows you to create a logo that truly represents your brand.</p>
                 </div>
                 <div class="col-md-6 text-center">
-                    <img src="images/step-customize-logo.png" alt="Step Image" class="img-fluid img-shadow">
+                    <img src="images/step-customize-logo3.png" alt="Customize Your Logo" class="img-fluid img-shadow">
                 </div>
             </div>
         </div>
@@ -151,7 +151,7 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6 text-center">
-                    <img src="images/step-download-logo.png" alt="Step Image" class="img-fluid img-shadow">
+                    <img src="images/privew.png" alt="Download Your Logo" class="img-fluid img-shadow">
                 </div>
                 <div class="col-md-6">
                     <h2 class="step-title"><span class="step">Step:</span> 3 Download Your Logo</h2>

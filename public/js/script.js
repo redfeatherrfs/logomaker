@@ -1,5 +1,15 @@
 var canvas
 $(document).ready(function () {
+
+     // Ensure carousel can be scrolled via mouse or touch gestures without a scrollbar
+     const carousel = document.querySelector('.new-testimonial-carousel');
+
+     carousel.addEventListener('wheel', (e) => {
+         e.preventDefault();
+         carousel.scrollBy({
+             left: e.deltaY < 0 ? -30 : 30,
+         });
+     });
     canvas = new fabric.Canvas('logo-canvas');
 
 
@@ -10,7 +20,7 @@ $(document).ready(function () {
     // canvas.setHeight(440);
 
 
-    // load image 
+    // load image
 
     // Function to load and display car.svg from the root directory
     function loadCarSVG() {
@@ -257,31 +267,31 @@ $(document).ready(function () {
                 var sampleText1 = new fabric.Textbox(company, {
                     left: canvas.width / 2 - 57, // Position the text
                     top: canvas.height / 2 + 120, // Position the text
-                    fontSize: 30,
+                    fontSize: 50,
                     fill: '#000000',
-                    fontFamily: 'Arial',
+                    fontFamily: "{{ session('font') }}",
                     textAlign: 'center',
                     selectable: true,
                     evented: true
                 });
 
 
-                // Add "Sample 2" text element
-                var sampleText2 = new fabric.Textbox('Slogan Here', {
-                    left: canvas.width / 2 - 40, // Position the text
-                    top: canvas.height / 2 + 180, // Position the text
-                    fontSize: 14,
-                    width: 80,
-                    fill: '#000000',
-                    fontFamily: 'Arial',
-                    textAlign: 'center',
-                    selectable: true,
-                    evented: true
-                });
+                // // Add "Sample 2" text element
+                // var sampleText2 = new fabric.Textbox('Slogan Here', {
+                //     left: canvas.width / 2 - 40, // Position the text
+                //     top: canvas.height / 2 + 180, // Position the text
+                //     fontSize: 14,
+                //     width: 80,
+                //     fill: '#000000',
+                //     fontFamily: 'Arial',
+                //     textAlign: 'center',
+                //     selectable: true,
+                //     evented: true
+                // });
 
                 // Add the text elements to the canvas
                 canvas.add(sampleText1);
-                canvas.add(sampleText2);
+                // canvas.add(sampleText2);
                 canvas.renderAll();
             },
             error: function (xhr, status, error) {
@@ -634,4 +644,14 @@ $(document).ready(function () {
     });
 
 
+
+
+
+
+
+
+
+
 });
+
+

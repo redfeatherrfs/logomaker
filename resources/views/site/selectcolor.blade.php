@@ -69,8 +69,8 @@ body {
                 {{-- session('company') --}}
 
                 <h1>Choose colors you want to see in  {{ ucwords(session('company')) }}</h1>
-                <p>Colors help express your brand message</p>
-            </div>
+                <p style="font-size: 18px; font-weight: 400;">Colors help express your brand message</p>
+                </div>
         </div>
 
 
@@ -256,7 +256,7 @@ body {
         <!-- Row 5: Footer -->
         <div class="row">
             <div class="col text-center">
-                <a href="{{ url('/') }}"> <button class="btn btn-secondary mx-2">Back</button></a>
+                <a href="{{ url('/') }}"> <button class="custom-button-online">Back</button></a>
          
                <a href="#"> <button class="custom-button-online">Next</button></a>
             </div>
