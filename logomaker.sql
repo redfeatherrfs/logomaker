@@ -33,9 +33,10 @@ CREATE TABLE `categories` (
   `meta_title` varchar(255) DEFAULT NULL,
   `meta_desc` varchar(255) DEFAULT NULL,
   `content` text DEFAULT NULL,
+  `heading` varchar(255) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `categories_slug_unique` (`slug`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=59 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -45,8 +46,136 @@ CREATE TABLE `categories` (
 LOCK TABLES `categories` WRITE;
 /*!40000 ALTER TABLE `categories` DISABLE KEYS */;
 INSERT INTO `categories` VALUES
-(1,'Car','car','2024-07-27 10:00:26','2024-07-27 10:00:26','1','Car','Car','Here is content for the car');
+(1,'Auto & Transportation','auto-transportation-logo-maker','2024-07-27 10:00:26','2024-07-29 12:12:08','1','Auto and Transportation Logo Maker for Free - RFS Logo Design','Design your own logo for auto and transportation business. RFS Logo Design offers free templates and a logo maker for automotive logo design. Generate and customize!','Introducing RFS Logo Design\'s Auto and Transportation Logo Maker, your go-to tool for creating striking logos tailored for auto businesses, transportation firms, and logistics providers. Whether you\'re launching a startup or refreshing your brand, our free logo maker offers a seamless design experience. Choose from a diverse selection of templates and easily customize fonts, colors, and icons to reflect your unique style and industry niche. Our user-friendly interface ensures you can craft a professional logo that resonates with your audience. Once your design is perfected, download high-quality files instantly to enhance your brand\'s identity and visibility. Transform your automotive or transportation business with RFS Logo Design\'s Auto and Transportation Logo Maker, designed for efficiency and impact.','Free Logo Maker for Auto and Transportation Company'),
+(2,'Education','education-logo-maker','2024-07-27 15:45:37','2024-07-29 12:17:00','1','Education Logo Maker for Free - RFS Logo Design','Design your own logo for education business. RFS Logo Design offers free templates and a logo maker for education logo design. Generate and customize now!','RFS Logo Design’s Education Logo Maker can help unlock the true potential of educational institutes. Just the right creator tool for schools, colleges, tutoring centers, and educational organizations., our Logo Maker can simplify the tiresome crafting and designing process. You can customize our readily available templates and choose the fonts, styles, and icons that look best for your brand. Our platform provides a seamless experience and gives you the creative freedom to come up with a design that truly represents your educational values. The Logo Maker is user-friendly, ensuring you can craft your logo with ease and download high-quality files immediately. Stand out in the world of educational institutes by using RFS Logo Design’s Education Logo Maker.','Free Logo Maker for Educational Institutes'),
+(3,'Beauty','beauty-logo-maker','2024-07-27 16:38:28','2024-07-29 12:16:14','1','Free Beauty and Salon Logo Maker - RFS Logo Design','Design your own logo for beauty and salon business. RFS Logo Design offers free templates and a logo maker for beauty logo design. Generate and customize now!','RFS Logo Design’s Beauty Logo Maker is your ultimate solution for creating eye-catching logos for beauty salons, skincare, and beauty products. With a wide variety of templates and lots of fonts, colors, and styles to choose from, you can design and customize a logo that captures your brand’s image perfectly. Whether you’re going for a minimal look or a bold design, all resources are available. Our easy-to-use Logo Maker ensures that you can craft your logo and download high-resolution files straightaway without any difficulties. Elevate your beauty business with RFS Logo Design\'s Beauty Logo Maker and make a lasting impression on your audience.','Free Logo Maker for Beauty Brands'),
+(4,'Accounting & CPA','accounting-cpa-logo-maker','2024-07-29 12:18:29','2024-07-29 12:19:52','1','Accounting and CPA Logo Maker for Free - RFS Logo Design','Design your own logo for accounting and CPA business. RFS Logo Design offers free templates and a logo maker for accounting logo design. Generate and customize!','Explore RFS Logo Design\'s specialized Accounting & CPA Logo Maker featuring a variety of templates tailored for accounting firms, CPAs, and bookkeeping services. Our free logo maker empowers businesses and startups to create unique, professional logos effortlessly. Whether you prefer a custom logo design or seek inspiration from our generator, our platform ensures tailored solutions to suit your brand\'s identity. Customize fonts, colors, and symbols using our user-friendly creator tool, and download high-resolution files instantly. Stand out with logos that convey trust and expertise in the financial sector. Start building your brand identity today with RFS Logo Design\'s Accounting & CPA Logo Maker, featuring templates and easy download options.','Free Logo Maker for Accounting and CPA Business'),
+(5,'Advertising','advertising-logo-maker','2024-07-29 12:21:14','2024-07-29 12:21:14','1','Advertising Logo Maker for Free - RFS Logo Design','Design your own logo for advertising business. RFS Logo Design offers free templates and a logo maker for advertising firm logo design. Generate and customize now!','With RFS Logo Design’s Advertising Logo Maker, get ready to create visually appealing logos that stand out in the advertising industry. If you’re looking to launch a new campaign or just want to rebrand an existing business, our Logo Maker can make your process a whole lot easier. The ready-made templates allow customization as well. Feel free to adjust the fonts and style according to the needs and feel of your brand. Our simple yet well-equipped tool can get your job done in a few minutes, and once you’re satisfied, you can download high-resolution files right away. Make your mark in the advertising industry with RFS Logo Design’s Advertising Logo Maker.','Free Logo Maker for the Advertising Industry'),
+(6,'Agriculture','agriculture-logo-maker','2024-07-29 12:22:21','2024-07-29 12:22:21','1','Agriculture Logo Maker for Free - RFS Logo Design','Design your own logo for agriculture business. RFS Logo Design offers free templates and a logo maker for agriculture logo design. Generate and customize now!','Craft unique logos with RFS Logo Design’s Agriculture Logo Maker, which consists of a huge variety of templates to choose from. Our free logo maker is the ideal tool when you’re looking to start a new farm, introduce an agricultural product, or just rebrand your existing business. You can now create a design that reflects the heart of your agricultural business by customizing fonts, colors, and icons. Once you finalize your design, you can download files immediately and use them on all your branding materials, including business cards, websites, and product packaging. Make a name for yourself in the agriculture industry with RFS Logo Design’s Agriculture Logo Maker, built to convey your unique values and expertise.','Free Logo Maker for Agriculture Business'),
+(7,'Alphabets','alphabets-logo-maker','2024-07-29 12:23:12','2024-07-29 12:23:12','1','Alphabet Logo Maker for Free - RFS Logo Design','Design your own alphabets logo online. RFS Logo Design offers free templates and a logo maker for DIY alphabets logo design. Generate and customize now!','Explore your creativity with RFS Logo Design’s Alphabet Logo Maker by experimenting with different styles; from playful and whimsical to modern and sleek, it is all there. Our simple and fun tool offers a range of lively and creative templates, allowing customization for fonts, icons, and much more. Your alphabet-themed brand needs a professional logo, and our logo maker can have you create one in a few minutes with our user-friendly design tools. Once it matches your vision, you get the option to download high-quality files there and then. Give your alphabet-themed brand a fresh and professional look with RFS Logo Design\'s Alphabet Logo Maker.','Free Logo Maker for Alphabet'),
+(8,'Animal & Pet','animal-pet-logo-maker','2024-07-29 12:23:52','2024-07-29 12:23:52','1','Animal and Pet Logo Maker for Free - RFS Logo Design','Design your own logo for animal and pet business. RFS Logo Design offers free templates and a logo maker for pet logo design. Generate and customize now!','Now, you can design a memorable logo for your animal and pet brand using RFS Logo Design’s Animal and Pet Logo Maker. It is the perfect branding tool if you are launching a pet grooming business, a new pet product, or just rebranding your existing services or products. Our free logo maker can give your logo the personal touch it needs. We have a collection of templates and various styles, from playful and cute to sleek and sophisticated, ensuring you find the best look for your brand. With RFS Logo Design’s Animal and Pet Logo Maker, you can have a logo that really showcases your love for animals and also highlights your special brand identity.','Free Logo Maker for Animal and Pet Brands'),
+(9,'Apparel & Fashion','apparel-fashion-logo-maker','2024-07-29 12:24:38','2024-07-29 12:24:48','1','Free Fashion and Clothing Logo Generator - RFS Logo Design','Design your own logo for fashion and clothing business. RFS Logo Design offers free templates and a logo maker for apparel brand logos. Generate and customize!','RFS Logo Design’s Apparel and Fashion Logo Maker is your answer to finding the ideal logo for your fashion brand. Opening up a new boutique or introducing a new fashion line? Our free logo maker has got you covered. You can get your hands on some trendy and sophisticated templates and adjust them according to your brand identity. Once you’re done creating the perfect logo, download high-resolution files instantly and start using them on your website, packaging, or clothing tags. Whether your brand is elegant and classic or bold and modern, our simple tool can do it all. Make heads turn in the fashion industry with RFS Logo Design’s Apparel and Fashion Logo Maker.','Free Logo Maker for Apparel and Fashion Brands'),
+(10,'Arts','arts-logo-maker','2024-07-29 12:25:43','2024-07-29 12:25:43','1','Arts Logo Maker for Free - RFS Logo Design','Design your own logo for arts business. RFS Logo Design offers free templates and a logo maker for DIY professional artistic logos. Generate and customize now!','Enhance your art and creative business with a striking logo from RFS Logo Design’s Art Logo Maker. You can begin by exploring numerous artistic templates that work well with your aesthetic. Personalize colors, fonts, and icons until you feel the logo’s vibe matches your vision. Our free logo maker offers multiple design options, so you are welcome to play around with a bunch of different styles, ranging from traditional to modern. After finalizing your logo, download high-quality files without any delays. Show off your distinct style and creativity with a logo from none other than RFS Design’s Art Logo Maker.','Free Logo Maker for Art Businesses'),
+(11,'Attorney & Law Firm','attorney-law-firm-logo-maker','2024-07-29 12:26:20','2024-07-29 12:26:20','1','Attorney and Law Firm Logo Maker for Free - RFS Logo Design','Design your own logo for attorney and law firm. RFS Logo Design offers free editable templates and a logo maker for lawyer logos. Generate and customize now!','Now you can portray a professional image of your law practice by making use of RFS Logo Design’s Attorney and Law Firm Logo Maker. Our free tool is ideal for attorneys, legal consultants, and law firms, as it simplifies the design process while maintaining an elegant and powerful look. Choose from a selection of professional templates and tailor the fonts, icons, and styles to reflect your firm’s expertise and integrity. Once you\'ve created your ideal logo, you have immediate access to high-quality files that are suitable for use on letterheads, business cards, websites, and legal documents. Make an impact in the legal industry with RFS Logo Design’s Attorney and Law Firm Logo Maker by creating a logo that highlights your skills and knowledge.','Free Logo Maker for Attorneys and Law Firms'),
+(12,'Childcare','childcare-logo-maker','2024-07-29 12:27:00','2024-07-29 12:27:00','1','Childcare Logo Maker for Free - RFS Logo Design','Design your own logo for childcare business. RFS Logo Design offers free editable templates and a logo maker for child care logos. Generate and customize now!','Try out RFS Logo Design’s Childcare Logo Maker to create a warm and inviting logo for your childcare or early education center. Our free logo maker can help you come up with a design that reflects your educational and friendly environment. It is a great tool for preschools, daycares, and other child-related businesses, as there are multiple playful and pleasant templates to choose from. Feel free to adjust the fonts, colors, and icons until you are completely satisfied with your logo. Once done, download your files instantly. Transform your childcare or early education center with a professional logo from RFS Logo Design’s Childcare Logo Maker and make a lasting impression on parents and children.','Free Logo Maker for Childcare Centers'),
+(13,'Cleaning','cleaning-logo-maker','2024-07-29 12:27:39','2024-07-29 12:27:39','1','Cleaning Logo Maker for Free - RFS Logo Design','Design your own logo for cleaning business. RFS Logo Design offers free templates and a logo maker for cleaning service logo design. Generate and customize now!','Give your cleaning business a polished look with a custom logo from RFS Logo Design’s Cleaning Logo Maker. Our user-friendly tool helps you craft a logo that conveys your message of cleanliness, efficiency, and reliability, making it a great resource for all types of cleaning services. Search through a variety of fresh and tidy templates and customize them according to your brand identity. You can experiment with different styles and options until you feel you’ve got the right one. Download high-quality files on-the-spot and use them on your cleaning supplies, business cards, and so on. Boost your cleaning business with a crisp logo from RFS Logo Design’s Cleaning Logo Maker.','Free Logo Maker for Cleaning Services'),
+(14,'Communication & Media','communication-media-logo-maker','2024-07-29 12:32:24','2024-07-29 12:32:24','1','Communication and Media Logo Maker for Free - RFS Logo Design','Design your own logo for communication and media business. RFS Logo Design offers free templates and a logo maker for media logos. Generate and customize now!','RFS Logo Design\'s Communication and Media Logo Maker can help you set your communication and media businesses apart. Our tool makes it easier and simpler for you to create a logo that highlights your brand’s creativity. Whether you run a PR firm, media outlet, or digital marketing agency, our user-friendly interface ensures that anyone can design a logo without any prior experience. You can choose from a range of sleek and modern templates to get started and adjust them accordingly. Once you’re happy with the design, download files instantly and make your media company stand out. Make your mark in the communication and media industries by creating a logo with RFS Logo Design’s Media Logo Maker.','Free Logo Maker for Communication and Media Businesses'),
+(15,'Community & Foundation','community-foundation-logo-maker','2024-07-29 12:33:18','2024-07-29 12:33:18','1','Community and Foundation Logo Maker for Free - RFS Logo Design','Design your own logo for community and foundation. RFS Logo Design offers free templates and a logo maker for community logo design. Generate and customize now!','With RFS Logo Design’s Community and Foundation Logo Maker, you can design a logo that truly reflects your mission. Your non-profit, charity, or local group can stand out and be easily recognized with our logo maker. This tool offers a variety of design options, so whether you focus on environmental causes, social services, and so on, we have got it all. Modify and personalize different styles until your logo accurately reflects your organization\'s identity, and then download your files without any delays. Create a memorable brand with RFS Logo Design\'s Community and Foundation Logo Maker and make a difference in the community.','Free Logo Maker for Community Organizations and Foundations'),
+(16,'Construction & Handyman','construction-handyman-logo-maker','2024-07-29 12:33:55','2024-07-29 12:33:55','1','Construction and Handyman Logo Maker for Free - RFS Logo Design','Design your own logo for construction and handyman business. RFS Logo Design offers free templates and a logo maker for building construction logos design.','You can now build a powerful brand for your construction and handyman business with RFS Logo Design’s Construction and Handyman Logo Maker. Highlight your skills and expertise as a contractor, builder, or handyman using our free tool. The design process is very simple, with plenty of styles and options available. Whether you want your brand image to be traditional and trustworthy or modern and innovative, our logo maker offers it all. You can access your designs as soon as they’re finalized and use them on your cards, vehicles, uniforms, and much more. Get the professional edge with RFS Logo Design’s Construction and Handyman Logo Maker.','Free Logo Maker for Construction and Handyman Services'),
+(17,'Consulting','consulting-logo-maker','2024-07-29 12:35:56','2024-07-29 12:35:56','1','Consulting Logo Design and Free Logo Maker - RFS Logo Design','Design your own logo for consulting business. RFS Logo Design offers free templates and a logo maker for consulting firm logos design. Generate and customize!','RFS Logo Design’s Consulting Logo Maker makes the design process a whole lot easier for your consulting business. With our user-friendly tool, you can now create a logo within minutes. So, whether you’re opening up a new consulting business or just refreshing your brand, our logo maker has all the right templates for your services. Choose the most suitable and make changes to the font, colors, and icons until you come up with the perfect logo. That logo can then be downloaded and used to build trust with your clients. Design a logo that sets you apart in the consulting industry with RFS Logo Design’s Consulting Logo Maker.','Free Logo Maker for Consulting Services'),
+(18,'Dating & Matchmaking','dating-matchmaking-logo-maker','2024-07-29 12:36:42','2024-07-29 12:36:42','1','Dating and Matchmaking Logo Maker for Free - RFS Logo Design','Design your own logo for dating and matchmaking business. RFS Logo Design offers free templates and a logo maker for dating brand logos. Generate and customize!','RFS Logo Design’s Dating and Matchmaking Logo Maker is here to help you create an eye-catching logo for your new dating app or matchmaking service. Since you need to bring out your brand’s personality and charm, our free tool has all the right design options. Explore our collection of romantic yet stylish templates made specifically for services like yours and get started. Design and refine until you feel like your logo is going to be a hit with your audience. Highlight your unique approach to bringing people together in the dating industry with RFS Logo Design\'s Dating and Matchmaking Logo Maker.','Free Logo Maker for Dating and Matchmaking Services'),
+(19,'Employment & HR','employment-hr-logo-maker','2024-07-29 12:37:23','2024-07-29 12:37:23','1','Employment and HR Logo Maker for Free - RFS Logo Design','Design your own logo for employment and HR business. RFS Logo Design offers free templates and a logo maker for employment brand logos. Generate and customize!','Remodel your employment and HR brand with a striking logo from RFS Logo Design’s Employment and HR Logo Maker. Browse through our selection of creative and professional templates specially designed for HR consultancies, job portals, or other employment services. Modify and adjust the fonts, icons, and colors as required to reflect your brand’s message. Our free tool’s aim is to make your experience as simple and enjoyable as possible, so you can have your logo ready in minutes and available to download immediately. Show your audience how you can connect talent with opportunity by creating a professional logo with RFS Logo Design’s Employment and HR Logo Maker.','Free Logo Maker for Employment and HR Services'),
+(20,'Engineering & Energy','engineering-energy-logo-maker','2024-07-29 12:37:59','2024-07-29 12:37:59','1','Engineering and Energy Logo Maker for Free - RFS Logo Design','Design your own logo for engineering and energy business. RFS Logo Design offers free templates and a logo maker for Engineering brand logos. Generate and customize!','Fire up your engineering business with a custom logo from RFS Logo Design’s Engineering and Energy Logo Maker. It is a great tool if you’re in engineering, tech, or renewable energy, as it features many modern and traditional styles that you can tweak and adjust. The fonts, colors, and icons can be changed to reflect your business\'s nature perfectly. Remember, a well-crafted logo might be just what’s missing in your business, so make sure you mix and match elements until you get the final design. Make a powerful impression in the engineering and energy sectors with the use of RFS Logo Design’s Engineering and Energy Logo Maker.','Free Logo Maker for Engineering and Energy Services'),
+(21,'Entertainment & Music','entertainment-music-logo-maker','2024-07-29 12:38:35','2024-07-29 12:41:53','1','Entertainment and Music Logo Maker for Free - RFS Logo Design','Design your own logo for entertainment and music business. RFS Logo Design offers free templates and a logo maker for music brand logos. Generate and customize!','Create a logo that truly captures your passion for music and entertainment with RFS Logo Design’s Entertainment and Music Logo Maker. Your record label or production company can utilize our free tool to get the best results. And if you’re an independent artist, rest assured, our design options can help you craft a logo that reflects your unique vibe. Feel free to experiment with different fonts, icons, and colors until you’re completely satisfied. Once done, you’ll have files ready to be used on albums, merchandise, promotional materials, and much more. Make an impressionable appearance in the music and entertainment industry with a logo made with RFS Logo Design’s Entertainment and Music Logo Maker.','Free Logo Maker for Entertainment and Music Companies'),
+(22,'Games & Gambling','games-gambling-logo-maker','2024-07-29 12:39:08','2024-07-29 12:41:04','1','Gamers and Gambling Logo Maker for Free - RFS Logo Design','Design your own logo for gamers and gambling business. RFS Logo Design offers free templates and a logo maker for gaming brand logos. Generate and customize!','Get that winning look for your games or gambling business with RFS Logo Design’s Games and Gambling Logo Maker. Our free tool can help you capture the thrill and excitement of your brand in just a few minutes. If you’re looking to create a logo for a casino, betting platform, or if you’re a game developer yourself, our user-friendly tool features a lot of bold and appealing templates to match your energy. You get access to files instantly after you finalize your design, so you can use them on your website and other materials immediately. Make a statement in the gaming and gambling industries with a logo from RFS Logo Design’s Games and Gambling Logo Maker.','Free Logo Maker for Games and Gambling Companies'),
+(23,'Home Improvement','home-improvement-logo-maker','2024-07-29 12:40:00','2024-07-29 12:40:00','1','Home Improvement Logo Maker for Free - RFS Logo Design','Design your own logo for home improvement business. RFS Logo Design offers free templates and a logo maker for home improvement brand logos. Generate and customize!','RFS Logo Design’s Home Improvement Logo Maker is just what you need to take your home improvement business to the next level. Whether it’s a new renovation idea or an added service, the logo maker has you covered. It is the perfect marketing tool that ensures you get the right audience for your brand. It offers a variety of customizable templates, color options, and design features, ensuring you get the right touch for your business. With the free RFS Logo Design’s Home Improvement Logo Maker, you get a logo that perfectly portrays your commitment to home renovations and makes life easier for your potential clients.','Free Logo Maker for Home Improvement Businesses'),
+(24,'Information Technology','information-technology-logo-maker','2024-07-29 12:43:15','2024-07-29 12:43:15','1','Information Technology Logo Maker for Free - RFS Logo Design','Design your own logo for information technology business. RFS Logo Design offers free templates and a logo maker for IT brand logos. Generate and customize now!','Now, you can design and create a worthy logo for your information technology business using RFS Logo Design’s Information Technology Logo Maker. Our free tool is the right solution for your brand, which ensures maximum reachability and branding. With an easy-to-use interface, you can choose from numerous design options. The ready-made templates guarantee a professional and sophisticated look for your brand. You can choose from your preferred color themes to add a personal touch to your logo. Information technology is about innovative solutions and providing services such as designing applications, networking, and cybersecurity, and RFS Logo Design’s Information Technology’s Logo Maker is here to ensure you get the best results for your brand.','Free Logo Maker for Information Technology Businesses'),
+(25,'Insurance','insurance-logo-maker','2024-07-29 12:43:51','2024-07-29 12:43:51','1','Insurance Logo Maker for Free - RFS Logo Design','Design your own logo for Insurance business. RFS Logo Design offers free templates and a logo maker for Insurance logo design. Generate and customize now!','RFS Logo Design’s Insurance Business Logo Maker is an important asset for portraying your brand’s identity. Your insurance business needs to stand out in terms of providing quality services to your clients. A logo for a brand is a key element and crucial for consumers to put their trust in your coverage plans and transparent services. You can avail of our free and customizable logo maker to help improve your brand’s image. There are custom fonts, colors, icons, etc. that can help you design a logo that aligns with the vision of your business. RFS Logo Design’s Insurance Logo Maker is all about ensuring that you have the right logo elements to help build trust between you and your clients.','Free Logo Maker for Insurance Businesses'),
+(26,'Internet','internet-logo-maker','2024-07-29 12:44:26','2024-07-29 12:44:26','1','Internet Logo Maker for Free - RFS Logo Design','Design your own logo for Internet business. RFS Logo Design offers free templates and a logo maker for Internet brand logos. Generate and customize now!','Now, you can avail of RFS Logo Design’s Internet Logo Maker for your internet business. A logo is an essential part of branding, as it really helps your audience know what your brand stands for. Any recognizable internet business would be known to provide hassle-free solutions in quick time for their customers. And to be recognizable, you should have a distinct symbol that sets you apart. What you need is a memorable logo that will help your customers remember your brand. Thanks to RFS Logo Design’s Internet Logo Maker, you can easily create a personalized logo that aligns with your business goals.','Free Logo Maker for Internet Business'),
+(27,'Investment & Finance','investment-finance-logo-maker','2024-07-29 12:44:58','2024-07-29 12:44:58','1','Investment and Finance Logo Maker for Free - RFS Logo Design','Design your own logo for Investment and Finance business. RFS Logo Design offers free templates and a logo maker for Finance brand logos. Generate and customize!','RFS Logo Design’s Investment and Finance Logo Maker is a much-needed asset for your business. It wouldn’t be wise to underestimate the importance of a striking logo for your organization. Whether it’s a new finance policy or an investment scheme, your audience should be aware of your brand. Your personalized logo will be crucial in sending the right message to your potential clients. It should be bold, vibrant, and loaded with sufficient icons and color themes. The free RFS Logo Design’s Investment and Finance Logo Maker is the tool you need to get maximum engagement for your business.','Free Logo Maker for Investment and Finance Businesses'),
+(28,'Jewelry & Gemstones','jewelry-gemstones-logo-maker','2024-07-29 12:45:42','2024-07-29 12:45:42','1','Jewelry and Gemstones Logo Maker for Free - RFS Logo Design','Design your own logo for Jewelry and Gemstones business. RFS Logo Design offers free templates and a logo maker for Jewelry brand logos. Generate and customize!','Now you can glow in the jewelry and gemstone industry by using RFS Logo Design’s Jewelry and Gemstones Logo Maker. Create a logo that shines bright like a diamond while also highlighting your brand’s beauty and elegance. If you own a jewelry store, design custom pieces, or sell rare stones, our free tool has all kinds of styles to match your brand identity. Explore the classic and timeless templates as well as the modern and trendy ones, and customize their fonts and colors until you make the perfect logo. Allow your logo to shine just as brightly as your finest jewelry and stones with the help of RFS Logo Design’s Jewelry and Gemstones Logo Maker.','Free Logo Maker for Jewelry and Gemstones Business'),
+(29,'Landscape','landscape-logo-maker','2024-07-29 12:46:17','2024-07-29 12:46:17','1','Landscape and Lawncare Logo Maker for Free - RFS Logo Design','Design your own logo for Landscape and Lawncare business. RFS Logo Design offers free templates and a logo maker for landscaping brand logos. Generate and customize!','Create a beautiful logo with RFS Logo Design’s Landscape Logo Maker to transform your landscaping business. Our tool is a great option if you’re looking to start a landscaping company or if you’re just refreshing your brand and want to attract new clients. This is because our logo maker offers many nature-inspired and elegant templates, and you can tweak them to match your brand’s personality. From rustic to modern, you’ll find a lot to choose from. Make the final changes and download high-resolution files right away. With RFS Logo Design\'s Landscape Logo Maker, get ready to give your landscaping business a fresh and polished look.','Free Logo Maker for Landscape Business'),
+(30,'Marketing','marketing-logo-maker','2024-07-29 12:46:48','2024-07-29 12:46:48','1','Marketing Logo Maker for Free - RFS Logo Design','Design your own logo for Marketing business. RFS Logo Design offers free templates and a logo maker for Marketing logo gesign. Generate and customize now!','Design an attractive and appealing logo for your marketing services by using RFS Logo Design’s Marketing Logo Maker. Creativity plays a huge role in marketing, and our tool has all sorts of creative options to align with your brand’s message. Plus, the design process is quite simple and enjoyable as well. If you’re looking to create a logo for your digital marketing agency or if you’re just rebranding, you know what to do now. Browse through our collection of trendy templates and customize until you know you’re going to stand out in the competitive marketing industry. Craft a cutting-edge look for your brand with RFS Logo Design’s Marketing Logo Maker.','Free Logo Maker for Marketing Service'),
+(31,'Medical & Pharmacy','medical-pharmacy-logo-maker','2024-07-29 12:47:18','2024-07-29 12:47:18','1','Medical and Pharmacy Logo Maker for Free - RFS Logo Design','Design your own logo for Medical and Pharmacy business. RFS Logo Design offers free templates and a logo maker for Medical logo design. Generate and customize!','If you want your brand to portray how committed you are to health and wellness, all you need to do is create a logo with RFS Logo Design’s Medical and Pharmacy Logo Maker. You can easily come up with a design that reflects your values of trust and care with the ready-made templates available. Our free logo maker allows you to modify the colors, fonts, and icons to help you design a logo that really stands out. Your logo is at the forefront of your brand, and there is no better way to show your dedication than by creating a professional logo. Make your business stand out with a custom logo from RFS Logo Design\'s Medical and Pharmacy Logo Maker.','Free Logo Maker for Medical and Pharmacy Businesses'),
+(32,'Photography','photography-logo-maker','2024-07-29 12:47:52','2024-07-29 12:47:52','1','Photography Logo Maker for Free - RFS Logo Design','Design your own logo for Photography brand. RFS Logo Design offers free templates and a logo maker for professional Photography logo design. Create and customize!','Give your photography business exactly what it needs: a memorable and unique logo from RFS Logo Design’s Photography Logo Maker. It is the perfect tool for event specialists, creative artists, or portrait photographers, as you get the option to really express your style and vibe through a logo. Choose from an array of artistic templates and adjust them to match your aesthetic. Once you’re happy with the final results, download the files straight away and use them on your website, social media, or anywhere you want to place your logo. Transform your passion into a recognizable photography brand with the help of RFS Logo Design’s Photography Logo Maker.','Free Logo Maker for Photography Business'),
+(33,'Printing & Publishing','printing-publishing-logo-maker','2024-07-29 12:48:29','2024-07-29 12:48:29','1','Printing and Publishing Logo Maker for Free - RFS Logo Design','Design your own logo for Printing and Publisher brand. RFS Logo Design offers free templates and a logo maker for printing logo design. Create and customize!','Paint the dull world of printing and publishing by creating a custom logo with RFS Logo Design’s Printing and Publishing Logo Maker. Running a print shop, a publishing house, or a graphic design studio? A creative and distinctive logo is all you need to make a difference. Our free tool allows you to explore the diverse templates available and also personalize them according to your brand’s vision. Whatever style you prefer, our logo maker has all the right elements to make it work. Develop a logo that shines well in the competitive industry of printing and publishing by making use of RFS Logo Design’s Printing and Publishing Logo Maker.','Free Logo Maker for Printing and Publishing Business'),
+(34,'Real Estate & Property','real-estate-property-logo-maker','2024-07-29 12:49:02','2024-07-29 12:49:02','1','Real Estate and Property Logo Maker for Free - RFS Logo Design','Design your own logo for Real Estate and Property business. RFS Logo Design offers free templates and a logo maker for real estate logo design. Create and customize!','Build up your real estate and property business with a logo that truly represents your brand by using RFS Logo Design’s Real Estate and Property Logo Maker. You don’t need to have any prior design experience; you just have to know what your brand stands for. If you’re a real estate agent or a property manager, then you know that portraying yourself as trustworthy and professional is so important. That’s where our free tool steps in, bringing along all the right design options for you to get started. Make a lasting impact and show your clients how dedicated you are by creating a personalized logo with RFS Logo Design’s Real Estate and Property Logo Maker.','Free Logo Maker for Real Estate and Property Businesses'),
+(35,'Religion & Spirituality','religion-spirituality-logo-maker','2024-07-29 12:49:31','2024-07-29 12:49:31','1','Religion and Spirituality Logo Maker for Free - RFS Logo Design','Design your own logo for Religion and Spirituality brand. RFS Logo Design offers free templates and a logo maker for Spirituality logo design. Create and customize!','Introducing RFS Logo Design’s Religion and Spirituality Logo Maker—all that you need to create a meaningful logo for your religion or spirituality center. If you run a church, a spirituality center, or just offer religious services of any kind, our free tool can help you craft a logo that conveys your mission visually. You can start off by browsing through our calm and symbolic templates and personalizing them according to your beliefs and values. Design a logo that inspires your audience and connects well with them with the help of RFS Logo Design’s Religion and Spirituality Logo Maker.','Free Logo Maker for Religion and Spirituality Centers'),
+(36,'Research & Development','research-development-logo-maker','2024-07-29 12:50:04','2024-07-29 12:50:04','1','Research and Development Logo Maker for Free - RFS Logo Design','Design your own logo for Research and Development brand. RFS Logo Design offers free templates and a logo maker for development logo design. Create and customize!','RFS Logo Design’s Research and Development Logo Maker gives you the opportunity to create an innovative logo for your R&D organization. It is a great tool to let your audience know more about your brand if you’re doing scientific research, working on technological advancements, or if you’re focused on product development. Our free logo maker can help you come up with a design that displays your forward-thinking approach as well as your dedication to innovation. The easily customizable templates available are also a great start for your logo design. Show off your commitment to advancing science and technology with RFS Logo Design’s Research and Development Logo Maker.','Free Logo Maker for Research & Development Organizations'),
+(37,'Restaurant & Food','restaurant-food-logo-maker','2024-07-29 12:50:35','2024-07-29 12:50:35','1','Restaurant and Food Logo Maker for Free - RFS Logo Design','Design your own logo for Restaurant and Food brand. RFS Logo Design offers free templates and a logo maker for Restaurant and Food logo design. Create and customize!','To attract more customers to your restaurant or food business, you should have a mouthwatering logo from RFS Logo Design’s Restaurant and Food Logo Maker. Whether we talk about a cute cafe, a fine dining restaurant, or a food cart, our tool can provide the perfect design options for all. Make sure to choose from the appetizing templates available in our collection and adjust them to your restaurant’s taste. When your logo is ready, download high-res files and put them to use instantly. Add that much-needed splash of creativity with a vibrant logo made with RFS Logo Design’s Restaurant and Food Logo Maker.','Free Logo Maker for Restaurant and Food Business'),
+(38,'Security','security-logo-maker','2024-07-29 12:51:08','2024-07-29 12:51:08','1','Security Logo Maker for Free - RFS Logo Design','Design your own logo for Security company. RFS Logo Design offers free templates and a logo maker for Security logo design. Create and customize now!','Build a strong and commanding image by creating a professional logo with RFS Logo Design’s Security Logo Maker. In this area, your logo should highlight strength, trust, and reliability. Our free tool has multiple templates made specially for the security industry, so whether you provide security services or surveillance systems, we have got you covered. Modify and adjust the fonts, colors, and icons of your logo design until you feel it reflects the nature of your services, that is, safety and security. With the use of RFS Logo Design’s Security Logo Maker, you can create a lasting impact by creating a logo that represents your dedication to security services.','Free Logo Maker for Security Services'),
+(39,'Spa & Massage','spa-massage-logo-maker','2024-07-29 12:51:46','2024-07-29 12:51:46','1','Spa and Massage Logo Maker for Free - RFS Logo Design','Design your own logo for Spa and Massage business. RFS Logo Design offers free templates and a logo maker for Spa logo design. Create and customize now!','Explore RFS Logo Design’s Spa and Massage Logo Maker and create a warm and inviting logo for your spa business. The purpose of a spa and massage business is to provide relaxation and some calm to its customers, and with our free tool, you can easily design a logo that reflects the nature of your business. With multiple elements at your fingertips, choose the style that suits you best, whether it is natural and earthy or modern and sophisticated. Invite your clients to experience tranquility and comfort at your spa business through a professional logo made with RFS Logo Design’s Spa and Massage Logo Maker.','Free Logo Maker for Spa and Massage Business'),
+(40,'Sports & Fitness','sports-fitness-logo-maker','2024-07-29 12:52:15','2024-07-29 12:52:15','1','Sports and Fitness Logo Maker for Free - RFS Logo Design','Design your own logo for Sports and Fitness business. RFS Logo Design offers free templates and a logo maker for Sports and Fitness logo design. Create and customize!','A standout logo made with RFS Logo Design’s Sports and Fitness Logo Maker might be just what your business needs. Whether you own a gym, provide personal training, or do anything sports-related, your logo needs to highlight the energy and passion of your business. Our easy-to-use tool can help you get that enthusiasm for your logo design. All you have to do is choose from a variety of templates made specially for the sports and business industries and start tweaking until you get it right. Your brand can have that competitive edge with the help of a custom logo from RFS Logo Design’s Sports and Fitness Logo Maker.','Free Logo Maker for Sports and Fitness Businesses'),
+(41,'Storage','storage-logo-maker','2024-07-29 12:52:46','2024-07-29 12:52:46','1','Storage Company Logo Maker for Free - RFS Logo Design','Design your own logo for Storage business. RFS Logo Design offers free templates and a logo maker for Storage logo design. Create and customize now!','With RFS Logo Design’s Storage Logo Maker, take your storage business to the next level by designing a creative logo. Our platform offers some solid and sturdy templates that allow customization of fonts, colors, and icons. So, if you manage storage systems, offer moving services, or run a warehouse, you can find all the right options here. Experiment with different styles until your logo perfectly reflects what your company stands for. Once you\'re satisfied with your design, you can immediately download high-resolution files. RFS Logo Design\'s Storage Logo Maker can help you boost your brand\'s visibility with a logo that assures customers that their belongings are in good hands.','Free Logo Maker for Storage Business'),
+(42,'Trade & Logistics','trade-logistics-logo-maker','2024-07-29 12:53:12','2024-07-29 12:53:12','1','Trade and Logistics Logo Maker for Free - RFS Logo Design','Design your own logo for Trade and Logistics business. RFS Logo Design offers free templates and a logo maker for Logistics logo design. Create and customize!','Use RFS Logo Design\'s Trade Logo Maker to design an outstanding logo for your trade and logistics business. With our tool, you\'ll be able to create a logo that speaks for itself in terms of the efficiency, reliability, and global reach of a shipping company, freight brokerage, or supply chain management service. Scroll through these trendy templates to get started, then customize the fonts, colors, and icons to your heart\'s desire in order to reflect a company\'s power and flexibility. Once your design is ready, you can download high-resolution files instantly. Get your brand name established in the trade and logistics business with a custom-designed logo with RFS Logo Design Trade Logo Maker.','Free Logo Maker for Trade and Logistics Businesses'),
+(43,'Travel & Hotel','travel-hotel-logo-maker','2024-07-29 12:53:41','2024-07-29 12:53:41','1','Travel Agency and Hotel Logo Maker for Free - RFS Logo Design','Design your own logo for Hotel and Travel agency. RFS Logo Design offers free templates and a logo maker for Travel company logo design. Create and customize!','Take your travel or hotel business to the next level by creating an original logo at RFS Logo Design’s Travel Logo Maker. No matter if you operate a boutique hotel, are the owner of a travel agent business, or are a tour company, our tool will help you design a logo that speaks of adventure, class, and hospitality. Look through our vast library of engaging templates, and then create your own with our huge collection of fonts, color schemes, and icons that express your individuality. Bring your brand to life with custom-tailored logos using the RFS Logo Design Travel and Hotel Logo Maker.','Free Logo Maker for Travel and Hotel Businesses'),
+(57,'Davis Roman','davis-roman-logo-maker','2024-08-05 10:17:31','2024-08-05 10:17:31','0','Numquam nostrum sit','Totam velit est ex c','Commodi consectetur','Voluptatibus consect'),
+(58,'Stephen Holcomb','stephen-holcomb-logo-maker','2024-08-05 11:43:56','2024-08-05 11:43:56','1','Ipsum tempora volup','Ullamco ut iusto com','In harum dolores dis','Duis sint repudianda');
 /*!40000 ALTER TABLE `categories` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `category_contents`
+--
+
+DROP TABLE IF EXISTS `category_contents`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `category_contents` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `category_id` bigint(20) unsigned NOT NULL,
+  `key` varchar(255) NOT NULL,
+  `value` text NOT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=127 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `category_contents`
+--
+
+LOCK TABLES `category_contents` WRITE;
+/*!40000 ALTER TABLE `category_contents` DISABLE KEYS */;
+INSERT INTO `category_contents` VALUES
+(71,58,'section-1-title','Sed animi natus id','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(72,58,'section-1-content','<p>Est dicta accusantiu.12312312312321<br>Est dicta accusantiu.</p><ol><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(73,58,'section-2-title','Iusto inventore dolo','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(74,58,'section-2-content','<p>Est dicta accusantiu.<br>Est dicta accusantiu.12312312312321</p><ol><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(75,58,'section-3-title','Unde perferendis sed','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(76,58,'section-3-content','<p>Est dicta accusantiu.<br>Est dicta accusantiu.</p><ol><li>Est dicta accusantiu.12312312312321</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(77,58,'section-4-title','Aliqua Perferendis','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(78,58,'section-4-content','<p>Est dicta accusantiu.<br>Est dicta accusantiu.</p><ol><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.12312312312321</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(79,58,'section-5-title','Tempore dolor enim','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(80,58,'section-5-content','<p>Est dicta accusantiu.<br>Est dicta accusantiu.</p><ol><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.12312312312321</li><li>Est dicta accusantiu.</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(81,58,'section-6-title','Ducimus inventore e','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(82,58,'section-6-content','<p>Est dicta accusantiu.<br>Est dicta accusantiu.</p><ol><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.</li><li>Est dicta accusantiu.12312312312321</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(83,58,'section-7-title','Assumenda officia fu','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(84,58,'section-7-content','<p>Est dicta accusantiu.12312312312321<br>Est dicta accusantiu.12312312312321</p><ol><li>Est dicta accusantiu.12312312312321</li><li>Est dicta accusantiu.12312312312321</li><li>Est dicta accusantiu.12312312312321</li><li>Est dicta accusantiu.12312312312321</li></ol>','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(85,58,'faq-1-title','Amet distinctio Re','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(86,58,'faq-1-content','Esse quis in suscipi','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(87,58,'faq-2-title','Delectus non distin','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(88,58,'faq-2-content','Animi voluptatem h','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(89,58,'faq-3-title','Voluptatem possimus','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(90,58,'faq-3-content','In eiusmod deleniti','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(91,58,'faq-4-title','Sunt accusamus ullam','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(92,58,'faq-4-content','Molestias perspiciat','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(93,58,'faq-5-title','Architecto ipsam omn','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(94,58,'faq-5-content','Tempora asperiores n','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(95,58,'faq-6-title','Sed ipsam voluptas q','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(96,58,'faq-6-content','Nihil quia adipisci','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(97,58,'faq-7-title','12312312312321','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(98,58,'faq-7-content','12312312312321','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(99,58,'faq-8-title','1231231231232112312312312321','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(100,58,'faq-8-content','1231231231232112312312312321','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(101,58,'faq-9-title','123123123123211231231231232112312312312321','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(102,58,'faq-9-content','123123123123211231231231232112312312312321','2024-08-05 13:13:10','2024-08-05 13:13:10'),
+(103,5,'section-1-title','Do non culpa cillum','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(104,5,'section-1-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.<br></li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(105,5,'section-2-title','Voluptas autem sint','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(106,5,'section-2-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.</li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(107,5,'section-3-title','Eos fugit cumque e','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(108,5,'section-3-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.</li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(109,5,'section-4-title','Dolorem officiis et','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(110,5,'section-4-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.</li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(111,5,'section-5-title','Non voluptate vitae','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(112,5,'section-5-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.</li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(113,5,'section-6-title','Id optio commodi do','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(114,5,'section-6-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.</li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(115,5,'section-7-title','Proident corporis u','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(116,5,'section-7-content','<p>Itaque autem eos ame.<br>Itaque autem eos ame.</p><ul><li>Itaque autem eos ame.</li><li>Itaque autem eos ame</li><li>Itaque autem eos ame.</li></ul>','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(117,5,'faq-1-title','Aut architecto volup','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(118,5,'faq-1-content','Dolore dolor amet e','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(119,5,'faq-2-title','Dicta accusamus pari','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(120,5,'faq-2-content','Ipsam alias commodi','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(121,5,'faq-3-title','Et fuga Alias conse','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(122,5,'faq-3-content','Natus harum est volu','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(123,5,'faq-4-title','Sint labore quia lab','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(124,5,'faq-4-content','Neque ratione offici','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(125,5,'faq-5-title','Porro praesentium si','2024-08-06 07:56:39','2024-08-06 07:56:39'),
+(126,5,'faq-5-content','A at velit voluptas','2024-08-06 07:56:39','2024-08-06 07:56:39');
+/*!40000 ALTER TABLE `category_contents` ENABLE KEYS */;
 UNLOCK TABLES;
 
 --
@@ -48736,6 +48865,36 @@ LOCK TABLES `failed_jobs` WRITE;
 UNLOCK TABLES;
 
 --
+-- Table structure for table `favourites`
+--
+
+DROP TABLE IF EXISTS `favourites`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `favourites` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `user_id` bigint(20) unsigned NOT NULL,
+  `product_id` bigint(20) unsigned NOT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `favourites`
+--
+
+LOCK TABLES `favourites` WRITE;
+/*!40000 ALTER TABLE `favourites` DISABLE KEYS */;
+INSERT INTO `favourites` VALUES
+(4,6,148,'2024-08-07 11:02:37','2024-08-07 11:02:37'),
+(7,6,294,'2024-08-08 08:54:29','2024-08-08 08:54:29'),
+(8,6,182,'2024-08-08 11:19:34','2024-08-08 11:19:34');
+/*!40000 ALTER TABLE `favourites` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `migrations`
 --
 
@@ -48747,7 +48906,7 @@ CREATE TABLE `migrations` (
   `migration` varchar(255) NOT NULL,
   `batch` int(11) NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=17 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -48770,7 +48929,9 @@ INSERT INTO `migrations` VALUES
 (11,'2023_12_18_161918_create_table_country_extra_table',1),
 (12,'2024_02_04_104238_for_users_table_to_add_number',1),
 (13,'2024_02_04_104404_create_user_otps_table',1),
-(14,'2024_02_07_154225_update_user_table_fields',1);
+(14,'2024_02_07_154225_update_user_table_fields',1),
+(15,'2024_08_03_191602_create_category_contents_table',2),
+(16,'2024_08_07_115748_create_favourites_table',3);
 /*!40000 ALTER TABLE `migrations` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -48829,7 +48990,14 @@ INSERT INTO `model_has_roles` VALUES
 (2,'App\\Models\\User',4),
 (3,'App\\Models\\User',5),
 (3,'App\\Models\\User',6),
-(3,'App\\Models\\User',7);
+(3,'App\\Models\\User',7),
+(3,'App\\Models\\User',8),
+(3,'App\\Models\\User',9),
+(3,'App\\Models\\User',10),
+(3,'App\\Models\\User',11),
+(3,'App\\Models\\User',12),
+(3,'App\\Models\\User',13),
+(3,'App\\Models\\User',14);
 /*!40000 ALTER TABLE `model_has_roles` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -48849,7 +49017,7 @@ CREATE TABLE `orders` (
   `updated_at` datetime DEFAULT NULL,
   `deleted_at` datetime DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -48859,10 +49027,11 @@ CREATE TABLE `orders` (
 LOCK TABLES `orders` WRITE;
 /*!40000 ALTER TABLE `orders` DISABLE KEYS */;
 INSERT INTO `orders` VALUES
-(1,6,'41',686,'2024-07-26 18:45:35','2024-07-26 18:45:35',NULL),
-(2,6,'42',37,'2024-07-26 18:47:48','2024-07-26 18:47:48',NULL),
-(3,6,'40',42,'2024-07-26 19:09:36','2024-07-26 19:09:36',NULL),
-(4,6,'29',681,'2024-07-27 14:33:40','2024-07-27 14:33:40',NULL);
+(6,6,'1',37,'2024-07-27 15:59:43','2024-07-27 15:59:43',NULL),
+(7,8,'2',711,'2024-07-27 16:49:13','2024-07-27 16:49:13',NULL),
+(8,6,'2',52,'2024-07-29 10:33:10','2024-07-29 10:33:10',NULL),
+(9,8,'63',681,'2024-08-01 18:52:06','2024-08-01 18:52:06',NULL),
+(10,6,'94',67,'2024-08-06 19:16:48','2024-08-06 19:16:48',NULL);
 /*!40000 ALTER TABLE `orders` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -49006,7 +49175,7 @@ CREATE TABLE `products` (
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `products_slug_unique` (`slug`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=299 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -49015,6 +49184,305 @@ CREATE TABLE `products` (
 
 LOCK TABLES `products` WRITE;
 /*!40000 ALTER TABLE `products` DISABLE KEYS */;
+INSERT INTO `products` VALUES
+(1,'E1','e1','e1.svg',NULL,2,NULL,'2024-07-27 15:46:33','2024-07-27 15:46:33'),
+(2,'b1','b1','b1.svg',NULL,3,NULL,'2024-07-27 16:38:46','2024-07-27 16:38:46'),
+(3,'B2','b2','b2.svg',NULL,3,NULL,'2024-07-27 16:39:21','2024-07-27 16:39:21'),
+(4,'ac-01','ac-01','ac-01.svg',NULL,4,NULL,'2024-08-01 11:09:30','2024-08-01 11:09:30'),
+(5,'ac-02','ac-02','ac-02.svg',NULL,4,NULL,'2024-08-01 11:09:46','2024-08-01 11:09:46'),
+(6,'ac-03','ac-03','ac-03.svg',NULL,4,NULL,'2024-08-01 11:10:18','2024-08-01 11:10:18'),
+(7,'ac-04','ac-04','ac-04.svg',NULL,4,NULL,'2024-08-01 11:10:52','2024-08-01 11:10:52'),
+(8,'ac-05','ac-05','ac-05.svg',NULL,4,NULL,'2024-08-01 11:11:15','2024-08-01 11:11:15'),
+(9,'ac-06','ac-06','ac-06.svg',NULL,4,NULL,'2024-08-01 11:11:30','2024-08-01 11:11:30'),
+(10,'ac-07','ac-07','ac-07.svg',NULL,4,NULL,'2024-08-01 11:11:56','2024-08-01 11:11:56'),
+(11,'ac-09','ac-09','ac-08.svg',NULL,4,NULL,'2024-08-01 11:13:59','2024-08-01 11:14:50'),
+(12,'ac-08','ac-08-1','ac-08-1.svg',NULL,4,NULL,'2024-08-01 11:14:18','2024-08-01 11:14:18'),
+(13,'ac-10','ac-10','ac-10.svg',NULL,4,NULL,'2024-08-01 11:16:40','2024-08-01 11:16:40'),
+(14,'ac-11','ac-11','ac-11.svg',NULL,4,NULL,'2024-08-01 11:17:10','2024-08-01 11:17:10'),
+(15,'ac-12','ac-12','ac-12.svg',NULL,4,NULL,'2024-08-01 11:17:44','2024-08-01 11:17:44'),
+(16,'ac-13','ac-13','ac-13.svg',NULL,4,NULL,'2024-08-01 11:17:57','2024-08-01 11:17:57'),
+(17,'ac-14','ac-14','ac-14.svg',NULL,4,NULL,'2024-08-01 11:18:16','2024-08-01 11:18:16'),
+(18,'ac-15','ac-15','ac-15.svg',NULL,4,NULL,'2024-08-01 11:18:28','2024-08-01 11:18:28'),
+(19,'ac-16','ac-16','ac-16.svg',NULL,4,NULL,'2024-08-01 11:19:02','2024-08-01 11:19:02'),
+(20,'ac-17','ac-17','ac-17.svg',NULL,4,NULL,'2024-08-01 11:19:15','2024-08-01 11:19:15'),
+(21,'ac-18','ac-18','ac-18.svg',NULL,4,NULL,'2024-08-01 11:19:59','2024-08-01 11:19:59'),
+(22,'ac-19','ac-19','ac-19.svg',NULL,4,NULL,'2024-08-01 11:20:36','2024-08-01 11:20:36'),
+(23,'ac-20','ac-20','ac-20.svg',NULL,4,NULL,'2024-08-01 11:20:50','2024-08-01 11:20:50'),
+(24,'ac-21','ac-21','ac-21.svg',NULL,4,NULL,'2024-08-01 11:21:05','2024-08-01 11:21:05'),
+(25,'ac-22','ac-22','ac-22.svg',NULL,4,NULL,'2024-08-01 11:21:18','2024-08-01 11:21:18'),
+(26,'ac-23','ac-23','ac-23.svg',NULL,4,NULL,'2024-08-01 11:21:32','2024-08-01 11:21:32'),
+(27,'ac-24','ac-24','ac-24.svg',NULL,4,NULL,'2024-08-01 11:21:46','2024-08-01 11:21:46'),
+(28,'ac-25','ac-25','ac-25.svg',NULL,4,NULL,'2024-08-01 11:22:00','2024-08-01 11:22:00'),
+(29,'ac-26','ac-26','ac-26.svg',NULL,4,NULL,'2024-08-01 11:22:13','2024-08-01 11:22:13'),
+(30,'ac-27','ac-27','ac-27.svg',NULL,4,NULL,'2024-08-01 11:22:30','2024-08-01 11:22:30'),
+(31,'ac-28','ac-28','ac-28.svg',NULL,4,NULL,'2024-08-01 11:22:42','2024-08-01 11:22:42'),
+(32,'ac-29','ac-29','ac-29.svg',NULL,4,NULL,'2024-08-01 11:22:56','2024-08-01 11:22:56'),
+(33,'ac-30','ac-30','ac-30.svg',NULL,4,NULL,'2024-08-01 11:23:11','2024-08-01 11:23:11'),
+(34,'advertising-01','advertising-01','advertising-01.svg',NULL,5,NULL,'2024-08-01 11:25:27','2024-08-01 11:25:27'),
+(35,'Advertising-02','advertising-02','advertising-02.svg',NULL,5,NULL,'2024-08-01 11:26:30','2024-08-01 11:26:30'),
+(36,'Advertising-03','advertising-03','advertising-03.svg',NULL,5,NULL,'2024-08-01 11:28:14','2024-08-01 11:28:14'),
+(37,'Advertising-04','advertising-04','advertising-04.svg',NULL,5,NULL,'2024-08-01 11:28:28','2024-08-01 11:28:28'),
+(38,'Advertising-05','advertising-05','advertising-05.svg',NULL,5,NULL,'2024-08-01 11:28:40','2024-08-01 11:28:40'),
+(39,'Advertising-06','advertising-06','advertising-06.svg',NULL,5,NULL,'2024-08-01 11:28:56','2024-08-01 11:28:56'),
+(40,'Advertising-07','advertising-07','advertising-07.svg',NULL,5,NULL,'2024-08-01 11:29:08','2024-08-01 11:29:08'),
+(41,'Advertising-08','advertising-08','advertising-08.svg',NULL,5,NULL,'2024-08-01 11:29:20','2024-08-01 11:29:20'),
+(42,'Advertising-09','advertising-09','advertising-09.svg',NULL,5,NULL,'2024-08-01 11:29:34','2024-08-01 11:29:34'),
+(43,'Advertising-10','advertising-10','advertising-10.svg',NULL,5,NULL,'2024-08-01 11:30:35','2024-08-01 11:30:35'),
+(44,'Advertising-11','advertising-11','advertising-11.svg',NULL,5,NULL,'2024-08-01 11:32:06','2024-08-01 11:32:06'),
+(45,'Advertising-12','advertising-12','advertising-12.svg',NULL,5,NULL,'2024-08-01 11:32:42','2024-08-01 11:32:42'),
+(46,'Advertising-13','advertising-13','advertising-13.svg',NULL,5,NULL,'2024-08-01 11:32:57','2024-08-01 11:32:57'),
+(47,'Advertising-14','advertising-14','advertising-14.svg',NULL,5,NULL,'2024-08-01 11:33:10','2024-08-01 11:33:10'),
+(48,'Advertising-15','advertising-15','advertising-15.svg',NULL,5,NULL,'2024-08-01 11:33:22','2024-08-01 11:33:22'),
+(49,'Advertising-16','advertising-16','advertising-16.svg',NULL,5,NULL,'2024-08-01 11:33:38','2024-08-01 11:33:38'),
+(50,'Advertising-17','advertising-17','advertising-17.svg',NULL,5,NULL,'2024-08-01 11:33:50','2024-08-01 11:33:50'),
+(51,'Advertising-18','advertising-18','advertising-18.svg',NULL,5,NULL,'2024-08-01 11:34:03','2024-08-01 11:34:03'),
+(52,'Advertising-19','advertising-19','advertising-19.svg',NULL,5,NULL,'2024-08-01 11:34:15','2024-08-01 11:34:15'),
+(53,'Advertising-20','advertising-20','advertising-20.svg',NULL,5,NULL,'2024-08-01 11:34:29','2024-08-01 11:34:29'),
+(54,'Advertising-21','advertising-21','advertising-21.svg',NULL,5,NULL,'2024-08-01 11:34:44','2024-08-01 11:34:44'),
+(55,'Advertising-22','advertising-22','advertising-22.svg',NULL,5,NULL,'2024-08-01 11:34:59','2024-08-01 11:34:59'),
+(56,'Advertising-23','advertising-23','advertising-23.svg',NULL,5,NULL,'2024-08-01 11:35:12','2024-08-01 11:35:12'),
+(57,'Advertising-24','advertising-24','advertising-24.svg',NULL,5,NULL,'2024-08-01 11:35:25','2024-08-01 11:35:25'),
+(58,'Advertising-25','advertising-25','advertising-25.svg',NULL,5,NULL,'2024-08-01 11:35:48','2024-08-01 11:35:48'),
+(59,'Advertising-26','advertising-26','advertising-26.svg',NULL,5,NULL,'2024-08-01 11:36:02','2024-08-01 11:36:02'),
+(60,'Advertising-27','advertising-27','advertising-27.svg',NULL,5,NULL,'2024-08-01 11:36:22','2024-08-01 11:36:22'),
+(61,'Advertising-28','advertising-28','advertising-28.svg',NULL,5,NULL,'2024-08-01 11:36:34','2024-08-01 11:36:34'),
+(62,'Advertising-29','advertising-29','advertising-29.svg',NULL,5,NULL,'2024-08-01 11:36:44','2024-08-01 11:36:44'),
+(63,'Advertising-30','advertising-30','advertising-30.svg',NULL,5,NULL,'2024-08-01 11:36:58','2024-08-01 11:36:58'),
+(64,'art-01','art-01','art-01.svg',NULL,10,NULL,'2024-08-02 12:23:05','2024-08-02 12:23:05'),
+(65,'art-02','art-02','art-02.svg',NULL,10,NULL,'2024-08-02 12:25:26','2024-08-02 12:25:26'),
+(66,'art-03','art-03','art-03.svg',NULL,10,NULL,'2024-08-02 12:25:43','2024-08-02 12:25:43'),
+(67,'art-04','art-04','art-04.svg',NULL,10,NULL,'2024-08-02 12:26:19','2024-08-02 12:26:19'),
+(68,'art-05','art-05','art-05.svg',NULL,10,NULL,'2024-08-02 12:26:36','2024-08-02 12:26:36'),
+(69,'art-06','art-06','art-06.svg',NULL,10,NULL,'2024-08-02 12:26:50','2024-08-02 12:26:50'),
+(70,'art-07','art-07','art-07.svg',NULL,10,NULL,'2024-08-02 12:27:03','2024-08-02 12:27:03'),
+(71,'art-08','art-08','art-08.svg',NULL,10,NULL,'2024-08-02 12:27:16','2024-08-02 12:27:16'),
+(72,'art-09','art-09','art-09.svg',NULL,10,NULL,'2024-08-02 12:27:30','2024-08-02 12:27:30'),
+(73,'art-10','art-10','art-10.svg',NULL,10,NULL,'2024-08-02 12:27:44','2024-08-02 12:27:44'),
+(74,'art-11','art-11','art-11.svg',NULL,10,NULL,'2024-08-02 12:28:04','2024-08-02 12:28:04'),
+(75,'art-12','art-12','art-12.svg',NULL,10,NULL,'2024-08-02 12:28:28','2024-08-02 12:28:28'),
+(76,'art-13','art-13','art-13.svg',NULL,10,NULL,'2024-08-02 12:28:46','2024-08-02 12:28:46'),
+(77,'art-14','art-14','art-14.svg',NULL,10,NULL,'2024-08-02 12:28:59','2024-08-02 12:28:59'),
+(78,'art-15','art-15','art-15.svg',NULL,10,NULL,'2024-08-02 12:29:12','2024-08-02 12:29:12'),
+(79,'art-16','art-16','art-16.svg',NULL,10,NULL,'2024-08-02 12:29:30','2024-08-02 12:29:30'),
+(80,'art-17','art-17','art-17.svg',NULL,10,NULL,'2024-08-02 12:29:43','2024-08-02 12:29:43'),
+(81,'art-18','art-18','art-18.svg',NULL,10,NULL,'2024-08-02 12:30:04','2024-08-02 12:30:04'),
+(82,'art-19','art-19','art-19.svg',NULL,10,NULL,'2024-08-02 12:30:21','2024-08-02 12:30:21'),
+(83,'art-20','art-20','art-20.svg',NULL,10,NULL,'2024-08-02 12:30:48','2024-08-02 12:30:48'),
+(84,'art-21','art-21','art-21.svg',NULL,10,NULL,'2024-08-02 12:31:09','2024-08-02 12:31:09'),
+(85,'art-22','art-22','art-22.svg',NULL,10,NULL,'2024-08-02 12:32:27','2024-08-02 12:32:27'),
+(86,'art-23','art-23','art-23.svg',NULL,10,NULL,'2024-08-02 12:32:40','2024-08-02 12:32:40'),
+(87,'art-24','art-24','art-24.svg',NULL,10,NULL,'2024-08-02 12:32:57','2024-08-02 12:32:57'),
+(88,'art-25','art-25','art-25.svg',NULL,10,NULL,'2024-08-02 12:33:30','2024-08-02 12:33:30'),
+(89,'art-26','art-26','art-26.svg',NULL,10,NULL,'2024-08-02 12:33:57','2024-08-02 12:33:57'),
+(90,'art-27','art-27','art-27.svg',NULL,10,NULL,'2024-08-02 12:34:10','2024-08-02 12:34:10'),
+(91,'art-28','art-28','art-28.svg',NULL,10,NULL,'2024-08-02 12:34:23','2024-08-02 12:34:23'),
+(92,'art-29','art-29','art-29.svg',NULL,10,NULL,'2024-08-02 12:34:39','2024-08-02 12:34:39'),
+(93,'art-30','art-30','art-30.svg',NULL,10,NULL,'2024-08-02 12:35:03','2024-08-02 12:35:03'),
+(94,'cleaning-01','cleaning-01','cleaning-01.svg',NULL,13,NULL,'2024-08-02 13:10:42','2024-08-02 13:10:42'),
+(95,'cleaning-02','cleaning-02','cleaning-02.svg',NULL,13,NULL,'2024-08-02 13:10:57','2024-08-02 13:10:57'),
+(96,'cleaning-03','cleaning-03','cleaning-03.svg',NULL,13,NULL,'2024-08-02 13:11:11','2024-08-02 13:11:11'),
+(97,'cleaning-04','cleaning-04','cleaning-04.svg',NULL,13,NULL,'2024-08-02 13:12:18','2024-08-02 13:12:18'),
+(98,'cleaning-05','cleaning-05','cleaning-05.svg',NULL,13,NULL,'2024-08-02 13:12:32','2024-08-02 13:12:32'),
+(99,'cleaning-06','cleaning-06','cleaning-06.svg',NULL,13,NULL,'2024-08-02 13:12:47','2024-08-02 13:12:47'),
+(100,'cleaning-07','cleaning-07','cleaning-07.svg',NULL,13,NULL,'2024-08-02 13:13:06','2024-08-02 13:13:06'),
+(101,'cleaning-08','cleaning-08','cleaning-08.svg',NULL,13,NULL,'2024-08-02 13:13:33','2024-08-02 13:13:33'),
+(102,'cleaning-09','cleaning-09','cleaning-09.svg',NULL,13,NULL,'2024-08-02 13:13:45','2024-08-02 13:13:45'),
+(103,'cleaning-10','cleaning-10','cleaning-10.svg',NULL,13,NULL,'2024-08-02 13:14:00','2024-08-02 13:14:00'),
+(104,'cleaning-11','cleaning-11','cleaning-11.svg',NULL,13,NULL,'2024-08-02 13:14:15','2024-08-02 13:14:15'),
+(105,'cleaning-12','cleaning-12','cleaning-12.svg',NULL,13,NULL,'2024-08-02 13:14:28','2024-08-02 13:14:28'),
+(106,'cleaning-13','cleaning-13','cleaning-13.svg',NULL,13,NULL,'2024-08-02 13:14:42','2024-08-02 13:14:42'),
+(107,'cleaning-14','cleaning-14','cleaning-14.svg',NULL,13,NULL,'2024-08-02 13:14:56','2024-08-02 13:14:56'),
+(108,'cleaning-15','cleaning-15','cleaning-15.svg',NULL,13,NULL,'2024-08-02 13:15:44','2024-08-02 13:15:44'),
+(109,'cleaning-16','cleaning-16','cleaning-16.svg',NULL,13,NULL,'2024-08-02 13:15:57','2024-08-02 13:15:57'),
+(110,'cleaning-17','cleaning-17','cleaning-17.svg',NULL,13,NULL,'2024-08-02 13:16:12','2024-08-02 13:16:12'),
+(111,'cleaning-18','cleaning-18','cleaning-18.svg',NULL,13,NULL,'2024-08-02 13:16:33','2024-08-02 13:16:33'),
+(112,'cleaning-19','cleaning-19','cleaning-19.svg',NULL,13,NULL,'2024-08-02 13:17:00','2024-08-02 13:17:00'),
+(113,'cleaning-20','cleaning-20','cleaning-20.svg',NULL,13,NULL,'2024-08-02 13:17:17','2024-08-02 13:17:17'),
+(114,'cleaning-21','cleaning-21','cleaning-21.svg',NULL,13,NULL,'2024-08-02 13:18:07','2024-08-02 13:18:07'),
+(115,'cleaning-22','cleaning-22','cleaning-22.svg',NULL,13,NULL,'2024-08-02 13:18:55','2024-08-02 13:18:55'),
+(116,'cleaning-23','cleaning-23','cleaning-23.svg',NULL,13,NULL,'2024-08-02 13:19:09','2024-08-02 13:19:09'),
+(117,'cleaning-24','cleaning-24','cleaning-24.svg',NULL,13,NULL,'2024-08-02 13:19:26','2024-08-02 13:19:26'),
+(118,'cleaning-25','cleaning-25','cleaning-25.svg',NULL,13,NULL,'2024-08-02 13:19:42','2024-08-02 13:19:42'),
+(119,'cleaning-26','cleaning-26','cleaning-26.svg',NULL,13,NULL,'2024-08-02 13:20:01','2024-08-02 13:20:01'),
+(120,'cleaning-27','cleaning-27','cleaning-27.svg',NULL,13,NULL,'2024-08-02 13:20:16','2024-08-02 13:20:16'),
+(121,'cleaning-28','cleaning-28','cleaning-28.svg',NULL,13,NULL,'2024-08-02 13:20:36','2024-08-02 13:20:36'),
+(122,'cleaning-29','cleaning-29','cleaning-29.svg',NULL,13,NULL,'2024-08-02 13:20:56','2024-08-02 13:20:56'),
+(123,'cleaning-30','cleaning-30','cleaning-30.svg',NULL,13,NULL,'2024-08-02 13:21:09','2024-08-02 13:21:09'),
+(124,'animal-01','animal-01','animal-01.svg',NULL,8,NULL,'2024-08-02 13:25:54','2024-08-02 13:25:54'),
+(125,'animal-02','animal-02','animal-02.svg',NULL,8,NULL,'2024-08-02 13:26:09','2024-08-02 13:26:09'),
+(126,'animal-03','animal-03','animal-03.svg',NULL,8,NULL,'2024-08-02 13:27:21','2024-08-02 13:27:21'),
+(127,'animal-04','animal-04','animal-04.svg',NULL,8,NULL,'2024-08-02 13:27:55','2024-08-02 13:27:55'),
+(128,'animal-05','animal-05','animal-05.svg',NULL,8,NULL,'2024-08-02 13:28:08','2024-08-02 13:28:08'),
+(129,'animal-06','animal-06','animal-06.svg',NULL,8,NULL,'2024-08-02 13:28:21','2024-08-02 13:28:21'),
+(130,'animal-07','animal-07','animal-07.svg',NULL,8,NULL,'2024-08-02 13:28:34','2024-08-02 13:28:34'),
+(131,'animal-08','animal-08','animal-08.svg',NULL,8,NULL,'2024-08-02 13:28:46','2024-08-02 13:28:46'),
+(132,'animal-09','animal-09','animal-09.svg',NULL,8,NULL,'2024-08-02 13:28:58','2024-08-02 13:28:58'),
+(133,'animal-10','animal-10','animal-10.svg',NULL,8,NULL,'2024-08-02 13:29:13','2024-08-02 13:29:13'),
+(134,'animal-11','animal-11','animal-11.svg',NULL,8,NULL,'2024-08-02 13:29:25','2024-08-02 13:29:25'),
+(135,'animal-12','animal-12','animal-12.svg',NULL,8,NULL,'2024-08-02 13:29:36','2024-08-02 13:29:36'),
+(136,'animal-13','animal-13','animal-13.svg',NULL,8,NULL,'2024-08-02 13:29:47','2024-08-02 13:29:47'),
+(137,'animal-14','animal-14','animal-14.svg',NULL,8,NULL,'2024-08-02 13:30:00','2024-08-02 13:30:00'),
+(138,'animal-15','animal-15','animal-15.svg',NULL,8,NULL,'2024-08-02 13:30:11','2024-08-02 13:30:11'),
+(139,'animal-16','animal-16','animal-16.svg',NULL,8,NULL,'2024-08-02 13:30:24','2024-08-02 13:30:24'),
+(140,'animal-17','animal-17','animal-17.svg',NULL,8,NULL,'2024-08-02 13:30:37','2024-08-02 13:30:37'),
+(141,'animal-18','animal-18','animal-18.svg',NULL,8,NULL,'2024-08-02 13:30:50','2024-08-02 13:30:50'),
+(142,'animal-19','animal-19','animal-19.svg',NULL,8,NULL,'2024-08-02 13:31:03','2024-08-02 13:31:03'),
+(143,'animal-20','animal-20','animal-20.svg',NULL,8,NULL,'2024-08-02 13:31:24','2024-08-02 13:31:24'),
+(144,'animal-21','animal-21','animal-21.svg',NULL,8,NULL,'2024-08-02 13:31:40','2024-08-02 13:31:40'),
+(145,'animal-22','animal-22','animal-22.svg',NULL,8,NULL,'2024-08-02 13:31:52','2024-08-02 13:31:52'),
+(146,'animal-23','animal-23','animal-23.svg',NULL,8,NULL,'2024-08-02 13:32:04','2024-08-02 13:32:04'),
+(147,'animal-24','animal-24','animal-24.svg',NULL,8,NULL,'2024-08-02 13:32:31','2024-08-02 13:32:31'),
+(148,'animal-25','animal-25','animal-25.svg',NULL,8,NULL,'2024-08-02 13:32:43','2024-08-02 13:32:43'),
+(149,'animal-26','animal-26','animal-26.svg',NULL,8,NULL,'2024-08-02 13:32:57','2024-08-02 13:32:57'),
+(150,'animal-27','animal-27','animal-27.svg',NULL,8,NULL,'2024-08-02 13:33:16','2024-08-02 13:33:16'),
+(151,'animal-28','animal-28','animal-28.svg',NULL,8,NULL,'2024-08-02 13:33:41','2024-08-02 13:33:41'),
+(152,'animal-29','animal-29','animal-29.svg',NULL,8,NULL,'2024-08-02 13:33:55','2024-08-02 13:33:55'),
+(153,'animal-30','animal-30','animal-30.svg',NULL,8,NULL,'2024-08-02 13:34:12','2024-08-02 13:34:12'),
+(154,'Afashion-01','afashion-01','afashion-01.svg',NULL,9,NULL,'2024-08-02 13:37:03','2024-08-02 13:37:03'),
+(155,'Afashion-02','afashion-02','afashion-02.svg',NULL,9,NULL,'2024-08-02 13:38:42','2024-08-02 13:38:42'),
+(156,'Afashion-03','afashion-03','afashion-03.svg',NULL,9,NULL,'2024-08-02 13:38:55','2024-08-02 13:38:55'),
+(157,'Afashion-04','afashion-04','afashion-04.svg',NULL,9,NULL,'2024-08-02 13:39:08','2024-08-02 13:39:08'),
+(158,'Afashion-05','afashion-05','afashion-05.svg',NULL,9,NULL,'2024-08-02 13:42:30','2024-08-02 13:42:30'),
+(159,'Afashion-06','afashion-06','afashion-06.svg',NULL,9,NULL,'2024-08-02 13:42:44','2024-08-02 13:42:44'),
+(160,'Afashion-07','afashion-07','afashion-07.svg',NULL,9,NULL,'2024-08-02 13:42:58','2024-08-02 13:42:58'),
+(161,'Afashion-08','afashion-08','afashion-08.svg',NULL,9,NULL,'2024-08-02 13:46:21','2024-08-02 13:46:21'),
+(162,'Afashion-09','afashion-09','afashion-09.svg',NULL,9,NULL,'2024-08-02 13:46:36','2024-08-02 13:46:36'),
+(163,'Afashion-10','afashion-10','afashion-10.svg',NULL,9,NULL,'2024-08-02 13:46:51','2024-08-02 13:46:51'),
+(164,'Afashion-11','afashion-11','afashion-11.svg',NULL,9,NULL,'2024-08-02 13:47:04','2024-08-02 13:47:04'),
+(165,'Afashion-12','afashion-12','afashion-12.svg',NULL,9,NULL,'2024-08-02 13:47:22','2024-08-02 13:47:22'),
+(166,'Afashion-13','afashion-13','afashion-13.svg',NULL,9,NULL,'2024-08-02 13:47:35','2024-08-02 13:47:35'),
+(167,'Afashion-14','afashion-14','afashion-14.svg',NULL,9,NULL,'2024-08-02 13:47:48','2024-08-02 13:47:48'),
+(168,'Afashion-15','afashion-15','afashion-15.svg',NULL,9,NULL,'2024-08-02 13:48:01','2024-08-02 13:48:01'),
+(169,'Afashion-16','afashion-16','afashion-16.svg',NULL,9,NULL,'2024-08-02 13:48:14','2024-08-02 13:48:14'),
+(170,'Afashion-17','afashion-17','afashion-17.svg',NULL,9,NULL,'2024-08-02 13:48:29','2024-08-02 13:48:29'),
+(171,'Afashion-18','afashion-18','afashion-18.svg',NULL,9,NULL,'2024-08-02 13:49:13','2024-08-02 13:49:13'),
+(172,'Afashion-19','afashion-19','afashion-19.svg',NULL,9,NULL,'2024-08-02 14:18:45','2024-08-02 14:18:45'),
+(173,'Afashion-20','afashion-20','afashion-20.svg',NULL,9,NULL,'2024-08-02 14:20:30','2024-08-02 14:20:30'),
+(174,'Afashion-21','afashion-21','afashion-21.svg',NULL,9,NULL,'2024-08-02 14:21:06','2024-08-02 14:21:06'),
+(175,'Afashion-22','afashion-22','afashion-22.svg',NULL,9,NULL,'2024-08-02 14:21:21','2024-08-02 14:21:21'),
+(176,'Afashion-23','afashion-23','afashion-23.svg',NULL,9,NULL,'2024-08-02 14:21:34','2024-08-02 14:21:34'),
+(177,'Afashion-24','afashion-24','afashion-24.svg',NULL,9,NULL,'2024-08-02 14:22:41','2024-08-02 14:22:41'),
+(178,'Afashion-25','afashion-25','afashion-25.svg',NULL,9,NULL,'2024-08-02 14:23:01','2024-08-02 14:23:01'),
+(179,'Afashion-26','afashion-26','afashion-26.svg',NULL,9,NULL,'2024-08-02 14:23:14','2024-08-02 14:23:14'),
+(180,'Afashion-27','afashion-27','afashion-27.svg',NULL,9,NULL,'2024-08-02 14:23:44','2024-08-02 14:23:44'),
+(181,'Afashion-28','afashion-28','afashion-28.svg',NULL,9,NULL,'2024-08-02 14:23:55','2024-08-02 14:23:55'),
+(182,'Afashion-29','afashion-29','afashion-29.svg',NULL,9,NULL,'2024-08-02 14:24:06','2024-08-02 14:24:06'),
+(183,'alphabets-01','alphabets-01','alphabets-01.svg',NULL,7,NULL,'2024-08-02 14:29:38','2024-08-02 14:29:38'),
+(184,'alphabets-02','alphabets-02','alphabets-02.svg',NULL,7,NULL,'2024-08-02 14:29:56','2024-08-02 14:29:56'),
+(185,'alphabets-03','alphabets-03','alphabets-03.svg',NULL,7,NULL,'2024-08-02 14:30:36','2024-08-02 14:30:36'),
+(186,'alphabets-04','alphabets-04','alphabets-04.svg',NULL,7,NULL,'2024-08-02 14:30:55','2024-08-02 14:30:55'),
+(187,'alphabets-05','alphabets-05','alphabets-05.svg',NULL,7,NULL,'2024-08-02 14:31:15','2024-08-02 14:31:15'),
+(188,'alphabets-06','alphabets-06','alphabets-06.svg',NULL,7,NULL,'2024-08-02 14:31:28','2024-08-02 14:31:28'),
+(189,'alphabets-07','alphabets-07','alphabets-07.svg',NULL,7,NULL,'2024-08-02 14:31:43','2024-08-02 14:31:43'),
+(190,'alphabets-08','alphabets-08','alphabets-08.svg',NULL,7,NULL,'2024-08-02 14:31:57','2024-08-02 14:31:57'),
+(191,'alphabets-09','alphabets-09','alphabets-09.svg',NULL,7,NULL,'2024-08-02 14:34:31','2024-08-02 14:34:31'),
+(192,'alphabets-10','alphabets-10','alphabets-10.svg',NULL,7,NULL,'2024-08-02 14:34:46','2024-08-02 14:34:46'),
+(193,'alphabets-11','alphabets-11','alphabets-11.svg',NULL,7,NULL,'2024-08-02 14:35:01','2024-08-02 14:35:01'),
+(194,'alphabets-12','alphabets-12','alphabets-12.svg',NULL,7,NULL,'2024-08-02 14:35:13','2024-08-02 14:35:13'),
+(195,'alphabets-13','alphabets-13','alphabets-13.svg',NULL,7,NULL,'2024-08-02 14:35:28','2024-08-02 14:35:28'),
+(196,'alphabets-14','alphabets-14','alphabets-14.svg',NULL,7,NULL,'2024-08-02 14:36:36','2024-08-02 14:36:36'),
+(197,'alphabets-15','alphabets-15','alphabets-15.svg',NULL,7,NULL,'2024-08-02 14:36:47','2024-08-02 14:36:47'),
+(198,'alphabets-16','alphabets-16','alphabets-16.svg',NULL,7,NULL,'2024-08-02 14:37:00','2024-08-02 14:37:00'),
+(199,'alphabets-17','alphabets-17','alphabets-17.svg',NULL,7,NULL,'2024-08-02 14:37:12','2024-08-02 14:37:12'),
+(200,'alphabets-18','alphabets-18','alphabets-18.svg',NULL,7,NULL,'2024-08-02 14:37:23','2024-08-02 14:37:23'),
+(201,'alphabets-19','alphabets-19','alphabets-19.svg',NULL,7,NULL,'2024-08-02 14:37:35','2024-08-02 14:37:35'),
+(202,'alphabets-20','alphabets-20','alphabets-20.svg',NULL,7,NULL,'2024-08-02 14:37:50','2024-08-02 14:37:50'),
+(203,'alphabets-21','alphabets-21','alphabets-21.svg',NULL,7,NULL,'2024-08-02 14:40:59','2024-08-02 14:40:59'),
+(204,'alphabets-22','alphabets-22','alphabets-22.svg',NULL,7,NULL,'2024-08-02 14:41:59','2024-08-02 14:41:59'),
+(205,'alphabets-23','alphabets-23','alphabets-23.svg',NULL,7,NULL,'2024-08-02 14:42:11','2024-08-02 14:42:11'),
+(206,'alphabets-24','alphabets-24','alphabets-24.svg',NULL,7,NULL,'2024-08-02 14:42:25','2024-08-02 14:42:25'),
+(207,'alphabets-25','alphabets-25','alphabets-25.svg',NULL,7,NULL,'2024-08-02 14:42:39','2024-08-02 14:42:39'),
+(208,'alphabets-26','alphabets-26','alphabets-26.svg',NULL,7,NULL,'2024-08-02 14:43:03','2024-08-02 14:43:03'),
+(209,'agriculture-01','agriculture-01','agriculture-01.svg',NULL,6,NULL,'2024-08-02 15:13:41','2024-08-02 15:13:41'),
+(210,'agriculture-02','agriculture-02','agriculture-02.svg',NULL,6,NULL,'2024-08-02 15:13:57','2024-08-02 15:13:57'),
+(211,'agriculture-03','agriculture-03','agriculture-03.svg',NULL,6,NULL,'2024-08-02 15:14:10','2024-08-02 15:14:10'),
+(212,'agriculture-04','agriculture-04','agriculture-04.svg',NULL,6,NULL,'2024-08-02 15:14:25','2024-08-02 15:14:25'),
+(213,'agriculture-05','agriculture-05','agriculture-05.svg',NULL,6,NULL,'2024-08-02 15:15:38','2024-08-02 15:15:38'),
+(214,'agriculture-06','agriculture-06','agriculture-06.svg',NULL,6,NULL,'2024-08-02 15:15:56','2024-08-02 15:15:56'),
+(215,'agriculture-07','agriculture-07','agriculture-07.svg',NULL,6,NULL,'2024-08-02 15:16:14','2024-08-02 15:16:14'),
+(216,'agriculture-08','agriculture-08','agriculture-08.svg',NULL,6,NULL,'2024-08-02 15:18:20','2024-08-02 15:18:20'),
+(217,'agriculture-09','agriculture-09','agriculture-09.svg',NULL,6,NULL,'2024-08-02 15:18:34','2024-08-02 15:18:34'),
+(218,'agriculture-10','agriculture-10','agriculture-10.svg',NULL,6,NULL,'2024-08-02 15:19:10','2024-08-02 15:19:10'),
+(219,'agriculture-11','agriculture-11','agriculture-11.svg',NULL,6,NULL,'2024-08-02 15:19:22','2024-08-02 15:19:22'),
+(220,'agriculture-12','agriculture-12','agriculture-12.svg',NULL,6,NULL,'2024-08-02 15:19:35','2024-08-02 15:19:35'),
+(221,'agriculture-13','agriculture-13','agriculture-13.svg',NULL,6,NULL,'2024-08-02 15:19:47','2024-08-02 15:19:47'),
+(222,'agriculture-14','agriculture-14','agriculture-14.svg',NULL,6,NULL,'2024-08-02 15:20:01','2024-08-02 15:20:01'),
+(223,'agriculture-15','agriculture-15','agriculture-15.svg',NULL,6,NULL,'2024-08-02 15:20:13','2024-08-02 15:20:13'),
+(224,'agriculture-16','agriculture-16','agriculture-16.svg',NULL,6,NULL,'2024-08-02 15:31:46','2024-08-02 15:31:46'),
+(225,'agriculture-17','agriculture-17','agriculture-17.svg',NULL,6,NULL,'2024-08-02 15:32:00','2024-08-02 15:32:00'),
+(226,'agriculture-18','agriculture-18','agriculture-18.svg',NULL,6,NULL,'2024-08-02 15:32:12','2024-08-02 15:32:12'),
+(227,'agriculture-19','agriculture-19','agriculture-19.svg',NULL,6,NULL,'2024-08-02 15:32:23','2024-08-02 15:32:23'),
+(228,'agriculture-20','agriculture-20','agriculture-20.svg',NULL,6,NULL,'2024-08-02 15:32:37','2024-08-02 15:32:37'),
+(229,'agriculture-21','agriculture-21','agriculture-21.svg',NULL,6,NULL,'2024-08-02 15:33:07','2024-08-02 15:33:07'),
+(230,'agriculture-22','agriculture-22','agriculture-22.svg',NULL,6,NULL,'2024-08-02 15:33:19','2024-08-02 15:33:19'),
+(231,'agriculture-23','agriculture-23','agriculture-23.svg',NULL,6,NULL,'2024-08-02 15:33:32','2024-08-02 15:33:32'),
+(232,'agriculture-24','agriculture-24','agriculture-24.svg',NULL,6,NULL,'2024-08-02 15:33:46','2024-08-02 15:33:46'),
+(233,'agriculture-25','agriculture-25','agriculture-25.svg',NULL,6,NULL,'2024-08-02 15:33:58','2024-08-02 15:33:58'),
+(234,'agriculture-26','agriculture-26','agriculture-26.svg',NULL,6,NULL,'2024-08-02 15:34:16','2024-08-02 15:34:16'),
+(235,'agriculture-27','agriculture-27','agriculture-27.svg',NULL,6,NULL,'2024-08-02 15:34:31','2024-08-02 15:34:31'),
+(236,'agriculture-28','agriculture-28','agriculture-28.svg',NULL,6,NULL,'2024-08-02 15:34:44','2024-08-02 15:34:44'),
+(237,'agriculture-29','agriculture-29','agriculture-29.svg',NULL,6,NULL,'2024-08-02 15:35:02','2024-08-02 15:35:02'),
+(238,'agriculture-30','agriculture-30','agriculture-30.svg',NULL,6,NULL,'2024-08-02 15:35:15','2024-08-02 15:35:15'),
+(239,'childcare-01','childcare-01','childcare-01.svg',NULL,12,NULL,'2024-08-02 15:51:55','2024-08-02 15:51:55'),
+(240,'childcare-02','childcare-02','childcare-02.svg',NULL,12,NULL,'2024-08-02 15:52:44','2024-08-02 15:52:44'),
+(241,'childcare-03','childcare-03','childcare-03.svg',NULL,12,NULL,'2024-08-02 15:53:08','2024-08-02 15:53:08'),
+(242,'childcare-04','childcare-04','childcare-04.svg',NULL,12,NULL,'2024-08-02 15:53:30','2024-08-02 15:53:30'),
+(243,'childcare-05','childcare-05','childcare-05.svg',NULL,12,NULL,'2024-08-02 15:54:38','2024-08-02 15:54:38'),
+(244,'childcare-06','childcare-06','childcare-06.svg',NULL,12,NULL,'2024-08-02 15:56:22','2024-08-02 15:56:22'),
+(245,'childcare-07','childcare-07','childcare-07.svg',NULL,12,NULL,'2024-08-02 15:56:34','2024-08-02 15:56:34'),
+(246,'childcare-08','childcare-08','childcare-08.svg',NULL,12,NULL,'2024-08-02 15:56:48','2024-08-02 15:56:48'),
+(247,'childcare-09','childcare-09','childcare-09.svg',NULL,12,NULL,'2024-08-02 15:57:02','2024-08-02 15:57:02'),
+(248,'childcare-10','childcare-10','childcare-10.svg',NULL,12,NULL,'2024-08-02 15:57:16','2024-08-02 15:57:16'),
+(249,'childcare-11','childcare-11','childcare-11.svg',NULL,12,NULL,'2024-08-02 15:57:37','2024-08-02 15:57:37'),
+(250,'childcare-12','childcare-12','childcare-12.svg',NULL,12,NULL,'2024-08-02 15:57:51','2024-08-02 15:57:51'),
+(251,'childcare-13','childcare-13','childcare-13.svg',NULL,12,NULL,'2024-08-02 15:58:09','2024-08-02 15:58:09'),
+(252,'childcare-14','childcare-14','childcare-14.svg',NULL,12,NULL,'2024-08-02 15:59:02','2024-08-02 15:59:02'),
+(253,'childcare-15','childcare-15','childcare-15.svg',NULL,12,NULL,'2024-08-02 15:59:17','2024-08-02 15:59:17'),
+(254,'childcare-16','childcare-16','childcare-16.svg',NULL,12,NULL,'2024-08-02 15:59:30','2024-08-02 15:59:30'),
+(255,'childcare-17','childcare-17','childcare-17.svg',NULL,12,NULL,'2024-08-02 15:59:43','2024-08-02 15:59:43'),
+(256,'childcare-18','childcare-18','childcare-18.svg',NULL,12,NULL,'2024-08-02 15:59:58','2024-08-02 15:59:58'),
+(257,'childcare-19','childcare-19','childcare-19.svg',NULL,12,NULL,'2024-08-02 16:00:09','2024-08-02 16:00:09'),
+(258,'childcare-20','childcare-20','childcare-20.svg',NULL,12,NULL,'2024-08-02 16:00:30','2024-08-02 16:00:30'),
+(259,'childcare-21','childcare-21','childcare-21.svg',NULL,12,NULL,'2024-08-02 16:00:43','2024-08-02 16:00:43'),
+(260,'childcare-22','childcare-22','childcare-22.svg',NULL,12,NULL,'2024-08-02 16:01:03','2024-08-02 16:01:03'),
+(261,'childcare-23','childcare-23','childcare-23.svg',NULL,12,NULL,'2024-08-02 16:01:50','2024-08-02 16:01:50'),
+(262,'childcare-24','childcare-24','childcare-24.svg',NULL,12,NULL,'2024-08-02 16:05:16','2024-08-02 16:05:16'),
+(263,'childcare-25','childcare-25','childcare-25.svg',NULL,12,NULL,'2024-08-02 16:06:54','2024-08-02 16:06:54'),
+(264,'childcare-26','childcare-26','childcare-26.svg',NULL,12,NULL,'2024-08-02 16:09:03','2024-08-02 16:09:03'),
+(265,'childcare-27','childcare-27','childcare-27.svg',NULL,12,NULL,'2024-08-02 16:09:19','2024-08-02 16:09:19'),
+(266,'childcare-28','childcare-28','childcare-28.svg',NULL,12,NULL,'2024-08-02 16:09:33','2024-08-02 16:09:33'),
+(267,'childcare-29','childcare-29','childcare-29.svg',NULL,12,NULL,'2024-08-02 16:09:49','2024-08-02 16:09:49'),
+(268,'childcare-30','childcare-30','childcare-30.svg',NULL,12,NULL,'2024-08-02 16:10:05','2024-08-02 16:10:05'),
+(269,'beauty-03','beauty-03','beauty-03.svg',NULL,3,NULL,'2024-08-02 16:14:47','2024-08-02 16:14:47'),
+(270,'beauty-04','beauty-04','beauty-04.svg',NULL,3,NULL,'2024-08-02 16:15:05','2024-08-02 16:15:05'),
+(271,'beauty-06','beauty-06','beauty-05.svg',NULL,3,NULL,'2024-08-02 16:15:23','2024-08-02 16:22:53'),
+(272,'beauty-05','beauty-05-1','beauty-05-1.svg',NULL,3,NULL,'2024-08-02 16:16:32','2024-08-02 16:16:32'),
+(273,'beauty-07','beauty-07','beauty-07.svg',NULL,3,NULL,'2024-08-02 16:24:17','2024-08-02 16:24:17'),
+(274,'beauty-08','beauty-08','beauty-08.svg',NULL,3,NULL,'2024-08-02 16:25:24','2024-08-02 16:25:24'),
+(275,'beauty-09','beauty-09','beauty-09.svg',NULL,3,NULL,'2024-08-02 16:26:27','2024-08-02 16:26:27'),
+(276,'beauty-10','beauty-10','beauty-10.svg',NULL,3,NULL,'2024-08-02 16:26:42','2024-08-02 16:26:42'),
+(277,'beauty-11','beauty-11','beauty-11.svg',NULL,3,NULL,'2024-08-02 16:26:57','2024-08-02 16:26:57'),
+(278,'beauty-12','beauty-12','beauty-12.svg',NULL,3,NULL,'2024-08-02 16:27:15','2024-08-02 16:27:15'),
+(279,'beauty-13','beauty-13','beauty-13.svg',NULL,3,NULL,'2024-08-02 16:27:27','2024-08-02 16:27:27'),
+(280,'beauty-14','beauty-14','beauty-14.svg',NULL,3,NULL,'2024-08-02 16:27:40','2024-08-02 16:27:40'),
+(281,'beauty-15','beauty-15','beauty-15.svg',NULL,3,NULL,'2024-08-02 16:27:59','2024-08-02 16:27:59'),
+(282,'beauty-16','beauty-16','beauty-16.svg',NULL,3,NULL,'2024-08-02 16:28:12','2024-08-02 16:28:12'),
+(283,'beauty-17','beauty-17','beauty-17.svg',NULL,3,NULL,'2024-08-02 16:28:24','2024-08-02 16:28:24'),
+(284,'beauty-18','beauty-18','beauty-18.svg',NULL,3,NULL,'2024-08-02 16:28:43','2024-08-02 16:28:43'),
+(285,'beauty-19','beauty-19','beauty-19.svg',NULL,3,NULL,'2024-08-02 16:28:58','2024-08-02 16:28:58'),
+(286,'beauty-20','beauty-20','beauty-20.svg',NULL,3,NULL,'2024-08-02 16:29:20','2024-08-02 16:29:20'),
+(287,'beauty-21','beauty-21','beauty-21.svg',NULL,3,NULL,'2024-08-02 16:29:33','2024-08-02 16:29:33'),
+(288,'beauty-22','beauty-22','beauty-22.svg',NULL,3,NULL,'2024-08-02 16:29:46','2024-08-02 16:29:46'),
+(289,'beauty-23','beauty-23','beauty-23.svg',NULL,3,NULL,'2024-08-02 16:30:00','2024-08-02 16:30:00'),
+(290,'beauty-24','beauty-24','beauty-24.svg',NULL,3,NULL,'2024-08-02 16:30:14','2024-08-02 16:30:14'),
+(291,'beauty-25','beauty-25','beauty-25.svg',NULL,3,NULL,'2024-08-02 16:30:26','2024-08-02 16:30:26'),
+(292,'beauty-26','beauty-26','beauty-26.svg',NULL,3,NULL,'2024-08-02 16:30:37','2024-08-02 16:30:37'),
+(293,'beauty-27','beauty-27','beauty-27.svg',NULL,3,NULL,'2024-08-02 16:30:55','2024-08-02 16:30:55'),
+(294,'beauty-28','beauty-28','beauty-28.svg',NULL,3,NULL,'2024-08-02 16:31:06','2024-08-02 16:31:06'),
+(295,'beauty-29','beauty-29','beauty-29.svg',NULL,3,NULL,'2024-08-02 16:31:22','2024-08-02 16:31:22'),
+(296,'beauty-30','beauty-30','beauty-30.svg',NULL,3,NULL,'2024-08-02 16:31:45','2024-08-02 16:31:45'),
+(297,'beauty-31','beauty-31','beauty-31.svg',NULL,3,NULL,'2024-08-02 16:32:06','2024-08-02 16:32:06'),
+(298,'beauty-32','beauty-32','beauty-32.svg',NULL,3,NULL,'2024-08-02 16:32:19','2024-08-02 16:32:19');
 /*!40000 ALTER TABLE `products` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -53306,7 +53774,7 @@ CREATE TABLE `users` (
   `is_package` tinyint(1) DEFAULT 0,
   PRIMARY KEY (`id`),
   UNIQUE KEY `users_email_unique` (`email`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -53316,11 +53784,18 @@ CREATE TABLE `users` (
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
 INSERT INTO `users` VALUES
-(1,'Admin','admin@gmail.com','2024-06-11 10:24:29','$2y$10$R5vmPWANHZjxPjjBF3V03e8SdxLV.fAtT1WqeMPPwEIwWnYT3/I2y','dark','2v7mJ4caynK3r2x7wWmDDZ25bKdyCRMTRUrqMwqlbsoRgPEPDcSb1fjMFeq7','2024-06-11 10:24:29','2024-06-14 14:17:06',NULL,NULL,NULL,NULL),
+(1,'Admin','admin@gmail.com','2024-06-11 10:24:29','$2y$10$55O2HV/JlYzkrjjXyMn2luyhyvqKMYJ1bXvXA0a5HWAF5ItTHoLla','dark','VJjNv6KURw5OsxqGCiIIV3zipkrz7zJw5l3FNGl4twCq1u6OS7ij6l0C2948','2024-06-11 10:24:29','2024-06-14 14:17:06',NULL,NULL,NULL,NULL),
 (2,'User','testvendor@gmail.com','2024-06-11 10:24:29','$2y$10$R5vmPWANHZjxPjjBF3V03e8SdxLV.fAtT1WqeMPPwEIwWnYT3/I2y','dark','7ecNYr6G4BaapHWw3K96NuGqLKczK6AfKyMWOavKcpUk7buCimBEPEt3tL4P','2024-06-11 10:24:29','2024-06-11 10:24:29',NULL,NULL,NULL,NULL),
 (5,'test','test@test.com',NULL,'$2y$10$R5vmPWANHZjxPjjBF3V03e8SdxLV.fAtT1WqeMPPwEIwWnYT3/I2y','dark',NULL,'2024-06-14 13:42:16','2024-06-14 13:42:16',NULL,NULL,NULL,NULL),
-(6,'adnan','adnankhan125@gmail.com',NULL,'$2y$10$o39lw4p1fwFKxYVn9NaVmu6bBalIIS5X17idMuVdegVIzoZ7ZC4AK','dark',NULL,'2024-07-16 10:53:10','2024-07-16 10:53:10',NULL,NULL,NULL,NULL),
-(7,'hamza','hamza@gmail.com',NULL,'$2y$10$715R7KI8RCAtnvM5EE1l5u2bAWdNb3ZHVy40sDtcWE1xtbJBywB3G','dark',NULL,'2024-07-17 04:14:19','2024-07-17 04:14:19',NULL,NULL,NULL,NULL);
+(6,'adnan123123','adnankhan125@gmail.com',NULL,'$2y$10$55O2HV/JlYzkrjjXyMn2luyhyvqKMYJ1bXvXA0a5HWAF5ItTHoLla','dark',NULL,'2024-07-16 10:53:10','2024-08-06 15:09:49',NULL,NULL,NULL,NULL),
+(7,'hamza','hamza@gmail.com',NULL,'$2y$10$715R7KI8RCAtnvM5EE1l5u2bAWdNb3ZHVy40sDtcWE1xtbJBywB3G','dark',NULL,'2024-07-17 04:14:19','2024-07-17 04:14:19',NULL,NULL,NULL,NULL),
+(8,'rida','ridaali.rfs@gmail.com',NULL,'$2y$10$r0KkGQtJ.RHqPme4TSF6oe7rR7ZHWL0hQJfH1EjRwkDKK37gyiCxm','light',NULL,'2024-07-27 16:45:25','2024-07-27 16:55:30',NULL,NULL,NULL,0),
+(9,'amir','amir@123gmail.com',NULL,'$2y$10$3BgyzJqkuIMB/sogEawFr.zzmDIFrQG4qHVN3YdOmpyZHMi.18ZbW','dark',NULL,'2024-07-27 16:51:58','2024-08-02 12:37:03',NULL,NULL,NULL,0),
+(10,'faisal','faisal123@gmail.com',NULL,'$2y$10$sqlueIhR/r2no0RTY1WklO34JuhbZMMs.q8fO3K9pEvdAbz4uIi9m','dark',NULL,'2024-08-01 19:46:50','2024-08-01 19:46:50',NULL,NULL,NULL,0),
+(11,'raheel','raheelrasheed289@gmail.com',NULL,'$2y$10$XqzddMfIGZVHBeianIFoTetyq6KPhcyuDYKSNjLe2oKLrZ40M/3/y','light',NULL,'2024-08-03 14:07:59','2024-08-03 14:08:16',NULL,NULL,NULL,0),
+(12,'Rida Ali','ridaali.rao@gmail.com',NULL,'$2y$10$sDz1l95tZkU0IWHdh563le2TIGTIM8YvQ1xLXM18YVAoXUtGviwR.','dark',NULL,'2024-08-03 14:39:37','2024-08-03 14:39:37',NULL,NULL,NULL,0),
+(13,'hamza','hamzasarwar.rfs@gmail.com',NULL,'$2y$10$k/kowVQ6vo88rS39f8PqeOL854xBGPZ//mPtsIRNQv8v6sGgruOcG','dark',NULL,'2024-08-03 16:47:45','2024-08-03 16:47:45',NULL,NULL,NULL,0),
+(14,'Murphy Armstrong','woje@mailinator.com',NULL,'$2y$10$ombBLVmz8z8/yyj8fyIyDedXJ9n/tGBPtBis3w81AvBhK1rRPRbLi','dark',NULL,'2024-08-06 14:33:20','2024-08-06 14:33:20','13213213213',NULL,NULL,0);
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -53333,4 +53808,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2024-07-27 20:34:17
+-- Dump completed on 2024-08-09 16:34:27

@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Site;
 use App\Models\Category;
 use App\Models\Product;
 use App\Models\Order;
+use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 use Stripe\Charge;
@@ -51,7 +52,6 @@ class MainController extends \App\Http\Controllers\Controller
 
     public function selectCategory()
     {
-        
         $categories = Category::orderBy('id', 'DESC')->get();
         return view('site/selectcategory', compact('categories'));
     }
@@ -67,13 +67,14 @@ class MainController extends \App\Http\Controllers\Controller
             // Fetch products where `category_id` matches the single category ID
             $products = Product::where('category_id', '=', $category)
                 ->orderBy('id', 'DESC')
-                ->paginate(10);
+                ->paginate(12);
         } else {
             // Handle the case where no category ID is available (optional)
-            $products = Product::orderBy('id', 'DESC')->get();
+            $products = Product::orderBy('id', 'DESC')->paginate(12);
         }
         $categories = Category::orderBy('id', 'ASC')->get();
-        return view('site/selectlogo', compact('categories', 'products'));
+        $favourites = auth()->user()?->favourites->toArray();
+        return view('site/selectlogo', compact('categories', 'products', 'favourites'));
     }
 
 
@@ -135,11 +136,10 @@ class MainController extends \App\Http\Controllers\Controller
     }
     public function selectLogoCategory($category)
     {
-
+        
         // Check if a category ID is available
         if ($category) {
             $categoryObj = Category::where('slug', $category)->firstOrFail();
-
             // Fetch products where `category_id` matches the single category ID
             // $products = Product::where('slug', '=', $category)
             //                    ->orderBy('id', 'DESC')
@@ -150,9 +150,9 @@ class MainController extends \App\Http\Controllers\Controller
             })
                 ->orderBy('id', 'DESC')
                 ->paginate(20);
-
             $cmsData = $categoryObj->cmsData();
             $faqData = $categoryObj->faqData();
+            $headingsData = $categoryObj->headings();
             $categoryObj = $categoryObj->toArray();
         } else {
             // Handle the case where no category ID is available (optional)
@@ -160,30 +160,28 @@ class MainController extends \App\Http\Controllers\Controller
         }
 
         $categories = Category::orderBy('id', 'DESC')->get();
-        return view('site.new-logo', compact('categories', 'products', 'category', 'categoryObj', 'cmsData', 'faqData'));
+        $favourites = auth()->user()?->favourites->toArray();
+        return view('site.new-logo', compact('categories', 'products', 'category', 'categoryObj', 'cmsData', 'faqData', 'favourites', 'headingsData'));
     }
 
     public function preview()
     {
-
         $userId = auth()->user()?->id;
         $image = session('image');
-        $product = Product::where('image', $image)->first();
+        $productId = Product::where('image', $image)->value('id');
 
-        if ($product) {
-            $productId = $product->id;
-        }
+        // if ($product) {
+        //     $productId = $product->id;
+        // }
         // die($productId."AAAAAA".auth()->user()->id );
         $hasOrder = Order::where('product_id', $productId)
             ->where('user_id',  $userId)
             ->exists();
-
         return view('site/preview', compact('hasOrder'));
     }
 
     public function packages()
     {
-
         return view('site/packages');
     }
 
@@ -244,6 +242,16 @@ class MainController extends \App\Http\Controllers\Controller
     {
         $data = $request->all();
         $this->logoService->saveLogo($data['logoString'], $data['userId'], $data['productId']);
+        
+        if(!Order::where([
+            'user_id' => $data['userId'],
+            'product_id' => $data['productId']
+        ])->exists()) {
+            Order::create([
+                'user_id' => $data['userId'],
+                'product_id' => $data['productId']
+            ]);
+        }
         // $this->sessionService->clearSessionData();
     }
 
@@ -316,6 +324,19 @@ class MainController extends \App\Http\Controllers\Controller
         ]);
 
         // $this->sessionService->clearSessionData();
+    }
 
+    public function orders() {
+        $userWithOrders = transformArrayToObject(auth()->user()->load('orders.product')->toArray());
+        return view('site.orders', [
+            'user' => $userWithOrders
+        ]);
+    }
+
+    function accountDetails() {
+        $user = auth()->user();
+        return view('site.account-details', [
+            'user' => $user
+        ]);
     }
 }
