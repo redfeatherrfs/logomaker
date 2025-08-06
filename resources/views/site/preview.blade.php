@@ -18,11 +18,10 @@
 
         .heading {
             font-family: Poppins, sans-serif;
-            background-color: #3557BF;
-            color: white;
+            /* background-color: #3557BF; */
+            color: black;
         }
-
-        .heading h1 {
+        .heading h1 {MERCHANDISE & ACCESSORIES
             margin: 0;
         }
 
@@ -72,38 +71,38 @@
 
         .first-section .mockup-wrapper .logo-wrapper-3 .logo-mockup {
             position: absolute;
-            width: 160px;
-            height: 160px;
+            width: 150px;
+            height: 100px;
         }
 
         .first-section .mockup-wrapper .logo-wrapper-4 .logo-mockup {
             position: absolute;
-            width: 130px;
-            height: 140px;
+            width: 115px;
+            height: 90px;
         }
 
         .first-section .mockup-wrapper .logo-wrapper-1 {
             position: absolute;
             bottom: 210px;
-            left: 217px;
+            left: 125px;
         }
 
         .first-section .mockup-wrapper .logo-wrapper-2 {
             position: absolute;
-            bottom: 258px;
-            left: 352px;
+            bottom: 260px;
+            left: 260px;
         }
 
         .first-section .mockup-wrapper .logo-wrapper-3 {
             position: absolute;
-            bottom: 440px;
-            left: 357px;
+            bottom: 400px;
+            left: 274px;
         }
 
         .first-section .mockup-wrapper .logo-wrapper-4 {
             position: absolute;
-            bottom: 256px;
-            right: 645px;
+            bottom: 230px;
+            right: 544px;
         }
 
         .purple-bg {
@@ -131,14 +130,14 @@
 
         .second-section .mockup-wrapper .logo-mockup {
             position: absolute;
-            width: 100px;
-            height: 100px;
+            width: 130px;
+            height: 85px;
         }
 
         .second-section .mockup-wrapper .logo-wrapper {
             position: absolute;
-            top: 161px;
-            left: 620px;
+            top: 175px;
+            left: 520px;
             rotate: -25deg;
         }
 
@@ -167,15 +166,15 @@
 
         .third-section .mockup-wrapper .logo-mockup {
             position: absolute;
-            width: 110px;
-            height: 95px;
+            width: 100px;
+            height: 70px;
         }
 
         .third-section .mockup-wrapper .logo-wrapper {
             position: absolute;
-            top: 169px;
-            left: 575px;
-            rotate: -20deg;
+            top: 180px;
+            left: 495px;
+            rotate: -21deg;
         }
 
         .pink-bg {
@@ -204,13 +203,13 @@
         .fourth-section .mockup-wrapper .logo-mockup {
             position: absolute;
             width: 60px;
-            height: 50px;
+            height: 40px;
         }
 
         .fourth-section .mockup-wrapper .logo-wrapper {
             position: absolute;
-            top: 122px;
-            left: 523px;
+            top: 125px;
+            left: 425px;
             rotate: -38deg;
         }
 
@@ -241,32 +240,32 @@
         .fifth-section .mockup-wrapper .logo-mockup {
             position: absolute;
             width: 110px;
-            height: 100px;
+            height: 75px;
         }
 
         .fifth-section .mockup-wrapper .logo-wrapper-1 {
             position: absolute;
-            top: 55px;
-            left: 490px;
+            top: 65px;
+            left: 385px;
             rotate: 90deg;
         }
 
         .fifth-section .mockup-wrapper .logo-wrapper-2 {
             position: absolute;
-            top: 50px;
-            left: 571px;
+            top: 60px;
+            left: 480px;
         }
 
         .fifth-section .mockup-wrapper .logo-wrapper-3 {
             position: absolute;
-            bottom: 249px;
-            right: 440px;
+            bottom: 235px;
+            right: 349px;
         }
 
         .fifth-section .mockup-wrapper .logo-wrapper-4 {
             position: absolute;
-            bottom: 143px;
-            right: 478px;
+            bottom: 125px;
+            right: 380px;
         }
 
         .sixth-section .mockup-wrapper {
@@ -289,14 +288,14 @@
 
         .sixth-section .mockup-wrapper .logo-mockup {
             position: absolute;
-            width: 140px;
+            width: 190px;
             height: 120px;
         }
 
         .sixth-section .mockup-wrapper .logo-wrapper {
             position: absolute;
-            bottom: 215px;
-            left: 575px;
+            bottom: 220px;
+            left: 465px;
         }
 
         /*********************** Responsive Start ***********************/
@@ -321,7 +320,7 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 {
-                right: 556px;
+                right: 544px;
             }
 
             .second-section .mockup-wrapper .logo-wrapper {
@@ -337,7 +336,7 @@
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-1 {
-                left: 396px;
+                left: 385px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-2 {
@@ -353,7 +352,7 @@
             }
 
             .sixth-section .mockup-wrapper .logo-wrapper {
-                left: 486px;
+                /* left: 486px; */
             }
         }
 
@@ -361,7 +360,7 @@
         @media (max-width: 1199.98px) {
             .preview-section .logo-mockup {
                 width: 250px;
-                height: 250px;
+                height: 200px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-1 {
@@ -373,11 +372,11 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 {
-                left: 180px;
+                left: 184px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 {
-                right: 466px;
+                right: 454px;
             }
 
             .second-section .mockup-wrapper .logo-wrapper {
@@ -393,7 +392,7 @@
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-1 {
-                left: 305px;
+                left: 295px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-2 {
@@ -401,7 +400,7 @@
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-3 {
-                right: 264px;
+                right: 258px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-4 {
@@ -409,16 +408,16 @@
             }
 
             .sixth-section .mockup-wrapper .logo-wrapper {
-                left: 398px;
+                left: 375px;
             }
         }
 
         /* For screen 768px to 991px */
         @media (max-width: 991.98px) {
-            /* .preview-section .logo-mockup {
-                                            width: 200px;
-                                            height: 200px;
-                                        } */
+            .preview-section .logo-mockup {
+                width: 250px;
+                height: 175px;
+            }
 
             .first-section .mockup-wrapper {
                 height: 368px;
@@ -430,13 +429,14 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 .logo-mockup {
-                width: 135px;
-                height: 142px;
+                width: 115px;
+                height: 90px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 .logo-mockup {
-                width: 110px;
-                height: 125px;
+                width: 90px;
+
+                height: 75px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-1 {
@@ -450,13 +450,13 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 {
-                left: 125px;
-                bottom: 360px;
+                left: 133px;
+                bottom: 330px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 {
-                right: 352px;
-                bottom: 215px;
+                right: 338px;
+                bottom: 185px;
             }
 
             .second-section .mockup-wrapper .logo-wrapper {
@@ -472,17 +472,18 @@
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-1 {
-                left: 200px;
+                left: 195px;
                 top: 75px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-2 {
                 left: 265px;
-                top: 62px;
+                top: 75px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-3 {
-                right: 165px;
+                right: 162px;
+
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-4 {
@@ -490,7 +491,7 @@
             }
 
             .sixth-section .mockup-wrapper .logo-wrapper {
-                left: 275px;
+                left: 260px;
             }
         }
 
@@ -498,7 +499,7 @@
         @media (max-width: 767.98px) {
             .preview-section .logo-mockup {
                 width: 200px;
-                height: 200px;
+                height: 150px;
             }
 
             .preview-section a.btn {
@@ -515,37 +516,37 @@
 
             .first-section .mockup-wrapper .logo-mockup {
                 width: 25px;
-                height: 25px;
+                height: 20px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 .logo-mockup {
-                width: 105px;
-                height: 115px;
+                width: 80px;
+                height: 61px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 .logo-mockup {
-                width: 90px;
-                height: 100px;
+                width: 65px;
+                height: 55px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-1 {
                 left: 16px;
-                bottom: 126px;
+                bottom: 123px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-2 {
                 left: 92px;
-                bottom: 155px;
+                bottom: 151px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 {
-                left: 90px;
-                bottom: 276px;
+                left: 101px;
+                bottom: 235px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 {
-                right: 264px;
-                bottom: 163px;
+                right: 249px;
+                bottom: 140px;
             }
 
             .second-section .mockup-wrapper .logo-wrapper {
@@ -578,27 +579,27 @@
 
             .fifth-section .mockup-wrapper .logo-mockup {
                 width: 80px;
-                height: 90px;
+                height: 60px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-1 {
-                left: 155px;
-                top: 45px;
+                left: 143px;
+                top: 50px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-2 {
                 left: 200px;
-                top: 35px;
+                top: 47px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-3 {
                 right: 120px;
-                bottom: 193px;
+                bottom: 175px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-4 {
-                right: 145px;
-                bottom: 113px;
+                right: 140px;
+                bottom: 100px;
             }
 
             .sixth-section h2 {
@@ -606,7 +607,7 @@
             }
 
             .sixth-section .mockup-wrapper .logo-wrapper {
-                left: 185px;
+                left: 170px;
             }
         }
 
@@ -626,32 +627,38 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-1 {
-                left: 13px;
-                bottom: 129px;
+                left: 15px;
+                bottom: 123px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-2 {
-                left: 80px;
-                bottom: 153px;
+                left: 82px;
+                bottom: 147px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 {
-                left: 85px;
-                bottom: 246px;
+                left: 89px;
+                bottom: 227px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 {
-                right: 224px;
+                right: 219px;
+            }
+
+            .first-section .mockup-wrapper .logo-mockup {
+                width: 20px;
+                height: 15px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 .logo-mockup {
-                width: 80px;
-                height: 90px;
+                width: 70px;
+                height: 55px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 .logo-mockup {
-                width: 65px;
-                height: 90px;
+                width: 55px;
+
+                height: 45px;
             }
 
             .second-section .mockup-wrapper {
@@ -686,6 +693,7 @@
 
             .third-section .mockup-wrapper .logo-wrapper {
                 left: 160px;
+
             }
 
             .fourth-section .mockup-wrapper {
@@ -720,22 +728,23 @@
 
             .fifth-section .mockup-wrapper .logo-mockup {
                 width: 70px;
-                height: 70px;
+                height: 50px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-1 {
-                left: 135px;
-                top: 60px;
+                left: 125px;
+                top: 65px;
             }
+
 
             .fifth-section .mockup-wrapper .logo-wrapper-2 {
                 left: 180px;
-                top: 55px;
+                top: 60px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-3 {
-                right: 105px;
-                bottom: 183px;
+                right: 106px;
+                bottom: 168px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-4 {
@@ -756,8 +765,8 @@
             }
 
             .sixth-section .mockup-wrapper .logo-wrapper {
-                left: 160px;
-                bottom: 225px;
+                left: 137px;
+                bottom: 218px;
             }
         }
 
@@ -775,13 +784,13 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 .logo-mockup {
-                width: 60px;
-                height: 70px;
+                width: 50px;
+                height: 35px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 .logo-mockup {
-                width: 50px;
-                height: 70px;
+                width: 40px;
+                height: 35px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-1 {
@@ -795,13 +804,13 @@
             }
 
             .first-section .mockup-wrapper .logo-wrapper-3 {
-                left: 60px;
-                bottom: 178px;
+                left: 65px;
+                bottom: 155px;
             }
 
             .first-section .mockup-wrapper .logo-wrapper-4 {
-                right: 162px;
-                bottom: 114px;
+                right: 158px;
+                bottom: 93px;
             }
 
             .second-section .mockup-wrapper {
@@ -871,27 +880,27 @@
 
             .fifth-section .mockup-wrapper .logo-mockup {
                 width: 50px;
-                height: 50px;
+                height: 35px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-1 {
-                left: 95px;
-                top: 35px;
+                left: 90px;
+                top: 40px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-2 {
                 left: 130px;
-                top: 34px;
+                top: 40px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-3 {
                 right: 75px;
-                bottom: 125px;
+                bottom: 115px;
             }
 
             .fifth-section .mockup-wrapper .logo-wrapper-4 {
                 right: 90px;
-                bottom: 75px;
+                bottom: 65px;
             }
 
             .sixth-section h2 {
@@ -908,7 +917,7 @@
             }
 
             .sixth-section .mockup-wrapper .logo-wrapper {
-                left: 100px;
+                left: 75px;
             }
 
         }
@@ -929,14 +938,25 @@
         </div>
 
         <div class="d-flex justify-content-center align-items-center">
-            <img src="" alt="logo" class="logo-mockup">
+            <img src="" alt="logo" class="logo-mockup" ondragstart="return false;" oncontextmenu="return false;">
         </div>
 
         <div class="d-flex justify-content-center align-items-center mt-4">
             <a href="{{ route('maker') }}" class="btn btn-lg customize me-1">
                 <i class="fa fa-angle-left" aria-hidden="true"></i>&nbsp; Customize
             </a>
-            @guest
+            @if ($hasOrder)
+                <button id="save-logo" class="btn btn-lg btn-success ms-1">Look Perfect</button>
+            @else
+                <a href="{{ route('packages') }}" class="btn btn-lg btn-success ms-1">Look Perfect</a>
+            @endif
+
+            {{-- @auth
+            @else
+                <a href="{{ route('login') }}" class="btn btn-lg btn-success ms-1" id="updateButton">Look Perfect</a>
+            @endauth --}}
+
+            {{-- @guest
                 <a href="{{ route('login') }}" class="btn btn-lg btn-success ms-1" id="updateButton">Look Perfect</a>
             @else
                 @if ($hasOrder)
@@ -944,7 +964,7 @@
                 @else
                     <a href="{{ route('packages') }}" class="btn btn-lg btn-success ms-1">Look Perfect</a>
                 @endif
-            @endguest
+            @endguest --}}
         </div>
     </div>
 
@@ -996,23 +1016,23 @@
         </div>
     </div>
 
-    <div class="fourth-section pink-bg py-4 py-md-5">
-        <div class="container text-center">
-            <h3>Complete identity design</h3>
-            <h2>BRANDED STATIONERY</h2>
+    <!--<div class="fourth-section pink-bg py-4 py-md-5">-->
+    <!--    <div class="container text-center">-->
+    <!--        <h3>Complete identity design</h3>-->
+    <!--        <h2>BRANDED STATIONERY</h2>-->
 
-            <div class="mockup-wrapper mt-md-4">
-                <div class="logo-wrapper">
-                    <img class="logo-mockup" alt="logo">
-                </div>
-            </div>
-        </div>
-    </div>
+    <!--        <div class="mockup-wrapper mt-md-4">-->
+    <!--            <div class="logo-wrapper">-->
+    <!--                <img class="logo-mockup" alt="logo">-->
+    <!--            </div>-->
+    <!--        </div>-->
+    <!--    </div>-->
+    <!--</div>-->
 
     <div class="fifth-section dark-bg py-4 py-md-5">
         <div class="container text-center">
             <h3>Show off your new brand</h3>
-            <h2>MERCHANDISE & ACCESSORIES</h2>
+            <h2>BRANDED STATIONERY</h2>
 
             <div class="mockup-wrapper mt-md-4">
                 <div class="logo-wrapper-1">
@@ -1031,10 +1051,10 @@
         </div>
     </div>
 
-    <div class="sixth-section pt-4 pt-md-5">
+    <div class="sixth-section py-4 py-md-5">
         <div class="container text-center">
             <h3>Get more buzz for your startup</h3>
-            <h2>SOCIAL MEDIA DESIGNS</h2>
+            <h2>MERCHANDISE & ACCESSORIES</h2>
 
             <div class="mockup-wrapper mt-md-4">
                 <div class="logo-wrapper">
@@ -1045,110 +1065,237 @@
     </div>
 
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{{ asset('js/ajaxSetup.js') }}"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/4.5.0/fabric.min.js"></script>
     <script>
         var company = @json(session('company', []));
         var image = @json(session('image', []));
     </script>
+    @php
+        $fontSize =
+            isset($product->logomaker_font_size) && strlen($product->logomaker_font_size) > 1
+                ? $product->logomaker_font_size
+                : '38px';
+    @endphp
+
     <script>
         var canvas = new fabric.Canvas('logo-canvas');
+        // var dataURL
 
         $(document).ready(function() {
-            canvas.setWidth(505);
-            canvas.setHeight(440);
+
+            canvas.setWidth(400);
+            canvas.setHeight(250);
 
             // Load SVG function
             function loadCarSVG() {
                 $.ajax({
-                    url: 'category-image/' + image, // Adjust the URL to load your SVG
-                    dataType: 'text',
-                    success: function(svgString) {
-                        // Clear the canvas
-                        canvas.clear();
+                        url: 'category-image/' + image, // Adjust the URL to load your SVG
+                        dataType: 'text',
+                        success: function(svgString) {
+                            // Clear the canvas
+                            canvas.clear();
 
-                        // Load the SVG
-                        fabric.loadSVGFromString(svgString, function(objects, options) {
-                            // Calculate the center of the canvas
-                            var canvasCenter = {
-                                left: canvas.width / 2,
-                                top: canvas.height / 2
-                            };
+                            // Load the SVG
+                            fabric.loadSVGFromString(svgString, function(objects, options) {
+                                    // Create a group with the loaded objects
+                                    var svgGroup = new fabric.Group(objects);
 
-                            // Calculate the bounding box of the combined objects
-                            var boundingBox = new fabric.Group(objects).getBoundingRect();
 
-                            // Calculate the offset to center the bounding box
-                            var offset = {
-                                left: canvasCenter.left - boundingBox.width / 2,
-                                top: canvasCenter.top - boundingBox.height / 2
-                            };
+                                    // Scale the SVG to fit within the canvas
+                                    var canvasWidth = canvas.width;
+                                    var canvasHeight = canvas.height;
+                                    var boundingBox = svgGroup.getBoundingRect();
 
-                            // Add each object to the canvas and adjust its position
-                            objects.forEach(function(obj, index) {
-                                // Set the object position to center the bounding box
-                                obj.set({
-                                    left: obj.left + offset.left - boundingBox
-                                        .left,
-                                    top: obj.top + offset.top - boundingBox.top,
-                                    selectable: false, // Disable selection
-                                    evented: false, // Disable events
-                                });
-                                canvas.add(obj);
+                                    
+                                    var scaleX = canvasWidth / boundingBox.width - .3;
+                                    //var scaleY = canvasHeight / boundingBox.height-.6;
+                                    var scaleY = canvasHeight / boundingBox.height - .8;
+                                    var scale = Math.min(scaleX, scaleY);
+                                    @php
+                                        // Define the initial position for the SVG based on the logo position
+                                        $leftLogoPosition = '(canvasWidth - boundingBox.width * scale) / 2'; // Default to center
+
+                                        // Adjust the position based on the logo_position
+                                        if ($selectedProduct->logo_position == 'left') {
+                                            $leftLogoPosition = '0'; // Align to the left edge of the canvas
+                                        } elseif ($selectedProduct->logo_position == 'right') {
+                                            $leftLogoPosition = 'canvasWidth - boundingBox.width * scale'; // Align to the right edge of the canvas
+                                        }
+                                    @endphp
+                                    svgGroup.set({
+                                        scaleX: scale,
+                                        scaleY: scale,
+                                        left: 220,
+                                        left: {{ $leftLogoPosition }},
+                                        top: (canvasHeight - boundingBox.height * scale) / 2,
+                                        selectable: false, // Disable selection
+                                        evented: false, // Disable events
+                                    });
+
+                                    canvas.add(svgGroup);
+                                    @if(isset($selectedProduct->background_color) && !empty($selectedProduct->background_color))
+                                        canvas.setBackgroundColor('{{ $selectedProduct->background_color }}', canvas.renderAll.bind(canvas));
+                                    @endif
+
+                                    @php
+
+                                        $fontSize = isset($selectedProduct->preview_font_size) && strlen($selectedProduct->preview_font_size) > 1 ? $selectedProduct->preview_font_size : '35';
+
+                                          $companyName = session('company') ?? $selectedProduct->company_name  ?? $selectedProduct->category['name'];
+
+                                      
+
+                                         $companyNameLength = strlen($companyName);
+                                        if ($companyNameLength > 10 && $companyNameLength <= 15) {
+                                            $fontSize = $fontSize - 6;
+                                        } elseif ($companyNameLength > 15 && $companyNameLength <= 20) {
+                                            $fontSize = $fontSize - 12;
+                                        } elseif ($companyNameLength > 20 && $companyNameLength <= 25) {
+                                            $fontSize = $fontSize - 15;
+                                        } elseif ($companyNameLength > 25 && $companyNameLength <= 30) {
+                                            $fontSize = $fontSize - 20;
+                                        }
+
+                                        $leftPosition = isset($selectedProduct->preview_left) && strlen($selectedProduct->preview_left) > 1 ? floatval($selectedProduct->preview_left) : '1.7';
+
+                                        // if ($companyNameLength > 3 && $companyNameLength <= 5) {
+                                        //     $leftPosition =  $leftPosition + .1;
+                                        // }else  if ($companyNameLength > 5 && $companyNameLength <= 7) {
+                                        //     $leftPosition =  $leftPosition + .2;
+                                        // }else  if ($companyNameLength > 7 && $companyNameLength <= 9) {
+                                        //     $leftPosition =  $leftPosition + .4;
+                                        // }else  if ($companyNameLength > 9 && $companyNameLength <= 11) {
+                                        //     $leftPosition =  $leftPosition + .6;
+                                        // }else  if ($companyNameLength > 11 && $companyNameLength <= 13) {
+                                        //     $leftPosition =  $leftPosition + .8;
+                                        // }else  if ($companyNameLength > 13 && $companyNameLength <= 15) {
+                                        //     $leftPosition =  $leftPosition + 1;
+                                        // }else  if ($companyNameLength > 15 && $companyNameLength <= 17) {
+                                        //     $leftPosition =  $leftPosition + 1.2;
+                                        // }else  if ($companyNameLength > 17 && $companyNameLength <= 19) {
+                                        //     $leftPosition =  $leftPosition + 1.4;
+                                        // }else  if ($companyNameLength > 19 && $companyNameLength <= 21) {
+                                        //     $leftPosition =  $leftPosition + 1.6;
+                                        // }else  if ($companyNameLength > 21 && $companyNameLength <= 23) {
+                                        //     $leftPosition =  $leftPosition + 1.8;
+                                        // }else  if ($companyNameLength > 23 && $companyNameLength <= 25) {
+                                        //     $leftPosition =  $leftPosition + 2;
+                                        // }else  if ($companyNameLength > 25 && $companyNameLength <= 27) {
+                                        //     $leftPosition =  $leftPosition + 2.2;
+
+                                        // }else  if ($companyNameLength > 27 && $companyNameLength <= 30) {
+                                        //     $leftPosition =  $leftPosition + 2.2;
+                                        // }
+
+                                        $fontSlug = $selectedProduct->font->slug ?? null;
+                                        $font = $fontSlug ? pathinfo($fontSlug, PATHINFO_FILENAME) : '';
+                                        //2 - 60
+                                        // $left='canvas.width / '.$selectedProduct->preview_left;
+                                        $left = 'canvas.width / ' . $leftPosition . ' - 80';
+                                        //$left ='canvas.width / 6 - 40';
+
+                                        //    $left = 'canvas.width / 1 - 55 ';
+                                        //   echo  $left."DDDDDDDDDDDDDDDDDDDDDDDDD";
+                                        //2 + 80
+
+                                        //$left = 'canvas.width / 1.05 - 80';
+
+                                        $top = isset($selectedProduct->preview_top) && strlen($selectedProduct->preview_top) >= 1 ? 'canvas.height / ' . $selectedProduct->preview_top . ' + 80' : 'canvas.height / 2 + 80';
+
+                                        //$top='canvas.height / 7.5 + 80';
+
+                                        $textPosition = 'center';
+                                        if ($selectedProduct->logo_position == 'left') {
+                                            $textPosition = 'left';
+                                        } elseif ($selectedProduct->logo_position == 'right') {
+                                            $textPosition = 'right';
+                                        }
+
+                                    @endphp
+
+                                    // Add text elements
+                                    var company = "{{ $companyName }}".replace(/&amp;/g, '&');
+
+                                    var sampleText1 = new fabric.Textbox(company, {
+                                        left: {{ $left }},
+                                        top: {{ $top }},
+                                        fontSize: {{ $fontSize }}, // Adjust font size as needed
+                                        fill: '{{ $selectedProduct->color }}',
+                                        fontFamily: "{{ $font }}",
+                                        textAlign: '{{ $textPosition }}',
+                                        selectable: false,
+                                        evented: false,
+                                        width: 340,
+                                        charSpacing: {{ $selectedProduct->canva_spacing ?? 100}},
+                                         
+                                    });
+                                    canvas.add(sampleText1);
+
+                                    canvas.renderAll();
+
+                                    // Generate data URL and save to session storage
+                                    const dataUrl = canvas.toDataURL();
+                                    sessionStorage.setItem('logoDataUrl', dataUrl);
+
+                                    $('.logo-mockup').each(function() {
+                                        this.src = dataUrl;
+                                    });
+
+                                    // Optionally send data URL to server
+                                    $.ajax({
+                                            url: "{{ route('putImgStringIntoSession') }}",
+                                            method: 'POST',
+                                            data: {
+                                                dataURL: dataUrl
+                                            },
+                                            success: function() {
+                                                @auth
+                                                $.ajax({
+                                                    url: "{{ route('saveLogo') }}",
+                                                    method: 'POST',
+                                                    data: {
+                                                        userId: {{ auth()->id() }},
+                                                        productId: {{ session()->get('product-id') }},
+                                                    },
+                                                });
+                                            @endauth
+                                        },
+                                    });
                             });
-                            // canvas.renderAll();
-                        });
 
-                        // Add text elements
-                        var company = "{{ session('company') }}"; // Get session company value
-                        var sampleText1 = new fabric.Textbox(company, {
-                            left: canvas.width / 2 - 10,
-                            top: canvas.height / 2 + 150,
-                            fontSize: 30,
-                            fill: '#000000',
-                            fontFamily: 'Arial',
-                            textAlign: 'center',
-                            selectable: false,
-                            evented: false
-                        });
-                        canvas.add(sampleText1);
-
-                        var sampleText2 = new fabric.Textbox('Slogan Here', {
-                            left: canvas.width / 2 - 20,
-                            top: canvas.height / 2 + 190,
-                            fontSize: 14,
-                            width: 80,
-                            fill: '#000000',
-                            fontFamily: 'Arial',
-                            textAlign: 'center',
-                            selectable: false,
-                            evented: false
-                        });
-                        canvas.add(sampleText2);
-
-                        const dataUrl = canvas.toDataURL()
-                        sessionStorage.setItem('logoDataUrl', dataUrl)
-                        // window.logoDataUrl = dataUrl
-                        // document.getElementById('logo').src = dataUrl
-                        // document.getElementByClass('logo').src = dataUrl
-
-                        // const imgTags = document.getElementsByClassName('logo')
-                        // imgTags.forEach()
-
-                        $('.logo-mockup').each(function() {
-                            this.src = dataUrl
-                        })
-
-                        // canvas.renderAll();
                     },
                     error: function(xhr, status, error) {
                         console.error("Error loading SVG:", status, error);
                     }
                 });
-            }
+        }
 
-            loadCarSVG();
+        loadCarSVG();
 
-            // load image
+        // var dataURL = sessionStorage.getItem('logoDataUrl')
+
+        // console.log(sessionStorage.getItem('logoDataUrl'));
+
+
+        // $.ajax({
+        //     url: "{{ route('putImgStringIntoSession') }}",
+        //     method: 'POST',
+        //     data: { dataURL },
+        //     success: function() {
+        //         @auth
+        //             $.ajax({
+        //                 url: "{{ route('saveLogo') }}",
+        //                 method: 'POST',
+        //                 data: {
+        //                     userId: {{ auth()->id() }},
+        //                     productId: {{ session()->get('product-id') }},
+        //                     // logoString: sessionStorage.getItem('logoDataUrl'),
+        //                 },
+        //             })
+        //         @endauth
+        //     },
+        // })
         });
 
         @if ($hasOrder)
@@ -1159,24 +1306,9 @@
                     quality: 1
                 });
 
-                @auth
-                    $.ajax({
-                        url: "{{ route('saveLogo') }}",
-                        method: 'POST',
-                        headers: {
-                            'X-CSRF-TOKEN': "{{ csrf_token() }}",
-                        },
-                        data: {
-                            userId: {{ auth()->id() }},
-                            productId: {{ session()->get('product-id') }},
-                            logoString: dataURL,
-                        },
-                    })
-                @endauth
-
-                var link = document.createElement('a'); 
-                link.href = dataURL; 
-                link.download = 'logo.png'; 
+                var link = document.createElement('a');
+                link.href = dataURL;
+                link.download = 'logo.png';
                 link.click();
             });
         @endif
