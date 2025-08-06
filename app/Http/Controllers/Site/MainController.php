@@ -2,9 +2,12 @@
 
 namespace App\Http\Controllers\Site;
 
+use App\Mail\SendLogo;
 use App\Models\Category;
 use App\Models\Product;
+use App\Models\Font;
 use App\Models\Order;
+use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 use Stripe\Charge;
@@ -14,8 +17,11 @@ use App\Services\EmailService;
 use App\Services\LogoService;
 use App\Services\SessionService;
 use Error;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Stripe\StripeClient;
+use Illuminate\Support\Facades\Session;
 
 class MainController extends \App\Http\Controllers\Controller
 {
@@ -24,16 +30,18 @@ class MainController extends \App\Http\Controllers\Controller
         public SessionService $sessionService,
         public EmailService $emailService,
         public LogoService $logoService,
-    ) {
-    }
+    ) {}
     public function index()
     {
         $categories = Category::where('is_top', 1)
-            ->with(['products' => function ($query) {
-                $query->limit(1000); // Ensure to fetch only one product per category
-            }])
+            ->where(function (Builder $query) {
+                $query->where('image', '<>', '')
+                    ->orWhereHas('products');
+            })
             ->orderBy('id', 'DESC')
-            ->get();
+            ->get()
+            ->map(fn(Category $category) => $category->image ? $category : $category->append('latest_product'));
+
         return view('site/main', compact('categories'));
     }
 
@@ -51,7 +59,6 @@ class MainController extends \App\Http\Controllers\Controller
 
     public function selectCategory()
     {
-        
         $categories = Category::orderBy('id', 'DESC')->get();
         return view('site/selectcategory', compact('categories'));
     }
@@ -67,13 +74,14 @@ class MainController extends \App\Http\Controllers\Controller
             // Fetch products where `category_id` matches the single category ID
             $products = Product::where('category_id', '=', $category)
                 ->orderBy('id', 'DESC')
-                ->paginate(10);
+                ->paginate(12);
         } else {
             // Handle the case where no category ID is available (optional)
-            $products = Product::orderBy('id', 'DESC')->get();
+            $products = Product::orderBy('id', 'DESC')->paginate(12);
         }
         $categories = Category::orderBy('id', 'ASC')->get();
-        return view('site/selectlogo', compact('categories', 'products'));
+        $favourites = auth()->user()?->favourites->toArray();
+        return view('site/selectlogo', compact('categories', 'products', 'favourites'));
     }
 
 
@@ -81,14 +89,17 @@ class MainController extends \App\Http\Controllers\Controller
     {
         $userId = auth()->user()?->id;
         $image = session('image');
-        $product = Product::where('image', $image)->first();
-        if ($product) {
-            $productId = $product->id;
-        }
+        $productId = Product::where('image', $image)->value('id');
+        // if ($product) {
+        //     $productId = $product->id;
+        // }
         $hasOrder = Order::where('product_id', $productId)
             ->where('user_id',  $userId)
+            ->where('status', 'paid')
             ->exists();
-        return view('site/maker', compact('hasOrder'));
+        $selectedProduct = Product::find(Session::get('product-id'));
+        $fonts = Font::all(); 
+        return view('site/maker', compact('hasOrder', 'selectedProduct','fonts'));
     }
 
     public function thankYou()
@@ -139,7 +150,6 @@ class MainController extends \App\Http\Controllers\Controller
         // Check if a category ID is available
         if ($category) {
             $categoryObj = Category::where('slug', $category)->firstOrFail();
-
             // Fetch products where `category_id` matches the single category ID
             // $products = Product::where('slug', '=', $category)
             //                    ->orderBy('id', 'DESC')
@@ -150,9 +160,9 @@ class MainController extends \App\Http\Controllers\Controller
             })
                 ->orderBy('id', 'DESC')
                 ->paginate(20);
-
             $cmsData = $categoryObj->cmsData();
             $faqData = $categoryObj->faqData();
+            $headingsData = $categoryObj->headings();
             $categoryObj = $categoryObj->toArray();
         } else {
             // Handle the case where no category ID is available (optional)
@@ -160,30 +170,39 @@ class MainController extends \App\Http\Controllers\Controller
         }
 
         $categories = Category::orderBy('id', 'DESC')->get();
-        return view('site.new-logo', compact('categories', 'products', 'category', 'categoryObj', 'cmsData', 'faqData'));
+        $favourites = auth()->user()?->favourites->toArray();
+        return view('site.new-logo', compact('categories', 'products', 'category', 'categoryObj', 'cmsData', 'faqData', 'favourites', 'headingsData'));
     }
 
     public function preview()
     {
-
         $userId = auth()->user()?->id;
         $image = session('image');
-        $product = Product::where('image', $image)->first();
+        $productId = Product::where('image', $image)->value('id');
 
-        if ($product) {
-            $productId = $product->id;
-        }
-        // die($productId."AAAAAA".auth()->user()->id );
+        // if ($product) {
+        //     $productId = $product->id;
+        // }
+        //  die($productId."AAAAAA".auth()->user()->id );
+
         $hasOrder = Order::where('product_id', $productId)
             ->where('user_id',  $userId)
+            ->where('status', 'paid')
             ->exists();
 
-        return view('site/preview', compact('hasOrder'));
+        $product = Order::where('product_id', $productId)
+            ->where('user_id', $userId)
+            ->where('status', 'paid')
+            ->first();
+
+        // Fetch the product from the database
+        $selectedProduct = Product::find(Session::get('product-id'));
+       
+        return view('site/preview', compact('hasOrder', 'product', 'selectedProduct'));
     }
 
     public function packages()
     {
-
         return view('site/packages');
     }
 
@@ -243,8 +262,19 @@ class MainController extends \App\Http\Controllers\Controller
     public function saveLogo(Request $request)
     {
         $data = $request->all();
-        $this->logoService->saveLogo($data['logoString'], $data['userId'], $data['productId']);
+        $this->logoService->saveLogo(session()->get('imgDataURL'), $data['userId'], $data['productId']);
+
+        Order::updateOrCreate([
+            'user_id' => $data['userId'],
+            'product_id' => $data['productId']
+        ]);
+
         // $this->sessionService->clearSessionData();
+    }
+
+    function putImgStringIntoSession(Request $request)
+    {
+        session()->put('imgDataURL', $request->dataURL);
     }
 
     public function initializeCharge(Request $request)
@@ -309,13 +339,32 @@ class MainController extends \App\Http\Controllers\Controller
 
         $this->logoService->saveLogo($logoString, $userId, $productId);
 
-        Order::create([
+        $order = Order::updateOrCreate([
             'user_id' => $userId,
             'product_id' => $productId,
+        ], [
             'amount' => session()->get('price'),
+            'status' => 'paid',
         ]);
 
-        // $this->sessionService->clearSessionData();
+        $this->emailService->sendLogo($order);
 
+        $this->sessionService->clearSessionData();
+    }
+
+    public function orders()
+    {
+        $userWithOrders = transformArrayToObject(auth()->user()->load(['orders' => fn($query) => $query->with('product')->where('status', 'paid')])->toArray());
+        return view('site.orders', [
+            'user' => $userWithOrders
+        ]);
+    }
+
+    function accountDetails()
+    {
+        $user = auth()->user();
+        return view('site.account-details', [
+            'user' => $user
+        ]);
     }
 }

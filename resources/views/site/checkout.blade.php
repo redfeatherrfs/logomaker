@@ -85,16 +85,16 @@
             position: absolute;
             width: 180px;
             height: 130px;
-            top: 57px;
-            left: 75px;
+            top: 40px;
+            left: 60px;
         }
 
         .logo-mockup-2 {
             position: absolute;
             width: 100px;
             height: 80px;
-            top: 91px;
-            left: 117px;
+            top: 70px;
+            left: 100px;
             rotate: -26deg;
         }
 
@@ -102,8 +102,8 @@
             position: absolute;
             width: 50px;
             height: 40px;
-            top: 73px;
-            left: 50px;
+            top: 55px;
+            left: 45px;
             rotate: -35deg;
         }
 
@@ -111,8 +111,8 @@
             position: absolute;
             width: 85px;
             height: 70px;
-            top: 106px;
-            left: 102px;
+            top: 85px;
+            left: 82px;
             rotate: -22deg;
         }
 
@@ -120,24 +120,24 @@
             position: absolute;
             width: 110px;
             height: 90px;
-            top: 98px;
-            left: 86px;
+            top: 70px;
+            left: 75px;
         }
 
         .logo-mockup-6 {
             position: absolute;
             width: 70px;
             height: 80px;
-            top: 85px;
-            left: 131px;
+            top: 65px;
+            left: 110px;
         }
 
         .logo-mockup-7 {
             position: absolute;
             width: 100px;
             height: 80px;
-            top: 103px;
-            left: 101px;
+            top: 75px;
+            left: 85px;
             rotate: -4deg;
         }
 
@@ -145,8 +145,8 @@
             position: absolute;
             width: 120px;
             height: 99px;
-            top: 75px;
-            left: 75px;
+            top: 65px;
+            left: 65px;
         }
 
         form {
@@ -292,13 +292,14 @@
                 width: 140px;
                 height: 130px;
                 top: 45px;
+                left: 75px
             }
 
             .logo-mockup-2 {
                 width: 80px;
                 height: 70px;
-                top: 85px;
-                left: 115px;
+                top: 75px;
+                left: 110px;
             }
 
             .logo-mockup-3 {
@@ -315,7 +316,7 @@
             }
 
             .logo-mockup-5 {
-                top: 85px;
+                top: 70px;
                 left: 75px;
             }
 
@@ -372,7 +373,7 @@
             }
 
             .logo-mockup-5 {
-                top: 65px;
+                top: 50px;
                 left: 56px;
             }
 
@@ -578,7 +579,7 @@
         /* For screen 350px to 479px */
         @media (max-width: 479.98px) {
             .checkout-gallery-container {
-                width: 338px;
+                width: 320px;
                 margin: auto;
             }
 
@@ -643,13 +644,13 @@
     </style>
 
 
-    <div class="container mt-5">
+    <div class="container my-5">
         <div class="row">
             <div class="col-lg-6" style="background-color:#F6FAFF">
-                <div class="checkout-section p-3 h-100">
+                <div class="checkout-section p-3">
                     <h3 class="checkout-title">Checkout</h3>
                     <p class="checkout-subtitle mb-2">{{ session()->get('package-name') }}</p>
-                    <a href="#" class="change-package">Change Package</a>
+                    <a href="{{ url('/packages') }}" class="change-package">Change Package</a>
                     <h4 class="order-total my-3">$<span id="totalPrice">{{ session()->get('price') }}</span> USD</h4>
 
                     <!-- Checkboxes for additional options -->
@@ -798,234 +799,6 @@
         website.addEventListener('change', initialize);
         window.addEventListener('load', initialize);
     </script>
-
-    {{-- <script>
-        const stripe = Stripe("{{ env('STRIPE_PUBLIC') }}")
-
-        let elements;
-
-        initialize();
-        checkStatus();
-
-        document
-            .querySelector("#payment-form")
-            .addEventListener("submit", handleSubmit);
-
-        // Fetches a payment intent and captures the client secret
-        async function initialize() {
-            const {
-                clientSecret
-            } = await fetch("{{ route('initializeCharge') }}", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                    "X-CSRF-TOKEN": "{{ csrf_token() }}",
-                },
-            }).then((r) => r.json());
-
-            elements = stripe.elements({
-                clientSecret
-            });
-
-            const paymentElementOptions = {
-                layout: "tabs",
-            };
-
-            const paymentElement = elements.create("payment");
-            paymentElement.mount("#payment-element");
-        }
-
-        async function handleSubmit(e) {
-            e.preventDefault();
-            setLoading(true);
-
-            const {
-                error
-            } = await stripe.confirmPayment({
-                elements,
-                confirmParams: {
-                    // Make sure to change this to your payment completion page
-                    return_url: "{{ route('thankyou') }}",
-                },
-            });
-
-            // This point will only be reached if there is an immediate error when
-            // confirming the payment. Otherwise, your customer will be redirected to
-            // your `return_url`. For some payment methods like iDEAL, your customer will
-            // be redirected to an intermediate site first to authorize the payment, then
-            // redirected to the `return_url`.
-            if (error.type === "card_error" || error.type === "validation_error") {
-                showMessage(error.message);
-            } else {
-                showMessage("An unexpected error occurred.");
-            }
-
-            setLoading(false);
-        }
-
-        // Fetches the payment intent status after payment submission
-        async function checkStatus() {
-            const clientSecret = new URLSearchParams(window.location.search).get(
-                "payment_intent_client_secret"
-            );
-
-            if (!clientSecret) {
-                return;
-            }
-
-            const {
-                paymentIntent
-            } = await stripe.retrievePaymentIntent(clientSecret);
-
-            switch (paymentIntent.status) {
-                case "succeeded":
-                    showMessage("Payment succeeded!");
-                    break;
-                case "processing":
-                    showMessage("Your payment is processing.");
-                    break;
-                case "requires_payment_method":
-                    showMessage("Your payment was not successful, please try again.");
-                    break;
-                default:
-                    showMessage("Something went wrong.");
-                    break;
-            }
-        }
-
-        // ------- UI helpers -------
-
-        function showMessage(messageText) {
-            const messageContainer = document.querySelector("#payment-message");
-
-            messageContainer.classList.remove("hidden");
-            messageContainer.textContent = messageText;
-
-            setTimeout(function() {
-                messageContainer.classList.add("hidden");
-                messageContainer.textContent = "";
-            }, 4000);
-        }
-
-        // Show a spinner on payment submission
-        function setLoading(isLoading) {
-            if (isLoading) {
-                // Disable the button and show a spinner
-                document.querySelector("#submit").disabled = true;
-                document.querySelector("#spinner").classList.remove("hidden");
-                document.querySelector("#button-text").classList.add("hidden");
-            } else {
-                document.querySelector("#submit").disabled = false;
-                document.querySelector("#spinner").classList.add("hidden");
-                document.querySelector("#button-text").classList.remove("hidden");
-            }
-        }
-    </script> --}}
-
-
-    {{-- <script>
-        let basePrice = {{ session()->get('price') }}; // Initial base price
-
-        // Object to keep track of checkbox values
-        const checkboxValues = {
-            // 'edits': 0,
-            'ownership': 0,
-            'website': 0
-        };
-
-        function updateOrderTotal() {
-            let total = basePrice;
-
-            // Get checkbox elements
-            // let edits = document.getElementById('edits');
-            let ownership = document.getElementById('ownership');
-            let website = document.getElementById('website');
-
-            // Update total based on checkbox values
-            // if (edits.checked) total += parseFloat(edits.value);
-            if (ownership.checked) total += parseFloat(ownership.value);
-            if (website.checked) total += parseFloat(website.value);
-
-            // Update the displayed total prices
-            document.getElementById('orderTotal').innerText = total.toFixed(2);
-            document.getElementById('totalPrice').innerText = total.toFixed(2);
-            document.getElementById('order-total').value = total.toFixed(2);
-
-            // Update Stripe button
-            // let stripeButtonContainer = document.getElementById('stripe-button-container');
-            // stripeButtonContainer.innerHTML = ''; // Clear any existing button
-
-            // let stripeButton = document.createElement('script');
-            // stripeButton.src = 'https://checkout.stripe.com/checkout.js';
-            // stripeButton.className = 'stripe-button';
-            // stripeButton.setAttribute('data-key',
-            //     '{{ env('STRIPE_PUBLIC') }}'
-            // );
-            // stripeButton.setAttribute('data-amount', total * 100); // Convert to cents
-            // stripeButton.setAttribute('data-name', 'RFS');
-            // stripeButton.setAttribute('data-description', 'Logo Design');
-            // stripeButton.setAttribute('data-image', 'https://stripe.com/img/documentation/checkout/marketplace.png');
-            // stripeButton.setAttribute('data-locale', 'auto');
-            // stripeButtonContainer.appendChild(stripeButton);
-        }
-
-        function handleCheckboxChange(event) {
-            const checkboxId = event.target.id;
-            if (event.target.checked) {
-                checkboxValues[checkboxId] = parseFloat(event.target.value);
-            } else {
-                checkboxValues[checkboxId] = 0;
-            }
-
-            // Calculate total price from basePrice and checkbox values
-            let total = basePrice;
-            for (const key in checkboxValues) {
-                total += checkboxValues[key];
-            }
-
-            // Update displayed values
-            document.getElementById('orderTotal').innerText = total.toFixed(2);
-            document.getElementById('totalPrice').innerText = total.toFixed(2);
-            document.getElementById('order-total').value = total.toFixed(2);
-
-            // Update Stripe button
-            let stripeButtonContainer = document.getElementById('stripe-button-container');
-            stripeButtonContainer.innerHTML = ''; // Clear any existing button
-
-            let stripeButton = document.createElement('script');
-            stripeButton.src = 'https://checkout.stripe.com/checkout.js';
-            stripeButton.className = 'stripe-button';
-            stripeButton.setAttribute('data-key',
-                '{{ env('STRIPE_PUBLIC') }}'
-            );
-            stripeButton.setAttribute('data-amount', total * 100); // Convert to cents
-            stripeButton.setAttribute('data-name', 'RFS');
-            stripeButton.setAttribute('data-description', 'Logo Design');
-            stripeButton.setAttribute('data-image', 'https://stripe.com/img/documentation/checkout/marketplace.png');
-            stripeButton.setAttribute('data-locale', 'auto');
-            stripeButtonContainer.appendChild(stripeButton);
-        }
-
-        // Attach event listeners to checkboxes
-        // document.getElementById('edits').addEventListener('change', handleCheckboxChange);
-        document.getElementById('ownership').addEventListener('change', handleCheckboxChange);
-        document.getElementById('website').addEventListener('change', handleCheckboxChange);
-
-        // Function to initialize price from URL
-        function initializePriceFromUrl() {
-            // let urlParams = new URLSearchParams(window.location.search);
-            // let price = urlParams.get('price');
-            let price = "{{ session()->get('price') }}"
-            if (price) {
-                basePrice = parseFloat(price);
-                document.getElementById('totalPrice').textContent = basePrice;
-                updateOrderTotal();
-            }
-        }
-
-        // Initialize price from URL and update order total when page loads
-        window.addEventListener('load', initializePriceFromUrl);
-    </script> --}}
 
     <script>
         $(document).ready(function() {

@@ -25,6 +25,7 @@
 
         .custom-logo-page-heading {
             font-weight: 800;
+            font-size: 34px;
         }
 
         .custom-logo-page-button {
@@ -200,9 +201,9 @@
         <div class="row custom-logo-page-section">
             <div class="col-md-6 d-flex align-items-center">
                 <div class="custom-logo-page-content">
-                    <h2 class="custom-logo-page-heading">Customizable Logo Designs in Minutes</h2>
-                    <p>Only sterling quality designs straight from our professional logo designers’ studio.</p>
-                    <button class="custom-logo-page-button">Get Started</button>
+                    <h1 class="custom-logo-page-heading">Custom Logo Design Services for Your Business</h1>
+                    <p>Let our logo designs turn your ideas into professional magic!</p>
+                    <a href="{{ url('/logo-maker') }}"><button class="custom-logo-page-button">Get Started</button></a>
                 </div>
             </div>
             <div class="col-md-6 d-flex justify-content-center align-items-center">
@@ -482,8 +483,9 @@
                             <textarea class="form-control custom-logo-page-textarea" name="message" id="message" rows="2" placeholder="Your comments"
                                 required></textarea>
                         </div>
+                        <form action="{{ url('/logo-maker') }}" method="POST">
                         <button type="submit" class="btn btn-secondary custom-logo-page-submit">Submit</button>
-                    </form>
+                        </form>
                 </div>
             </div>
         </div>
@@ -493,27 +495,92 @@
             <div class="container">
                 <div class="row">
                     <div class="col-md-12">
-                        <h2 class="premium-logos-heading">Same Premium Logos but Faster</h2>
+                        <h2 class="premium-logos-heading">Same Premium Logos, Now Faster!</h2>
                         <p class="premium-logos-description">
-                            We have been designing premium logos since 2001. Thousands of clients trust us with their
-                            brand identities because we deliver what we promise. Now we bring the same quality premium
-                            logos by human graphic designers, to you in our advance logo studio that lets you get
-                            customizable logo designs in minutes.
+                        We have delivered top-notch designs to thousands of clients. 
+                        With our free logo services, get high-quality, customizable logos in minutes 
+                        straight from our expert designers!
                         </p>
                     </div>
                 </div>
                 <div class="row">
                     <div class="col-md-12">
-                        <h3 class="custom-logo-heading">Simple and Fast Customizable Logo Design Process</h3>
+                        <h3 class="custom-logo-heading">Let Us Create A Custom Logo With Ease!</h3>
                         <p class="custom-logo-description">
-                            We understand the rush to launch your business startup, and that’s why customizable logos
-                            make sense. Getting a professional logo design from our advance studio isn’t hard, just
-                            follow these steps.
+                        We know you are eager to launch your business, so our simple and speedy customizable 
+                        logo design process is here to help. Below are a few simple steps we follow and 
+                        produce a professional logo worthy of your brand in no time at all. 
                         </p>
                     </div>
                 </div>
             </div>
         </section>
+
+        </div>
+        
+        <div class="banner-section" style="background-color: #f2f6fe; padding-bottom: 100px;">
+        <div class="container portfolio-section">
+            <h2 class="portfolio-heading">We Have Logos For Everyone</h2>
+            <p class="main-description-online">
+                Explore our logo builder’s vast template collection, from medical
+                to fashion, sports to food. RFS Logo Design helps you find the perfect
+                logo to match your business identity and branding needs.
+            </p>
+
+
+            <div class="row">
+                @foreach ($categories as $category)
+                    @if ($category->products->isNotEmpty())
+                        @php
+                            $product = $category->products->first(); // Get the first product
+                        @endphp
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <a href="{{ route('logos', $category->slug) }}" class="card-container-link"
+                                data-image="{{ $product->image }}" data-id="{{ $product->id }}"
+                                data-placeholder="{{ $product->placeholder_value }}">
+                                <div class="card-container">
+                                    <div class="card-inner">
+                                        <div class="card-front">
+                                            <img src="category-image/{{ $product->image }}"
+                                                class="img-fluid portfolio-image" alt="{{ $product->name }}">
+                                            <div class="text-placeholder"
+                                                data-placeholder-value="{{ $product->placeholder_value }}"></div>
+
+                                        </div>
+                                        <div class="card-back">
+                                            <div class="category-name">{{ $category->name }}</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+
+                        </div>
+                    @endif
+                @endforeach
+            </div>
+
+
+            {{-- <div class="row">
+                @foreach ($products as $product)
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card-container">
+                            <img src="category-image/{{ $product->image }}" class="img-fluid portfolio-image">
+                            <div class="text-placeholder"></div>
+                            <a href="{{ url('/store-session-data-image?image=' . $product->image) }}"
+                                class="hover-button select-btn" data-product-id="{{ $product->id }}">Select </a>
+                        </div>
+                    </div>
+                @endforeach
+            </div> --}}
+
+
+
+
+
+
+            <h2 class="studioTitle">Uncover Versatile Logo Designs With Our Powerful Design Engine!</h2>
+        </div>
+    </div>
 
 
         <div class="container py-5 text-center custom-logo-process">
@@ -525,40 +592,40 @@
                 <div class="col-md-4">
                     <div class="card p-4 h-100 custom-card">
                         <h3>01</h3>
-                        <h4>Select a logo design</h4>
-                        <p>Browse through our library of beautiful and editable logo designs that are professionally
-                            designed by expert graphic designers. Each of our customizable logo is based on creative
-                            concepts and out-of-the-box design for businesses</p>
+                        <h4>Discovery and Research</h4>
+                        <p>First up, we dive into learning all about your brand, audience, and competitors. 
+                            This helps us get a feel for what your logo should say and how it should stand out. 
+                            We’ll brainstorm, survey, and check out what others in your space are doing.
+                        </p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card p-4 h-100 custom-card">
                         <h3>02</h3>
-                        <h4>Edit company name</h4>
-                        <p>Once you select a customizable logo from the gallery, It’s time to edit! All you have to do
-                            is click on the text to replace it with your company name, and see your brand transform into
-                            a beautiful identity.</p>
+                        <h4>Concept Refinement</h4>
+                        <p>We begin by sketching ideas and exploring different styles through rough drafts and mood boards. 
+                            Once the best concepts emerge, we refine them by finalizing colors, typography, and ensuring the 
+                            logo works across all formats. Your feedback guides the final tweaks.</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card p-4 h-100 custom-card">
                         <h3>03</h3>
-                        <h4>Download for branding</h4>
-                        <p>Once you are satisfied with the result of your custom logo, and have finalized it, It’s time
-                            to download and purchase it for use. Your logo, it is now ready for branding- website,
-                            t-shirt, business card, social media, etc.</p>
+                        <h4>Finalization and Delivery</h4>
+                        <p>Finally, we prepare your logo for action. We create various formats for different uses and make sure 
+                            they look great everywhere. Plus, we might put together a style guide to keep everything consistent.</p>
                     </div>
                 </div>
             </div>
 
             <!-- New section added here -->
             <div class="mt-5">
-                <h3 class="custom-heading">Affordable Logos, Same Great Designs</h3>
-                <p>We open up custom logo designing opportunities that are easy on the pocket. Especially for startups
-                    and small businesses searching for premium logos who can’t afford the hefty price of hiring a logo
-                    designer. You get the same professional custom logo design style, at a fraction of the cost. And the
-                    best part is, these customizable logos have been designed by expert logo designers from around the
-                    world!</p>
+                <h3 class="custom-heading">We Craft Affordable Logo Designs To Boost Creativity</h3>
+                <p>Allow us to create logo designs with top-notch quality! We offer 
+                affordable, professional logos perfect for startups and small businesses. Get the 
+                same expert design style without the hefty price tag, thanks to our global team of 
+                skilled logo designers.
+                </p>
                 <a href="#" class="custom-button-online">Get Started</a>
             </div>
         </div>
@@ -567,25 +634,26 @@
 
         <section class="container py-5">
             <div class="text-center mb-4">
-                <h2>Need Help Picking a Professional Logo Design? Ask Our Expert</h2>
+                <h2>Need help choosing a professional logo design? Consult with our expert!</h2>
             </div>
             <div class="row justify-content-center">
                 <div class="col-md-4 mb-3 text-center">
                     <div class="contact-option">
                         <i class="fas fa-phone fa-2x mb-2"></i>
-                        <p>Phone number: <a href="tel:+123456789">(123) 456 2584</a></p>
+                        <p>Phone number: <a href="tel:+15516665255"> +1(551)666-5255</a></p>
                     </div>
                 </div>
                 <div class="col-md-4 mb-3 text-center">
                     <div class="contact-option">
                         <i class="fas fa-envelope fa-2x mb-2"></i>
-                        <p>Email us: <a href="mailto:support@example.com">support@example.com</a></p>
+                        <p>Email us: <a href="mailto:support@rfslogodesign.com">support@rfslogodesign.com</a></p>
                     </div>
                 </div>
                 <div class="col-md-4 mb-3 text-center">
                     <div class="contact-option">
                         <i class="fas fa-comment-dots fa-2x mb-2"></i>
-                        <p>Live Chat: <a href="#">Live Chat:</a></p>
+                        <p>Live Chat: <a href="{{ url('https://wa.me/+18482369397') }}">Live Chat</a></p>
+
                     </div>
                 </div>
             </div>

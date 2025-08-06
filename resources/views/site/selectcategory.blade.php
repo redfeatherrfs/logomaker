@@ -24,6 +24,14 @@
 
 @section('content')
 
+    <style>
+        footer.footer {
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" rel="stylesheet">
     <style>
@@ -45,9 +53,9 @@
         @csrf
         <div class="container category-section">
             <div class="row mb-3">
-                <label for="industry" class="form-label">Select Your Industry</label>
-                <input type="text" id="industry" class="form-control" placeholder="Enter Your Industry">
-                <input type="hidden" id="industryId" name="category"> <!-- Hidden field to store selected category ID -->
+                <label for="industry1" class="form-label">Select Your Industry</label>
+                <input type="text" id="industry1" class="form-control" placeholder="Enter Your Industry">
+                <input type="hidden" id="industryId1" name="category"> <!-- Hidden field to store selected category ID -->
             </div>
             <div class="row mb-3">
                 <label for="business" class="form-label">Tell us about your business to help us understand your branding
@@ -83,11 +91,11 @@
             });
 
             // Initialize the autocomplete widget
-            $('#industry').autocomplete({
+            $('#industry1').autocomplete({
                 source: availableTags,
                 select: function(event, ui) {
-                    $('#industry').val(ui.item.label);
-                    $('#industryId').val(ui.item.value); // Store the selected category ID
+                    $('#industry1').val(ui.item.label);
+                    $('#industryId1').val(ui.item.value); // Store the selected category ID
                     return false;
                 }
             });
