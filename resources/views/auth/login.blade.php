@@ -1,75 +1,99 @@
-<x-guest-layout>
-    @section('title')
-        {{ 'Log in' }}
-    @endsection
-    <div class="login-box">
-        <!-- /.login-logo -->
-        <div class="card card-outline card-primary">
-            <div class="card-header text-center">
-                <a href="/" class="h1"><b>{{ config('app.name') }}</a>
-            </div>
-            <div class="card-body">
-                <p class="login-box-msg">Sign in to start your session</p>
+@extends('site.common')
 
-                <form action="{{ route('login') }}" method="POST">
-                    @csrf
-                    <div class="input-group mb-3">
-                        <input id="email" class="form-control" type="email" name="email" value="{{ old('email') }}"
-                            required autofocus autocomplete="username">
-                        <div class="input-group-append">
-                            <div class="input-group-text">
-                                <span class="fas fa-envelope"></span>
-                            </div>
-                        </div>
-                        <x-input-error :messages="$errors->get('email')" class="mt-2" />
-                    </div>
-                    <div class="input-group mb-3">
-                        <input id="password" class="form-control" type="password" name="password" required
-                            autocomplete="current-password">
-                        <div class="input-group-append">
-                            <div class="input-group-text">
-                                <span class="fas fa-lock"></span>
-                            </div>
-                        </div>
-                        <x-input-error :messages="$errors->get('password')" class="mt-2" />
-                    </div>
-                    <div class="row">
-                        <div class="col-8">
-                            <div class="icheck-primary">
-                                <input type="checkbox" name="remember" id="remember" @checked(old('remember', false))>
-                                <label for="remember">
-                                    Remember Me
+@section('title', 'Login')
+
+@section('content')
+    <div class="container my-5">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-md-6">
+                <div class="card shadow p-4">
+                    <h3 class="card-header text-center bg-white border-0">EXISTING CUSTOMER</h3>
+                    <div class="card-body">
+                        <form action="{{ route('login') }}" method="post">
+                            @csrf
+                            <div class="mb-3">
+                                <label for="email" class="form-label">
+                                    <i class="fas fa-envelope"></i> EMAIL
                                 </label>
+                                <input type="email" class="form-control @error('email') is-invalid @enderror" name="email" id="email"
+                                    placeholder="name@example.com" value="{{ old('email')  }}" required>
+                                @error('email')
+                                    <div class="invalid-feedback">
+                                        {{ $message }}
+                                    </div>
+                                @enderror
                             </div>
+
+                            <div class="mb-3">
+                                <label for="password" class="form-label">
+                                    <i class="fas fa-lock"></i> PASSWORD
+                                </label>
+                                <input type="password" class="form-control" name="password" id="password"
+                                    placeholder="***********" required>
+                            </div>
+
+                            <div class="d-grid mb-3">
+                                <button type="submit" class="btn btn-primary">Sign in</button>
+                            </div>
+
+                            <div class="d-flex justify-content-between">
+                                <a href="{{ route('password.request') }}" class="text-decoration-none">Forgot Password?</a>
+                            </div>
+                        </form>
+                        <div class="text-center mt-3">
+                            <p>OR</p>
+                            <p>Don't have a LogoDesign account? <a href="{{ route('register') }}" class="text-decoration-none">Sign Up</a></p>
                         </div>
-                        <!-- /.col -->
-                        <div class="col-4">
-                            <button type="submit" class="btn btn-primary btn-block">Sign In</button>
-                        </div>
-                        <!-- /.col -->
                     </div>
-                </form>
-                <!-- <div class="social-auth-links text-center mb-3">
-                    <p>- OR -</p>
-                    <a href="{{ route('facebook.login') }}" class="btn btn-block btn-primary">
-                        <i class="fab fa-facebook mr-2"></i> Sign in using Facebook
-                    </a>
-                    <a href="{{ route('google.login') }}" class="btn btn-block btn-danger">
-                        <i class="fab fa-google-plus mr-2"></i> Sign in using Google+
-                    </a>
-                    <a href="{{ route('github.login') }}" class="btn btn-block btn-dark">
-                        <i class="fab fa-github mr-2"></i> Sign in using Github
-                    </a>
-                </div> -->
-                <p class="mb-1">
-                    <a href="{{ route('password.request') }}">I forgot my password</a>
-                </p>
-                <p class="mb-0">
-                    <a href="{{ route('register') }}" class="text-center">Register a new Account</a>
-                </p>
+                </div>
             </div>
-            <!-- /.card-body -->
+            <div class="col-md-6 text-center">
+                <img src="{{ asset('images/login-image.webp') }}" alt="Your Image" class="img-fluid">
+            </div>
         </div>
-        <!-- /.card -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-4 text-center">
+                <p>Login with one of your social</p>
+                <a href="" class="btn btn-primary btn-block mb-2">
+                    <i class="fab fa-facebook"></i> Facebook
+                </a>
+                <a href="{{ route('google.login') }}" class="btn btn-danger btn-block">
+                    <i class="fab fa-google"></i> Google
+                </a>
+            </div>
+        </div>
     </div>
-</x-guest-layout>
+@endsection
+
+@section('styles')
+    <style>
+        .card {
+            border-radius: 15px;
+        }
+        .card-header {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .form-label {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .btn-primary {
+            background-color: #4e73df;
+            border: none;
+        }
+        .btn-primary:hover {
+            background-color: #2e59d9;
+        }
+        .btn-danger {
+            background-color: #e74a3b;
+            border: none;
+        }
+        .btn-danger:hover {
+            background-color: #c0392b;
+        }
+        .shadow {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+@endsection

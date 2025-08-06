@@ -9,11 +9,17 @@ class SessionDataController extends \App\Http\Controllers\Controller
 {
     public function storeSessionData(Request $request)
     {
-         
-         if ($request->has('company')) {
+  
+          if ($request->has('company')) {
+        
             $company = $request->input('company');
             Session::put('company', $company);
-            return redirect()->route('select-color');
+
+            if ($request->has('flow') && $request->input('flow')=="home") {
+                return redirect()->route('select-color');
+            }else if ($request->has('flow') && $request->input('flow')=="category") {
+                return redirect()->route('select-logo');
+            }
         }
 
 
@@ -46,11 +52,12 @@ class SessionDataController extends \App\Http\Controllers\Controller
 
     public function storeSessionDataLogo(Request $request)
     {
+        
         if ($request->has('company')) {
             $company = $request->input('company');
             Session::put('company', $company);
-             
         }
+
         if ($request->has('category')) {
             $font = $request->input('category');
             Session::put('category', $font);
@@ -69,9 +76,9 @@ class SessionDataController extends \App\Http\Controllers\Controller
             Session::put('company', $company);
         }
 
-        if ($request->has('company')) {
-            $company = $request->input('company');
-            Session::put('company', $company);
+        if ($request->has('font')) {
+            $company = $request->input('font'); 
+            Session::put('font', $company);
           
         }
 

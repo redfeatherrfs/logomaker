@@ -6,25 +6,224 @@
 @section('content')
 
 
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    {{-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"> --}}
+
+    <style>
+        .owl-carousel .owl-item img {
+            display: block;
+            width: auto;
+        }
+
+form#companyForm {
+    padding-top: 10px;
+    height: 70px;
+}
+
+.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sticky .input-group {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.owl-carousel .owl-item img {
+    display: block;
+    width: auto;
+}
+
+.homepage-category-list {
+        text-align: center;
+        padding: 50px 0;
+    }
+    .category-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .category-buttons button {
+        background-color: #d3e3fc;
+        border: none;
+        color: #333;
+        padding: 10px 20px;
+        margin: 5px;
+        border-radius: 20px;
+        font-size: 14px;
+        transition: background-color 0.3s;
+    }
+    .category-buttons button:hover {
+        background-color: #b0c7ec;
+    }
+        #testimonial-section {
+            background-color: #f9f9f9;
+        }
+
+        .testimonial-card {
+            background-color: #ffffff;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .testimonial-card.active {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .testimonial-avatar {
+            background-color: #5068A9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-top-left-radius: .25rem;
+            border-bottom-left-radius: .25rem;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .testimonial-avatar img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .testimonial-content {
+            padding: 20px;
+        }
+
+        .testimonial-content h5 {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .star {
+            width: 24px;
+            height: 24px;
+            background-color: #00b67a;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            margin-right: 5px;
+        }
+
+        .owl-nav button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: none;
+            outline: none;
+            font-size: 2rem;
+            color: #333;
+        }
+
+        .owl-nav button.owl-prev {
+            left: -25px;
+        }
+
+        .owl-nav button.owl-next {
+            right: -25px;
+        }
+
+        .owl-nav button:focus {
+            outline: none;
+        }
 
 
+
+.logotype-card {
+    border: none;
+    background-color: #f0f8ff; /* Light background color for the cards */
+    transition: box-shadow 0.3s ease;
+    border-radius: 15px; /* Rounded corners */
+    padding-top: 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.logotype-card img {
+    /* padding: 20px;
+    border-radius: 15px 15px 0 0;
+    width: 160px;
+    align-self: center; */
+
+    height: 120px;
+    width: auto;
+    margin-bottom: 20px;
+
+
+}
+
+.logotype-card .card-body {
+    padding: 15px;
+}
+
+.logotype-card .card-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #5a5a5a;
+}
+
+.logotype-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Box shadow on hover */
+}
+
+@media (max-width: 768px) {
+    .sticky .input-group {
+        max-width: 400px;
+        margin: 0 auto;
+        margin-top: 5px;
+    }
+}
+
+
+        @media only screen and (max-width: 767px) {
+        .owl-carousel .owl-item img {
+
+            display: block;
+            width: auto;
+        }
+        }
+    </style>
 
     <!----------------------------------------- Start Banner Section ------------------------------->
 
-    <div class="container-fluid position-relative" style="background-color:#080a2d; padding-bottom: 100px;">
+    <div class="container-fluid position-relative overflow-hidden" style="background-color:#080a2d; padding-bottom: 100px;">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 banner-left order-lg-1">
-                    <h2 style="color:#fff;">Free <span class="logo-design-color">Logo Maker</span><br>Design Your Logo in
-                        Minutes</h2>
-                    <p style="color:#fff;">Utilize our advanced logo creator tool to design a professional logo for your
-                        business or company. Try it now!</p>
+                    <h2 style="font-weight:700; color:#fff;">Free <span class="logo-design-color">Logo Maker</span> Tailored
+                        for Every Industry - Design Your Logo in Minutes</h2>
+                    <p style="color:#fff;">Unleash your creativity and watch your logo come to life effortlessly. Get in
+                        touch with us now!</p>
 
                     <form id="companyForm" method="POST" action="{{ url('/store-session-data') }}">
                         @csrf
                         <div class="input-group mb-3">
                             <input type="text" class="form-control" id="companyName11" name="company"
                                 placeholder="Enter your company name" aria-label="Enter your company name">
+                            <input type="hidden" name="flow" value="home">
                             <input type="submit" class="custom-button-banner" value="Get Started">
                         </div>
                     </form>
@@ -44,60 +243,52 @@
 
 
     <div class="container my-5">
-        <h1 class="maim-heading-online">Steps to Create a Logo Design Online</h1>
+        <h1 class="maim-heading-online">Steps to Craft Your Perfect Logo Design Online</h1>
         <p class="main-description-online">
-            Use our easiest online logo maker tool to browse through available templates, customize colors,
-            fonts, icons, and elements to match your brand's aesthetic, input your business name, and ensure
-            it looks unique and professional. Download your custom designed logo and use it across your website,
-            business cards, and social media profiles.
+            Use our top-notch logo maker to browse templates, tweak colors, fonts, and icons, and
+            create a logo that’s as unique as your brand. Download and showcase your custom design
+            on your website, business cards, and social media with ease!
         </p>
         <div class="row">
             <div class="col-md-5">
-                <h2 class="heading-online">Step 1. Use RFS Logo Maker Tool</h2>
+                <h2 class="heading-online">Step 1: Dive into Our Free Logo Maker</h2>
                 <p class="description-online">
-                    Start with our logo design powerful tool to bring your ideas to life. Begin by exploring our extensive
-                    logo gallery, filled with illustrative templates designed for various business types. Use the generator
-                    to visualize different design concepts. Browse through the diverse selection to find a template that
-                    resonates with your brand's identity, setting the foundation for a unique and professional logo.
+                    Kick off your logo journey with our powerful tool. Browse our vast gallery
+                    of templates, visualize design concepts, and select the one that perfectly
+                    captures your brand's identity. Create a unique and professional logo with
+                    minimal effort on your part and watch your idea come to life.
                 </p>
-                <a href="{{ url('/contact-us') }}"><button class="custom-button-online">Explore Logo</button></a>
+                <a href="{{ url('/select-logo') }}"><button class="custom-button-online">Explore Logo</button></a>
                 <img src="images/Logo Pics.png" class="image-online">
             </div>
             <div class="col-md-2 center-image-online">
                 <img src="images/Line points.png">
             </div>
             <div class="col-md-5">
-                <img src="images/Laptop-Image 1.png" class="image-online">
-                <h2 class="heading-online">Step 2. Customize Your Logo Design</h2>
+                <img src="images/Gif-Home.gif" class="image-online">
+                <h2 class="heading-online">Step 2: Customize Your Logo Design</h2>
                 <p class="description-online">
-                    Use our drag-and-drop design editor to create your custom logo effortlessly. Modify colors, fonts,
-                    icons,
-                    and taglines to match your brand's unique style. Adjust other elements as needed to ensure your logo
-                    stands out.
-                    Our intuitive tools make it easy for even novice designers to craft professional-quality logos tailored
-                    to their
-                    business needs.
+                    Let our logo maker’s drag-and-drop editor do the heavy lifting. Adjust
+                    colors, fonts, icons, and taglines to fit your brand’s vibe. Our user-friendly
+                    tools make it a breeze for anyone to design a standout, professional logo!
                 </p>
-                <a href="{{ url('/contact-us') }}"><button class="custom-button-online">Try Design Studio</button></a>
+                <a href="{{ url('/select-logo') }}"><button class="custom-button-online">Try Design Studio</button></a>
             </div>
             <div class="container my-5">
                 <div class="row">
                     <div class="col-md-5">
                         <h2 class="heading-online">Step 3. Download Your Logo</h2>
                         <p class="description-online">
-                            Once your design is complete, download the logo in high-resolution formats suitable for all your
-                            branding needs.
-                            Use the logo for digital media, including your website and social media, as well as printed
-                            materials like business
-                            cards and brochures. Ensure consistency in your marketing efforts with a professional logo that
-                            represents your brand
-                            effectively across all platforms.
+                            After perfecting your design, use our logo generator to download
+                            high-resolution files for all your branding needs. Whether for digital
+                            media or print, ensure your logo shines consistently across your website,
+                            social media, business cards, and brochures!
                         </p>
-                        <a href="{{ url('/contact-us') }}"><button class="custom-button-online">Get Started</button></a>
+                        <a href="{{ url('/select-logo') }}"><button class="custom-button-online">Get Started</button></a>
                     </div>
                     <div class="col-md-2"></div>
                     <div class="col-md-5">
-                        <img src="images/111 1.png" class="img-fluid">
+                        <img src="{{url('images/bradinggif.gif')}}" class="img-fluid">
                     </div>
                 </div>
             </div>
@@ -112,41 +303,30 @@
 
 
     <!-- <------------------Make A logo------------------>
-
-    <section class="heroSection1">
+<!--
+<section class="heroSection1">
         <div class="container">
             <div class="row">
                 <div class="col-12 mb-4">
-                    <h1 class="heroTitle1">Ready to make <br>your Own logo?</h1>
+                    <h1 class="heroTitle1">Ready To Turn Your Vision <br>Into A Logo Masterpiece?</h1>
                 </div>
             </div>
-            <div class="row justify-content-center">
-                <div class="col-md-6 d-flex align-items-center mb-3">
-                    <input type="text" class="form-control mr-2" id="businessName"
-                        placeholder="Enter Your Business Name">
-                    <button class="search-button-online" onclick="addText()">Make A logo</button>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section> -->
 
     <!-- <------------------End Make A logo---------------->
-
-
-
 
 
 
     <!-- ---------------------start porfolio -------------------->
 
 
-    <div class="banner-section" style="background-color: #dbe1ff; padding-bottom: 100px;">
+    <div class="banner-section" style="background-color: #f2f6fe; padding-bottom: 100px;">
         <div class="container portfolio-section">
-            <h2 class="portfolio-heading">Our Logo Templates Cater to Every Industry</h2>
+            <h2 class="portfolio-heading">We Have Logos For Everyone</h2>
             <p class="main-description-online">
-                Explore our diverse range of logo templates designed to suit all industries, from medical
-                logos to food logos, sports logos to fashion logos. RFS Logo Design ensures you find the
-                perfect match for your business identity and branding needs.
+                Explore our logo builder’s vast template collection, from medical
+                to fashion, sports to food. RFS Logo Design helps you find the perfect
+                logo to match your business identity and branding needs.
             </p>
 
 
@@ -157,8 +337,9 @@
                             $product = $category->products->first(); // Get the first product
                         @endphp
                         <div class="col-lg-4 col-md-6 mb-4">
-                            <a href="{{ url('/logos/'. $category->slug)}}" class="card-container-link" data-image="{{ $product->image }}"
-                                data-id="{{ $product->id }}" data-placeholder="{{ $product->placeholder_value }}">
+                            <a href="{{ route('logos', $category->slug) }}" class="card-container-link"
+                                data-image="{{ $product->image }}" data-id="{{ $product->id }}"
+                                data-placeholder="{{ $product->placeholder_value }}">
                                 <div class="card-container">
                                     <div class="card-inner">
                                         <div class="card-front">
@@ -199,11 +380,94 @@
 
 
 
-            <h1 class="studioTitle">Discover Versatile Logo Designs in Our Design Engine</h1>
+            <h1 class="studioTitle">Uncover Versatile Logo Designs With Our Powerful Design Engine!</h1>
         </div>
     </div>
 
     <!-----------------End  Portfolio ----------------------->
+    <!------------------start No.1 Choice for Businesses ------------->
+
+
+    <section class="why-logo-design-section">
+        <div class="container">
+            <!-- Heading -->
+            <h2 class="why-logo-design-heading">Why RFS Is Your Go-To Logo Designer
+            </h2>
+
+            <!-- Description -->
+            <p class="why-logo-design-description">Our team of concept-driven logo designers is passionate about crafting visually stunning and professional logos that truly elevate your brand and leave a lasting impression. Here is why RFS is the perfect choice for you:</p>
+
+            <!-- Row with 3 Columns -->
+            <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-4">
+                    <div class="icon-box business-needs">
+                        <img src="{{ url('images/success.gif') }}" alt="Business Needs Icon" class="icon-box-image">
+                        <h3 class="icon-box-heading">Bringing Ideas To Life</h3>
+                        <p class="icon-box-description">At RFS, we get your vision. We are all about teamwork to craft logo designs that truly capture your business’s identity and values. With decades of experience, we turn your ideas into powerful brand symbols. Whether you are launching or revamping, our logo design services are here to give your business a standout boost.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-4">
+                    <div class="icon-box premium-quality">
+                        <img src= "{{ url('images/best-quality.gif') }}" alt="Premium Quality Icon"
+                            class="icon-box-image">
+                        <h3 class="icon-box-heading">Conducting Insightful Research</h3>
+                        <p class="icon-box-description">We mix your ideas with what your audience craves. Our custom logo design service fuses your brand vision with smart, research-driven elements to create a logo that catches your eyes and engages prospects. Get the best logo design company on your side to make your brand irresistible!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-4">
+                    <div class="icon-box custom-designers">
+                        <img src="{{ url('images/logo-design.gif') }}" alt="Custom Designers Icon"
+                            class="icon-box-image">
+                        <h3 class="icon-box-heading">Crafting Value</h3>
+                        <p class="icon-box-description">We infuse real value into every logo. Our meticulous design process starts with diving deep into your brand’s needs, enabling our top-notch designers to craft a logo packed with persuasive elements and audience appeal. Get ready to see your brand soar to new heights.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Row with 3 Columns -->
+            <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-4">
+                    <div class="icon-box dedicated-support">
+                        <img src="{{ url('images/support.gif') }}" alt="Dedicated Support Icon" class="icon-box-image">
+                        <h3 class="icon-box-heading">Unique Design Solutions</h3>
+                        <p class="icon-box-description">Explore our diverse graphic design solutions! Our portfolio showcases top-tier work across various industries, from eye-catching logos to complete branding and promotion services. Whether you need standout designs for your mobile app, website, or social media, we have got you covered. </p>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-4">
+                    <div class="icon-box digital-media-design">
+                        <img src="{{ url('images/digital-art.gif') }}" alt="Digital Media Design Icon"
+                            class="icon-box-image">
+                        <h3 class="icon-box-heading">At Your Service 24/7</h3>
+                        <p class="icon-box-description">Get the support you deserve with our dedicated, 24/7 expert team. We are here to tackle your queries and offer proactive advice. At RFS, exceptional customer service is our priority, ensuring your branding journey is as smooth and successful as possible.</p>
+                    </div>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-4">
+                    <div class="icon-box brand-kit">
+                        <img src="{{ url('images/startup.gif') }}" alt="Brand Kit Icon" class="icon-box-image">
+                        <h3 class="icon-box-heading">Impactful Branding For Growth</h3>
+                        <p class="icon-box-description">We stick to the best practices in logo design and branding to take your brand to new heights. With our tried-and-true design process, deep expertise, and top-tier designers, we will set your enterprise on the path to exponential growth. Join us now for branding that makes an impact!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!------------------end No.1 Choice for Businesses ------------->
+
 
     <!------------Start Image Box Section ------------->
 
@@ -213,9 +477,8 @@
             <!-- First Row -->
             <div class="row mb-4">
                 <div class="col text-center">
-                    <h1>Designing a Perfect Logo has Never Been as Easy</h1>
-                    <p>If you're still unsure about creating the perfect logo for your brand, explore more here or consult
-                        with our expert logo designers.</p>
+                    <h2>Designing The Perfect Logo Made Easy With Our Logo Creator</h2>
+                    <p>Still unsure? Dive deeper or consult with our expert designers for tailored guidance.</p>
                 </div>
             </div>
             <!-- Second Row -->
@@ -229,31 +492,32 @@
                         focus on stylized text; lettermark logos use initials or abbreviations; abstract logos represent
                         ideas in a unique, non-literal way; and
                         pictorial logos illustrate the business with a visual icon.</p>
-                    <a href="#" style= "color:#646bd9;">Connect with an expert</a>
+                    <!-- <a href="#" style= "color:#646bd9;">Connect with an expert</a> -->
                 </div>
                 <!-- Second Column -->
                 <div class="col-md-4 image-column mb-3 mb-md-0">
                     <img src="images/Imagebox2_color.png" alt="Logo colors">
                     <h2>Logo colors</h2>
                     <p style="text-align: justify;">
-                        Logo colors play a crucial role in brand identity. Each hue evokes specific emotions and
-                        associations. For example, red signifies energy and passion,
-                        while blue conveys trust and professionalism. Choosing the right color palette is essential for
-                        creating a logo that resonates with your target audience
-                        and communicates your brand's values effectively.
+                        Colors are key to your brand’s identity, each evoking distinct
+                        emotions. Red bursts with energy and passion, while blue signals
+                        trust and professionalism. Use our logo maker tool to pick the perfect
+                        palette that captures your brand’s essence and connects with your audience.
                     </p>
-                    <a href="#" style= "color:#646bd9;">Connect with an expert</a>
+                    <!-- <a href="#" style= "color:#646bd9;">Connect with an expert</a> -->
                 </div>
                 <!-- Third Column -->
                 <div class="col-md-4 image-column">
                     <img src="images/Imagebox3_font.png" alt="Logo fonts">
                     <h2>Logo fonts</h2>
-                    <p style="text-align: justify;">Selecting the right fonts for your logo is vital as they convey the
-                        personality and tone of your brand. Serif fonts exude tradition and reliability,
-                        while sans-serif fonts suggest modernity and simplicity. Script fonts add elegance, and display
-                        fonts command attention. The choice of font style should
-                        align with your brand's identity and message.</p>
-                    <a href="#" style= "color:#646bd9;">Connect with an expert</a>
+                    <p style="text-align: justify;">Choosing the right font is crucial for your brand logo, as it reflects
+                        your brand’s personality and message. Here are some ideas for you.<br>
+                        <b>Serif Fonts:</b> Exude tradition and reliability.<br>
+                        <b>Sans-Serif Fonts:</b> Suggest modernity and simplicity.<br>
+                        <b>Script Fonts:</b> Add a touch of elegance.<br>
+                        <b>Display Fonts:</b> Command attention and stand out.
+                    </p>
+                    <!-- <a href="#" style= "color:#646bd9;">Connect with an expert</a> -->
                 </div>
             </div>
         </div>
@@ -285,7 +549,7 @@
                         <li><i class="bi bi-check-circle"></i> High-res PDF, PNG, JPG</li>
                         <li><i class="bi bi-check-circle"></i> As low as $37</li>
                     </ul>
-                    <button class="plan-btn">For Startups</button>
+                    <a href="{{ url('/select-logo') }}"><button class="plan-btn">For Startups</button></a>
                 </div>
                 <div class="card" onclick="expandCard(this)">
                     <h5>Get Logo Maker Deal</h5>
@@ -298,7 +562,7 @@
                         <li><i class="bi bi-check-circle"></i> High-res PDF, PNG, JPG</li>
                         <li><i class="bi bi-check-circle"></i> As low as $37</li>
                     </ul>
-                    <button class="plan-btn">For Startups</button>
+                    <a href="{{ url('/select-logo') }}"><button class="plan-btn">For Startups</button></a>
                 </div>
             </div>
         </div>
@@ -309,25 +573,27 @@
 
 
     <!-- Start Hire Section -->
-
     <section class="hire-section-bg">
         <div class="container hire-section">
-
             <div class="row align-items-center">
                 <!-- Left Column -->
-                <div class="col-md-6 left-column text-center text-md-start">
-                    <p>Discuss your unique concept with</p>
-                    <h2>Our Custom Logo Designer</h2>
-                    <button class="hire-call-now-btn">Call Now</button>
+                <div class="col-md-6 left-column">
+                    <p>Share Your Unique Vision With Our</p>
+                    <h2>Custom Logo Designer</h2>
+                    <a class="toll_icon" href="tel:+15516665255" style="color: white;">
+                        <button class="hire-call-now-btn">Call Now</button>
+                    </a>
+
+
+
                 </div>
                 <!-- Right Column -->
                 <div class="col-md-6 right-column">
                     <img src="images/hire-section-logos.png" class="hire-section-logo" alt="Logo">
                 </div>
             </div>
-
-        </div>
     </section>
+
 
 
 
@@ -336,89 +602,296 @@
 
 
 
-    <!-- <-----------------Start 1M Happy Customers Counting---------------->
+    <!-- <-----------------Start Testimonial Section---------------->
 
 
-    <section class="testimonials-section">
+    <section id="testimonial-section" class="pt-5 pb-5">
         <div class="container">
-            <h2><strong>1M Happy Customers Counting</strong></h2>
-            <div class="row equal justify-content-center">
-                <div class="col-md-4">
-                    <div class="owl-item">
-                        <div class="owl-item-div">
-                            <div class="logoReveiwImage">
-                                <div class="circle-white">
-                                    <img width="113" height="122" class="lazy"
-                                        data-src="/images/testimonials-logo-04.png"
-                                        src="images/Logo Flora care Lawn Care Services llc-01-300x300 1.png"
-                                        alt="">
-                                </div>
-                            </div>
-                            <div class="logoReveiwText">
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <p>Very helpful crew, I’m very picky with my designs and I was helped greatly with compliant
-                                    people, I am very satisfied.</p>
-                                <p><strong>Kyle Bacon.</strong></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="owl-item">
-                        <div class="owl-item-div">
-                            <div class="logoReveiwImage">
-                                <div class="circle-white">
-                                    <img width="113" height="122" class="lazy"
-                                        data-src="/images/testimonials-logo-05.png" src="images/Untitled design.png"
-                                        alt="">
-                                </div>
-                            </div>
-                            <div class="logoReveiwText">
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <p>Brian Edwin provided me with excellent service. Anytime I asked him for any edits, he did
-                                    it promptly. I was very happy with the logos and invoices he created for me. 5 Star
-                                    Service. Thank you, Brian.</p>
-                                <p><strong>Madelyn Weingarden.</strong></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="owl-item">
-                        <div class="owl-item-div">
-                            <div class="logoReveiwImage">
-                                <div class="circle-white">
-                                    <img width="113" height="122" class="lazy"
-                                        data-src="/images/testimonials-logo-06.png" src="images/image 14.png"
-                                        alt="">
-                                </div>
-                            </div>
-                            <div class="logoReveiwText">
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <span class="fa fa-star checked"></span>
-                                <p>LOVEEE MY LOGO! Done exactly how I visioned it! I’ll be back for my website!</p>
-                                <p><strong>Archelle Jenkins.</strong></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <h2 class="text-center mb-5">1M+ Happy Customers and Counting</h2>
+            <div class="owl-carousel owl-theme">
+                <!-- Reviews will be inserted here dynamically -->
             </div>
         </div>
     </section>
+ {{----------------- End Testiomonial Section --}}
+
+
+    {{-- Start 4 logo type --}}
+
+    <div class="container my-5">
+        <div class="row text-center logotypescard d-flex ">
+            <div class="col-md-3">
+                <a href="{{url('/logos/arts-logo-maker')}}">
+                <div class="card logotype-card">
+                    <img src="{{url('images/logo-category-Arts-logo.webp')}}" class="card-img-top" alt="Arts Logos">
+                    <div class="card-body">
+                        <p class="card-text">ARTS LOGO</p>
+                    </div>
+                </div>
+            </a>
+            </div>
+            <div class="col-md-3">
+                <a href="{{url('/logos/beauty-logo-maker')}}">
+                <div class="card logotype-card">
+                    <img src="{{url('images/logo-category-Beauty-logo.webp')}}" class="card-img-top" alt="Beauty Logos">
+                    <div class="card-body">
+                        <p class="card-text">BEAUTY LOGOS</p>
+                    </div>
+                </div>
+            </a>
+            </div>
+            <div class="col-md-3">
+                <a href="{{url('/logos/alphabets-logo-maker')}}">
+                <div class="card logotype-card">
+                    <img src="{{url('images/logo-category-Alphabet-logo.webp')}}" class="card-img-top" alt="Alphabets logos">
+                    <div class="card-body">
+                        <p class="card-text">ALPHABETS LOGOS</p>
+                    </div>
+                </div>
+            </a>
+            </div>
+            <div class="col-md-3">
+                <a href="{{url('/logos/cleaning-logo-maker')}}">
+                <div class="card logotype-card">
+                    <img src="{{url('images/logo-category-Cleaning-logo.webp')}}" class="card-img-top" alt="Cleanings Logos">
+                    <div class="card-body">
+                        <p class="card-text">ClEANINGS LOGOS</p>
+                    </div>
+                </div>
+            </a>
+            </div>
+        </div>
+    </div>
+
+ {{-- End logo type  --}}
+
+
+
+{{-- Start Category List Section --}}
+
+
+
+{{-- <div class="container homepage-category-list">
+    <h2>Try Free Logo Maker for Every Business</h2>
+    <p>Explore company logos made easy with our free logo maker tool for all types of professionals and industries.</p>
+    <div class="category-buttons">
+        <button>Accounting & CPA Logos</button>
+        <button>Advertising Logos</button>
+        <button>Agriculture Logos</button>
+        <button>Alphabets Logos</button>
+        <button>Animal & Pet Logos</button>
+        <button>Arts Logos</button>
+        <button>Auto & Transportation Logos</button>
+        <button>Beauty Logos</button>
+        <button>Childcare Logos</button>
+        <button>Cleaning Logos</button>
+        <button>Communication & Media Logos</button>
+        <button>Community & Foundation Logos</button>
+        <button>Consulting Logos</button>
+        <button>Dating & Matchmaking Logos</button>
+        <button>Employment & HR Logos</button>
+        <button>Engineering & Energy Logos</button>
+        <button>Entertainment & Music Logos</button>
+        <button>Games & Gambling Logos</button>
+        <button>Home Improvement Logos</button>
+        <button>Information Technology Logos</button>
+        <button>Insurance Logos</button>
+        <button>Internet Logos</button>
+        <button>Investment & Finance Logos</button>
+        <button>Jewelry & Gemstones Logos</button>
+        <button>Landscape Logos</button>
+        <button>Marketing Logos</button>
+        <button>Medical & Pharmacy Logos</button>
+        <button>Photography Logos</button>
+        <button>Printing & Publishing Logos</button>
+        <button>Religion & Spirituality Logos</button>
+        <button>Research & Development Logos</button>
+        <button>Security Logos</button>
+        <button>Spa & Massage Logos</button>
+        <button>Sports & Fitness Logos</button>
+        <button>Storage Logos</button>
+        <button>Text Logos</button>
+        <button>Trade & Logistics Logos</button>
+        <button>Travel & Hotel Logos</button>
+    </div>
+</div> --}}
+
+
+
+<div class="container homepage-category-list">
+    <h2>Try Free Logo Maker for Every Business</h2>
+    <p>Explore company logos made easy with our free logo maker tool for all types of professionals and industries.</p>
+    <div class="category-buttons">
+        @foreach ($categories as $category)
+            @if ($category->products->isNotEmpty())
+            <a href="{{ url('/logos/'. $category->slug)}}" class="logo-ideas-link">
+
+            <button >{{ $category->name }} Logos</button></a>
+            @endif
+        @endforeach
+    </div>
+</div>
+
+
+
+
+
+
+
+
+{{-- End Category list section --}}
+
+
+
+
+    <!-- -------------------start FAQs --------------- -->
+
+
+    <div class="container faq-section">
+        <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+        <div id="accordion">
+            <!-- <-Question 1 -->
+            <div class="card">
+                <div class="card-header" id="headingOne">
+                    <h5 class="mb-0">
+                        <button class="btn btn-link" data-toggle="collapse" data-target="#collapseOne"
+                            aria-expanded="true" aria-controls="collapseOne">
+                            <span class="faq-question">How can I effectively utilize a logo maker to create a unique
+                                logo design?</span>
+
+                        </button>
+                    </h5>
+                </div>
+
+                <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#accordion">
+                    <div class="card-body">
+                        A logo maker is software that offers a selection of pre-made logo design templates from a
+                        database. Here’s how you can create a logo using one:
+
+                        Choose a Template: Browse and select a design template from the gallery that best suits your
+                        business or style.
+
+                        Customize Your Design: Customize the font, colors, and add your company name or tagline. Many
+                        logo makers also offer advanced tools to apply effects like gradients, shadows, and more.
+
+                        Download Your Logo: After customizing, pay a nominal fee to download high-resolution files
+                        instantly. Some platforms offer free downloads with credit attribution.
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="card">
+                <div class="card-header" id="headingTwo">
+                    <h5 class="mb-0">
+                        <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseTwo"
+                            aria-expanded="false" aria-controls="collapseTwo">
+                            <span class="faq-question">Can I use my logo for trademark and copyrights?</span>
+
+                        </button>
+                    </h5>
+                </div>
+
+                <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+                    <div class="card-body">
+                        Ownership: Logos created using templates are owned by the RFS Logo Design. Exclusive rights can
+                        be purchased separately.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="card">
+                <div class="card-header" id="headingThree">
+                    <h5 class="mb-0">
+                        <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseThree"
+                            aria-expanded="false" aria-controls="collapseThree">
+                            <span class="faq-question">What are the distinctions between using a logo maker and opting
+                                for custom logo design services?</span>
+                        </button>
+                    </h5>
+                </div>
+
+                <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordion">
+                    <div class="card-body">
+                        Logo Maker: Uses pre-made templates for customization. You can adjust fonts, colors, and effects
+                        without needing design skills. The design is not exclusive to you.
+                        Custom Design: Involves working with a dedicated designer who creates a unique logo based on
+                        your specific requirements. This design is exclusive to your brand.
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="card">
+                <div class="card-header" id="headingFour">
+                    <h5 class="mb-0">
+                        <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseFour"
+                            aria-expanded="false" aria-controls="collapseFour">
+                            <span class="faq-question">Is it possible to personalize my logo design using your logo
+                                maker tool?</span>
+                        </button>
+                    </h5>
+                </div>
+
+                <div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordion">
+                    <div class="card-body">
+                        Absolutely! With our logo maker, you have the flexibility to customize fonts, colors, text, and
+                        your company name. Additionally, you can enhance
+                        your logo with advanced features like strokes, reflections, shadows, and more, all without
+                        needing any design expertise. These tools empower you
+                        to generate countless unique design variations from a single logo template.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="card">
+                <div class="card-header" id="headingFive">
+                    <h5 class="mb-0">
+                        <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseFive"
+                            aria-expanded="false" aria-controls="collapseFive">
+                            <span class="faq-question">Are the logo design files suitable for printing business
+                                cards?</span>
+                        </button>
+                    </h5>
+                </div>
+
+                <div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordion">
+                    <div class="card-body">
+                        File Availability: Once customized, download high-resolution files suitable for printing
+                        business cards, stationery, banners, and digital platforms.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- -------------------End FAQs --------------- -->
+
+
+
 
     <!-- <-----------------End 1M Happy Customers Counting---------------->
+
+
+        <script>
+            window.onscroll = function() {makeSticky()};
+
+var form = document.getElementById("companyForm");
+var sticky = form.offsetTop;
+
+function makeSticky() {
+  if (window.pageYOffset > sticky) {
+    form.classList.add("sticky");
+  } else {
+    form.classList.remove("sticky");
+  }
+}
+
+        </script>
     <script>
         function addText() {
             const businessName = document.getElementById('businessName').value;
@@ -432,72 +905,61 @@
     </script>
 
 
-    <script>
-       /* document.querySelectorAll('.card-container-link').forEach(link => {
-            link.addEventListener('click', function(e) {
-                    @auth
-                    e.preventDefault();
-                    let image = this.getAttribute('data-image');
-                    let id = this.dataset.id
-                    let company = document.getElementById('businessName').value;
-                    let urlBase = "{{ url('/') }}";
+    {{-- <script>
+        // document.querySelectorAll('.card-container-link').forEach(link => {
+        //     link.addEventListener('click', function(e) {
+        //         e.preventDefault();
+        //         let image = this.getAttribute('data-image');
+        //         let id = this.dataset.id
+        //         let company = document.getElementById('businessName').value;
+        //         let urlBase = "{{ url('/') }}";
 
-                    let url = urlBase +
-                        `/store-session-data-image?image=${encodeURIComponent(image)}&company=${encodeURIComponent(company)}&product-id=${encodeURIComponent(id)}`;
+        //         let url = urlBase +
+        //             `/store-session-data-image?image=${encodeURIComponent(image)}&company=${encodeURIComponent(company)}&product-id=${encodeURIComponent(id)}`;
 
-                    window.location.href = url;
-                @else
-                    event.preventDefault()
-                    $('#login-modal').modal('show')
-                @endauth
-            });
-        });*/
-    </script>
+        //         window.location.href = url;
+        //     });
+        // });
+    </script> --}}
 
 
 
     <!-- jQuery library -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    {{-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> --}}
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    {{-- <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script> --}}
 
     <script>
         $(document).ready(function() {
             $('#companyForm').on('submit', function(event) {
-                    @auth
-                    const companyName = $('#companyName11').val().trim();
-                    if (!companyName) {
-                        event.preventDefault();
-                        alert("Please enter your company name.");
-                    }
-                @else
-                    event.preventDefault()
-                    $('#login-modal').modal('show')
-                @endauth
+                const companyName = $('#companyName11').val().trim();
+                if (!companyName) {
+                    event.preventDefault();
+                    alert("Please enter your company name.");
+                }
             })
-
-        @if (request()->query('login'))
-            $('#login-modal').modal('show')
-        @endif
-
-        $('.login-link').click(function() {
-            $('#login-modal').modal('show')
-        })
-
-        // $('#companyForm').on('submit', function(event) {
-        //     event.preventDefault();
-        //     const companyName = $('#companyName').val().trim();
-        //     if (companyName) {
-        //         const nextUrl = `color?companyName=${encodeURIComponent(companyName)}`;
-        //         window.location.href = nextUrl;
-        //     } else {
-        //         alert("Please enter your company name.");
-        //     }
-        // });
+            // @if (request()->query('login'))
+            //     $('#login-modal').modal('show')
+            // @endif
+            // $('.login-link').click(function() {
+            //     $('#login-modal').modal('show')
+            // })
+            // $('#companyForm').on('submit', function(event) {
+            //     event.preventDefault();
+            //     const companyName = $('#companyName').val().trim();
+            //     if (companyName) {
+            //         const nextUrl = `color?companyName=${encodeURIComponent(companyName)}`;
+            //         window.location.href = nextUrl;
+            //     } else {
+            //         alert("Please enter your company name.");
+            //     }
+            // });
         });
+
+
     </script>
-
-
-
-
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 
     <!-- Other scripts or libraries -->
 

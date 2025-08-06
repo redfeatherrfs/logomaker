@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\FavouriteController;
 use App\Http\Controllers\LoginWithOTPController;
 use App\Http\Controllers\SocialiteController;
 use Illuminate\Support\Facades\Route;
@@ -31,7 +32,7 @@ use App\Http\Controllers\Site\GeneralController; // Update this line
 Route::get('/', [MainController::class, 'index'])->name('homepage');
 
 Route::middleware(['role:user', 'auth'])->group(function () {
-    Route::get('/checkout2', [MainController::class, 'checkout2'])->name('checkout2');
+    // Route::get('/checkout2', [MainController::class, 'checkout2'])->name('checkout2');
     // Route::get('/checkout', [MainController::class, 'checkout'])->name('checkout');
     Route::get('/packages', [MainController::class, 'packages'])->name('packages');
     Route::get('/checkout', [MainController::class, 'checkout'])->name('checkout');
@@ -42,15 +43,29 @@ Route::middleware(['role:user', 'auth'])->group(function () {
     Route::post('checkPaymentStatus', [MainController::class, 'checkPaymentStatus'])->name('checkPaymentStatus');
     Route::get('checkPaymentStatus', [MainController::class, 'checkPaymentStatusView'])->name('checkPaymentStatusView');
     Route::post('orderComplete', [MainController::class, 'orderComplete'])->name('orderComplete');
-    Route::get('/select-color', [MainController::class, 'selectColor'])->name('select-color');
-    Route::get('/select-font', [MainController::class, 'selectFont'])->name('select-font');
-    Route::get('/select-category', [MainController::class, 'selectCategory'])->name('select-category');
-    Route::get('/select-logo', [MainController::class, 'selectlogo'])->name('select-logo');
-    Route::get('/logos/{category}', [MainController::class, 'selectLogoCategory'])->name('logos');
-    Route::get('/preview', [MainController::class, 'preview'])->name('preview');
     Route::get('/maker', [MainController::class, 'maker'])->name('maker');
     Route::post('saveLogo', [MainController::class, 'saveLogo'])->name('saveLogo');
+    Route::get('user-orders', [MainController::class, 'orders'])->name('orders');
+    Route::get('account-details', [MainController::class, 'accountDetails'])->name('accountDetails');
+
+    Route::prefix('favourite')->name('favourite.')->group(function() {
+        Route::post('', [FavouriteController::class, 'add'])->name('add');
+        Route::delete('{favourite}', [FavouriteController::class, 'remove'])->name('remove');
+        Route::get('', [FavouriteController::class, 'index'])->name('index');
+    });
 });
+
+Route::post('putImgStringIntoSession', [MainController::class, 'putImgStringIntoSession'])->name('putImgStringIntoSession');
+
+
+Route::get('/select-color', [MainController::class, 'selectColor'])->name('select-color');
+Route::get('/select-font', [MainController::class, 'selectFont'])->name('select-font');
+Route::get('/select-category', [MainController::class, 'selectCategory'])->name('select-category');
+Route::get('/select-logo', [MainController::class, 'selectlogo'])->name('select-logo');
+Route::get('/logos/{category}', [MainController::class, 'selectLogoCategory'])->name('logos');
+Route::get('/preview', [MainController::class, 'preview'])->name('preview');
+
+
 
 Route::post('/store-session-data', [SessionDataController::class, 'storeSessionData']);
 Route::post('/store-session-data-logo', [SessionDataController::class, 'storeSessionDataLogo']);
